@@ -904,6 +904,8 @@ const dict: Record<string, string> = {
   // The eleventh division, before it opens, 28 November 2026 (lib/site.ts).
   "Details coming soon": "세부 정보 곧 공개",
   "A new division is coming soon. Details coming soon.": "새 디비전이 곧 열려요. 세부 정보는 곧 공개됩니다.",
+  // Airline of the Week, 29 November 2026 (lib/alliance.ts).
+  "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Echo Uzuri 소속 Eastwind Air(9W)는 샬럿, 마이애미, 필라델피아를 허브로 70대 전부 에어버스로 이루어진 기단을 운항합니다. 그중 A320neo가 30대이며, 105개 노선으로 66개 목적지를 잇습니다.",
 }
 
 export default dict

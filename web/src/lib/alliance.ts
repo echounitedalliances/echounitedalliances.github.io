@@ -132,14 +132,14 @@ export const AIRLINE_OF_THE_WEEK: {
   blurb: string
   liveries: Livery[]
 } = {
-  division_code: 'proxima',
-  airline_slug: 'formosa',
+  division_code: 'uzuri',
+  airline_slug: 'eastwind_air',
   blurb:
-    'From its hub at Taipei Taoyuan, Formosa (FM) of Echo Lior flies a 278-aircraft fleet, led by Airbus A350s and Boeing 777-9s, across 157 routes to 158 destinations.',
+    'From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.',
   liveries: [
     {
-      src: 'brand/liveries/formosa-a350.webp',
-      aircraft: 'Airbus A350-1000',
+      src: 'brand/liveries/eastwind-air-a320neo.webp',
+      aircraft: 'Airbus A320neo',
     },
   ],
 }
