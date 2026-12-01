@@ -34,9 +34,9 @@ export type Leader = {
  *
  * One row per leader, not per division, because the two do not match one to
  * one in either direction: a division can be led by more than one person, and
- * one person can lead more than one division -- since 21 November 2026 Ahnaf
- * leads Eos and Lior, and Naofum leads Kyra and Aegis, MayBe leads Uzuri, and Aura and
- * Elion are run by trainee leaders. That is
+ * one person can lead more than one division -- since 1 December 2026 Ahnaf
+ * leads Eos and Lior, Naofum leads Kyra, Aegis and Rhea, MayBe leads Uzuri,
+ * Cancho leads Elion, and Aura is run by a trainee leader. That is
  * why nothing here counts the leaders and calls it the number of divisions;
  * the About page groups by division_code instead.
  */
@@ -47,9 +47,9 @@ export const LEADERS: Leader[] = [
   // Lior. Its code is still 'proxima': renamed 30 October 2026, the code is
   // the URL and the roster folder, so only the displayed name changed.
   { division_code: 'proxima', name: 'Ahnaf', discord: '_ahnafabrar_' },
-  { division_code: 'rhea', name: 'Reiner', discord: '_erwinsmith' },
+  { division_code: 'rhea', name: 'Naofum', discord: 'w4leste' },
   { division_code: 'vilis', name: 'Yukai', discord: 'ykw_1009' },
-  { division_code: 'elion', name: 'Cancho', discord: 'dpd_613', trainee: true },
+  { division_code: 'elion', name: 'Cancho', discord: 'dpd_613' },
   { division_code: 'aura', name: 'PitStopVelocity', discord: 'pitstopvelocity', trainee: true },
   { division_code: 'eos', name: 'Ahnaf', discord: '_ahnafabrar_' },
   { division_code: 'uzuri', name: 'MayBe', discord: 'maybeeezz_' },
@@ -65,14 +65,13 @@ export const LEADERS: Leader[] = [
  * line here behaves the same way.
  */
 export const LEADER_EMAILS: Record<string, string> = {
-  w4leste: 'naofum@echoalliances.com', // Naofum, Kyra and Aegis
+  w4leste: 'naofum@echoalliances.com', // Naofum, Kyra, Aegis and Rhea
   jet_gooning: '', // Top G, Elysium
   _ahnafabrar_: '', // Ahnaf, Eos and Lior
-  _erwinsmith: '', // Reiner, Rhea
   ykw_1009: '', // Yukai, Vilis
   maybeeezz_: '', // MayBe, Uzuri
   pitstopvelocity: '', // PitStopVelocity, Aura (trainee)
-  dpd_613: '', // Cancho, Elion (trainee)
+  dpd_613: '', // Cancho, Elion
 }
 
 export const SLOGAN = 'Home of the Excellence'
