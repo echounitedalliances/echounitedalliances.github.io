@@ -906,6 +906,7 @@ const dict: Record<string, string> = {
   "A new division is coming soon. Details coming soon.": "新分部即将到来，详情即将公布。",
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Eastwind Air（9W）隶属 Echo Uzuri，以夏洛特、迈阿密和费城为枢纽，运营一支 70 架的全空客机队，以 30 架 A320neo 为主力，飞行 105 条航线，通往 66 个目的地。",
+  "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "ASTARA（AT）隶属 Echo Uzuri，以巴厘巴板为枢纽，机队以空客 A321XLR 为主力，另有 A319 和 ATR 42-600 涡桨飞机。",
 }
 
 export default dict

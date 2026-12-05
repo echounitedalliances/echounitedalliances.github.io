@@ -122,7 +122,7 @@ export type Livery = { src: string; aircraft: string; registration?: string }
  * also means the pick below ships in the bundle the whole time it is locked;
  * there is no way to keep it out and still reveal it without a rebuild.
  */
-export const AIRLINE_OF_THE_WEEK_LOCK_UNTIL: string | null = '2026-10-24T22:00:00+07:00'
+export const AIRLINE_OF_THE_WEEK_LOCK_UNTIL: string | null = '2026-12-05T23:00:00+07:00'
 
 export const AIRLINE_OF_THE_WEEK: {
   division_code: string
@@ -132,13 +132,14 @@ export const AIRLINE_OF_THE_WEEK: {
   liveries: Livery[]
 } = {
   division_code: 'uzuri',
-  airline_slug: 'eastwind_air',
+  airline_slug: 'astara',
   blurb:
-    'From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.',
+    'From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.',
   liveries: [
     {
-      src: 'brand/liveries/eastwind-air-a320neo.webp',
-      aircraft: 'Airbus A320neo',
+      src: 'brand/liveries/astara-a319.webp',
+      aircraft: 'Airbus A319-100',
+      registration: 'PK-AEM',
     },
   ],
 }
