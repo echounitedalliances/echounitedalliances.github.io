@@ -459,9 +459,17 @@ async function copyImage(store, folder, a) {
 /* ------------------------------------------------------------------ */
 
 export async function run() {
-  if (!FIXTURE && !BOT) throw new Error('DISCORD_BOT_TOKEN must be set.')
-  if (!DRY && (!SUPABASE_URL || !SECRET))
-    throw new Error('SUPABASE_URL and SUPABASE_SECRET_KEY must be set to publish.')
+  // Not set up yet is not a failure: say so and stop, rather than have every
+  // ten-minute run fail and email the repository's owner about it.
+  const missing = [
+    !FIXTURE && !BOT && 'DISCORD_BOT_TOKEN',
+    !DRY && !SECRET && 'SUPABASE_SECRET_KEY',
+    !DRY && !SUPABASE_URL && 'SUPABASE_URL',
+  ].filter(Boolean)
+  if (missing.length) {
+    log(`not set up yet: missing ${missing.join(', ')}. Nothing read or published.`)
+    return { published: [] }
+  }
   // A dry run reads Discord and asks the model, but keeps everything in memory.
   const store = DRY ? memoryStore() : supabaseStore()
 
