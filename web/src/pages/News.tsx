@@ -1,7 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
 import Modal from '../components/Modal'
+import DiscordText from '../components/DiscordText'
 import { Loading } from '../components/ui'
 import { categoriesOf, loadNews, NEWS_SOURCE, type Article } from '../lib/news'
+import { loadDiscordStories, setStoryHidden } from '../lib/discordNews'
+import { useAuth } from '../lib/auth'
 import { rich, useI18n } from '../lib/i18n'
 
 /**
@@ -26,19 +30,45 @@ export default function News() {
   const [error, setError] = useState<string | null>(null)
   const [category, setCategory] = useState('')
   const [open, setOpen] = useState<Article | null>(null)
+  const { resonant } = useAuth()
+  const isAdmin = Boolean(resonant?.is_admin)
+  const [hiding, setHiding] = useState(false)
 
+  // Two sources, one feed: VAFeed's sheet, and since 8 December 2026 the
+  // #airlines-news channel on the EUA Discord. Either may fail on its own;
+  // the page only gives up when both have.
   useEffect(() => {
     const ac = new AbortController()
     void (async () => {
-      try {
-        setArticles(await loadNews(ac.signal))
-      } catch (e) {
-        if ((e as Error).name === 'AbortError') return
-        setError((e as Error).message)
+      const [vafeed, discord] = await Promise.allSettled([loadNews(ac.signal), loadDiscordStories()])
+      if (ac.signal.aborted) return
+      const ok = [vafeed, discord].flatMap((r) => (r.status === 'fulfilled' ? r.value : []))
+      if (vafeed.status === 'rejected' && discord.status === 'rejected') {
+        setError((vafeed.reason as Error).message)
+        return
       }
+      // Newest first; anything without a date sinks.
+      setArticles(ok.sort((a, b) => (b.time ?? 0) - (a.time ?? 0)))
     })()
     return () => ac.abort()
-  }, [])
+  }, [isAdmin])
+
+  const byId = useMemo(() => new Map((articles ?? []).map((a) => [a.id, a])), [articles])
+
+  const toggleHidden = async (a: Article) => {
+    if (!a.storyId) return
+    setHiding(true)
+    try {
+      await setStoryHidden(a.storyId, !a.hidden)
+      const next = { ...a, hidden: !a.hidden }
+      setArticles((list) => (list ?? []).map((x) => (x.id === a.id ? next : x)))
+      setOpen(next)
+    } catch (e) {
+      window.alert((e as Error).message)
+    } finally {
+      setHiding(false)
+    }
+  }
 
   const categories = useMemo(() => (articles ? categoriesOf(articles) : []), [articles])
   const shown = useMemo(
@@ -73,6 +103,8 @@ export default function News() {
             </a>
           ),
         })}
+{' '}
+        {t('Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.')}
         {lang !== 'en' && <> {t('Stories are shown in English, as their authors published them.')}</>}
       </p>
 
@@ -149,6 +181,7 @@ export default function News() {
                     <span className="block min-w-0">
                       <span className="mono flex flex-wrap items-center gap-2.5 text-[10px] uppercase tracking-[0.14em]">
                         <span className="bg-accent px-2 py-0.5 text-[#050505]">{t('Newest')}</span>
+                        {featured.hidden && <span className="text-danger">{t('Hidden')}</span>}
                         {featured.category && (
                           <span className="text-ink-faint">{featured.category}</span>
                         )}
@@ -181,6 +214,7 @@ export default function News() {
                     <span className="mono flex flex-wrap items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-ink-faint">
                       {a.category && <span className="text-cyan">{a.category}</span>}
                       <span>{a.date}</span>
+                      {a.hidden && <span className="text-danger">{t('Hidden')}</span>}
                     </span>
                     <span className="mt-3 flex items-start gap-3">
                       <Thumb article={a} size={44} />
@@ -209,6 +243,47 @@ export default function News() {
             <span>{open.date}</span>
           </p>
 
+          {open.followUpOf && (
+            <p className="mb-4 border-l-2 border-[color:var(--color-cyan)] pl-3 text-sm text-ink-dim">
+              {t('Follow-up to:')}{' '}
+              {byId.get(open.followUpOf) ? (
+                <button
+                  type="button"
+                  onClick={() => setOpen(byId.get(open.followUpOf!) ?? null)}
+                  className="text-cyan underline underline-offset-2"
+                >
+                  {byId.get(open.followUpOf)!.title}
+                </button>
+              ) : (
+                <span>{t('an earlier story')}</span>
+              )}
+            </p>
+          )}
+
+          {open.source === 'discord' ? (
+            <>
+              {/* Every picture as it was posted; the first is the cover. */}
+              {(open.images ?? []).length > 0 && (
+                <img
+                  src={open.images![0]}
+                  alt=""
+                  className="mb-5 w-full border border-edge-soft object-contain"
+                  style={{ maxHeight: 460 }}
+                />
+              )}
+              {open.body ? <DiscordText text={open.body} /> : <p className="text-ink">{open.summary}</p>}
+              {(open.images ?? []).length > 1 && (
+                <div className="mt-5 grid gap-2 sm:grid-cols-2">
+                  {open.images!.slice(1).map((src) => (
+                    <a key={src} href={src} target="_blank" rel="noopener noreferrer">
+                      <img src={src} alt="" loading="lazy" className="w-full border border-edge-soft object-cover" />
+                    </a>
+                  ))}
+                </div>
+              )}
+            </>
+          ) : (
+          <>
           {open.imageUrl && (
             <img
               src={open.imageUrl}
@@ -234,6 +309,8 @@ export default function News() {
               {t('This story has no body text on the source feed.')}
             </p>
           )}
+          </>
+          )}
 
           <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-edge-soft pt-5">
             <button
@@ -243,14 +320,32 @@ export default function News() {
             >
               {t('Close')}
             </button>
-            <a
-              href={NEWS_SOURCE.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mono text-[11px] uppercase tracking-[0.14em] text-cyan"
-            >
-              {t('Read on {source}', { source: NEWS_SOURCE.name })} ↗
-            </a>
+            {open.source === 'discord' ? (
+              open.airline && (
+                <Link to={open.airline.href} className="mono text-[11px] uppercase tracking-[0.14em] text-cyan">
+                  {t('Visit {airline}', { airline: open.airline.name })} →
+                </Link>
+              )
+            ) : (
+              <a
+                href={NEWS_SOURCE.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mono text-[11px] uppercase tracking-[0.14em] text-cyan"
+              >
+                {t('Read on {source}', { source: NEWS_SOURCE.name })} ↗
+              </a>
+            )}
+            {isAdmin && open.source === 'discord' && (
+              <button
+                type="button"
+                disabled={hiding}
+                onClick={() => void toggleHidden(open)}
+                className="mono ml-auto text-[11px] uppercase tracking-[0.14em] text-ink-faint transition-colors hover:text-danger disabled:opacity-50"
+              >
+                {open.hidden ? t('Show on the site again') : t('Hide from the site')}
+              </button>
+            )}
           </div>
         </Modal>
       )}

@@ -1,0 +1,50 @@
+name: News from Discord
+
+# Reads #airlines-news on the EUA Discord and publishes new posts to the News
+# page. See database/scripts/discord_news.mjs for what one pass does.
+#
+# Secrets (Settings -> Secrets and variables -> Actions):
+#   DISCORD_BOT_TOKEN     the Echo Market bot's token; this only reads
+#   NEWS_AI_KEY           Gemini API key (free tier) for headlines and sorting
+#   SUPABASE_SECRET_KEY   a secret API key from Supabase, for writing stories
+#
+# GitHub may start a scheduled run some minutes late; nothing depends on it
+# being punctual.
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Read and sort, but publish nothing'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: discord-news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: database/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read the channel and publish
+        env:
+          SUPABASE_URL: https://ehthjudmsptplumafglo.supabase.co
+          NEWS_CHANNEL_ID: '1485752414014541975'
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          NEWS_AI_KEY: ${{ secrets.NEWS_AI_KEY }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: node database/scripts/discord_news.mjs

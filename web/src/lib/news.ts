@@ -59,6 +59,19 @@ export type Article = {
   emoji: string
   imageUrl: string | null
   featured: boolean
+  /** Where it came from. VAFeed when absent. */
+  source?: 'vafeed' | 'discord'
+  /** Discord stories: their database id, the post's own text, every picture. */
+  storyId?: string
+  body?: string
+  images?: string[]
+  /** The Article.id of the story this one follows up, when it is a reply. */
+  followUpOf?: string | null
+  /** The airline it is about, when that airline is on our roster. */
+  airline?: { name: string; href: string } | null
+  airlineNamed?: string | null
+  /** Only an admin is ever sent a hidden story, so they can restore it. */
+  hidden?: boolean
 }
 
 /* ------------------------------------------------------------------ */
