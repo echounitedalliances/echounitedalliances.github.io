@@ -9,11 +9,14 @@ name: News from Discord
 #   SUPABASE_SECRET_KEY   a secret API key from Supabase, for writing stories
 #
 # GitHub may start a scheduled run some minutes late; nothing depends on it
-# being punctual.
+# being punctual. Off the round minutes on purpose: GitHub drops scheduled
+# runs at :00/:10/... first when it is busy. The first schedule ('*/10') never
+# fired once in its first 6 hours (8 December 2026); changing the cron line
+# makes GitHub register it again.
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '4-59/10 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
