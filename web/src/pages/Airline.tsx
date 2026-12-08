@@ -24,6 +24,31 @@ import { divisionFromUrl, divisionPath } from '../lib/alliance'
 import { airlineTitle, usePageTitle } from '../lib/pageMeta'
 import NotFound from './NotFound'
 
+/**
+ * Every route pair a carrier flies, busiest first. PostgREST returns at most
+ * 1,000 rows a request and says nothing when it stops, and Ricky Airlines
+ * alone flies 4,469 pairs, so this reads page after page until one comes back
+ * short.
+ */
+async function allRoutePairs(uid: string): Promise<RoutePairRow[]> {
+  const page = 1000
+  const out: RoutePairRow[] = []
+  for (let from = 0; ; from += page) {
+    const { data, error } = await supabase
+      .from('v_route_pairs')
+      .select('airport_a, airport_b, departures_per_week, directions, sole_origin, fastest_minutes, cheapest_economy_usd')
+      .eq('airline_uid', uid)
+      .order('departures_per_week', { ascending: false })
+      .order('airport_a')
+      .order('airport_b')
+      .range(from, from + page - 1)
+    if (error || !data) break
+    out.push(...(data as RoutePairRow[]))
+    if (data.length < page) break
+  }
+  return out
+}
+
 export default function AirlinePage() {
   const { code: name = '', slug = '' } = useParams()
   const code = divisionFromUrl(name)
@@ -129,18 +154,15 @@ export default function AirlinePage() {
           .order('aircraft_count', { ascending: false }),
         // v_route_pairs, not v_routes: the latter is one row per direction, so
         // the table showed every route twice with half its departures each.
-        // Folding the pair in SQL also means this top-400 is the right 400.
-        supabase
-          .from('v_route_pairs')
-          .select('airport_a, airport_b, departures_per_week, directions, sole_origin, fastest_minutes, cheapest_economy_usd')
-          .eq('airline_uid', air.uid)
-          .order('departures_per_week', { ascending: false })
-          .limit(400),
+        // Every route, not the busiest 400: that cap hid the quietest routes of
+        // 208 carriers -- EUA's thrice-weekly London-Sao Paulo among them --
+        // from the table, the map and the count (8 December 2026).
+        allRoutePairs(air.uid),
         // Most carriers have no site of their own, so this returns no rows
         // far more often than it returns one.
         supabase.rpc('airline_site', { p_uid: air.uid }),
       ])
-      const routeRows = (r.data as RoutePairRow[]) ?? []
+      const routeRows = r
       setFleet((f.data as FleetRow[]) ?? [])
       setRoutes(routeRows)
       setSite(((w.data as MemberSiteRow[]) ?? [])[0] ?? null)
@@ -149,14 +171,22 @@ export default function AirlinePage() {
       // airports it actually touches, then build arcs from its routes.
       const codes = Array.from(
         new Set(routeRows.flatMap((x) => [x.airport_a, x.airport_b])),
-      ).slice(0, 400)
+      )
       if (codes.length) {
-        const { data: pts } = await supabase
-          .from('mv_airport_directory')
-          .select('iata_code, city_name, country_code, latitude, longitude, weekly_departures, carriers, hub_for')
-          .in('iata_code', codes)
+        // In batches: a carrier can touch over a thousand airports, and one
+        // in.(...) list that long makes a URL the server refuses.
+        const batches: string[][] = []
+        for (let i = 0; i < codes.length; i += 250) batches.push(codes.slice(i, i + 250))
+        const found = await Promise.all(
+          batches.map((batch) =>
+            supabase
+              .from('mv_airport_directory')
+              .select('iata_code, city_name, country_code, latitude, longitude, weekly_departures, carriers, hub_for')
+              .in('iata_code', batch),
+          ),
+        )
         const byCode = new Map(
-          ((pts as NetworkNode[]) ?? []).map((p) => [p.iata_code, p]),
+          found.flatMap((res) => (res.data as NetworkNode[]) ?? []).map((p) => [p.iata_code, p]),
         )
         setNodes(Array.from(byCode.values()).filter((p) => p.latitude != null))
         const accent = accentOf(air)
@@ -457,6 +487,9 @@ export default function AirlinePage() {
             <RouteMap
               arcs={mapMode === 'division' ? (divArcs ?? []) : arcs}
               nodes={mapMode === 'division' ? divNodes : nodes}
+              // A carrier's own map draws every route it flies; the default
+              // cap of 400 hid the rest of 208 carriers' networks.
+              maxArcs={mapMode === 'division' ? 700 : Math.max(400, arcs.length)}
               className="w-full"
               zoomOnFocus
               focusedAirport={ttAirport || null}

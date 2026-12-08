@@ -117,7 +117,9 @@ export default function RouteMap({
 
   const points = useMemo(
     () =>
-      nodes.slice(0, 700).map((n) => {
+      // Every airport passed in (the whole network is ~2,200): a cap of 700
+      // left 14 large carriers with airports on their map that had no dot to click.
+      nodes.slice(0, 2500).map((n) => {
         const [x, y] = project(n.latitude, n.longitude)
         return { n, x, y, r: Math.min(1.1 + Math.log10(n.weekly_departures + 1) * 0.8, 4) }
       }),
