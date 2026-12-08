@@ -77,6 +77,12 @@
   "carrier_code": "ASVS1",
   "division": "vilis"
  },
+ "046622dc-19e3-4fbf-aa49-6b7b54ead4bb": {
+  "airline_code": "AA",
+  "airline_name": "Ancient Airlines",
+  "carrier_code": "AAEO",
+  "division": "eos"
+ },
  "04726c3a-d9f1-4123-b1fe-3220a5b501fe": {
   "airline_code": "TA",
   "airline_name": "TropicAir",
@@ -221,6 +227,12 @@
   "carrier_code": "FT",
   "division": "rhea"
  },
+ "0aef4199-abc1-4255-b46c-ddc5b6043e23": {
+  "airline_code": "IA",
+  "airline_name": "A.I.A",
+  "carrier_code": "IAPX",
+  "division": "proxima"
+ },
  "0af167cd-3a42-41b6-84c7-df6849b3690f": {
   "airline_code": "SZ",
   "airline_name": "SUNBLOOM.KZ",
@@ -252,9 +264,9 @@
   "division": "elion"
  },
  "0c452f18-ba7d-4ce9-97ae-2f7183b9ce57": {
-  "airline_code": "RX",
-  "airline_name": "RoAir.us",
-  "carrier_code": "RXEN",
+  "airline_code": "WS",
+  "airline_name": "WestStar",
+  "carrier_code": "WS",
   "division": "elion"
  },
  "0c5ed312-080f-418e-aad5-21ba7086001c": {
@@ -384,9 +396,9 @@
   "division": "aegis"
  },
  "111d57c9-82d6-433e-b440-093387c52041": {
-  "airline_code": "75",
-  "airline_name": "Radiant airways",
-  "carrier_code": "75",
+  "airline_code": "AR",
+  "airline_name": "AmAir",
+  "carrier_code": "AREO",
   "division": "eos"
  },
  "11ca82cd-b803-40dd-b7fa-bcf2bf32b7d3": {
@@ -416,8 +428,8 @@
  "12d5dd92-d4cf-4a5b-b292-8e8a2b50808c": {
   "airline_code": "AR",
   "airline_name": "Aero Riwa",
-  "carrier_code": "ARAG1",
-  "division": "aegis"
+  "carrier_code": "ARPX",
+  "division": "proxima"
  },
  "138704fe-24fb-454c-b827-b066e34d0957": {
   "airline_code": "SW",
@@ -545,6 +557,12 @@
   "carrier_code": "CXEY1",
   "division": "elysium"
  },
+ "179acac7-363f-4622-8e5f-405b675aaa60": {
+  "airline_code": "AZ",
+  "airline_name": "Alitalia",
+  "carrier_code": "AZ",
+  "division": "elion"
+ },
  "17aa4400-7cef-479a-8131-4243ffd7b086": {
   "airline_code": "BC",
   "airline_name": "BlingoCityLink",
@@ -647,6 +665,12 @@
   "carrier_code": "CXAU",
   "division": "aura"
  },
+ "1c41f4bc-2001-4b7e-9198-9784d53a18bf": {
+  "airline_code": "SP",
+  "airline_name": "Polonia airways",
+  "carrier_code": "SPEN1",
+  "division": "elion"
+ },
  "1c606e8f-0d58-427d-b1f4-9fa370909fde": {
   "airline_code": "GH",
   "airline_name": "Romero",
@@ -670,6 +694,12 @@
   "airline_name": "SUNBLOOM",
   "carrier_code": "SBEY",
   "division": "elysium"
+ },
+ "1d5b9973-4565-40e9-9d3b-daa78d68d765": {
+  "airline_code": "F6",
+  "airline_name": "Air Fuyu",
+  "carrier_code": "F6",
+  "division": "proxima"
  },
  "1d61d8e7-3d31-4ae3-9ef9-8633258a23d2": {
   "airline_code": "VT",
@@ -772,6 +802,12 @@
   "airline_name": "Worldly Air Group",
   "carrier_code": "WD",
   "division": "elion"
+ },
+ "21c8ad5e-0781-4109-90b5-e2fd5ba11488": {
+  "airline_code": "NS",
+  "airline_name": "Northern star",
+  "carrier_code": "NSPX",
+  "division": "proxima"
  },
  "21f78445-39f8-48af-bfcb-15b946297d80": {
   "airline_code": "BS",
@@ -929,6 +965,12 @@
   "carrier_code": "RI",
   "division": "eos"
  },
+ "2741208d-8a8a-4a84-8ca3-c7e6a0f37bea": {
+  "airline_code": "KC",
+  "airline_name": "Kleeblatt City",
+  "carrier_code": "KCVH",
+  "division": "rhea"
+ },
  "2755e27e-b428-4a37-9306-c5b0fb093da8": {
   "airline_code": "VA",
   "airline_name": "Velocity Air",
@@ -1084,6 +1126,12 @@
   "airline_name": "Hong Airlines",
   "carrier_code": "HKPX",
   "division": "proxima"
+ },
+ "2e911257-f903-4848-b41c-6b38e794f82f": {
+  "airline_code": "J2",
+  "airline_name": "Jet2Holiday",
+  "carrier_code": "J2",
+  "division": "uzuri"
  },
  "2ef3daad-2e7b-4d5f-b228-4cf17fc9e273": {
   "airline_code": "IJ",
@@ -1272,9 +1320,9 @@
   "division": "elion"
  },
  "364db971-9e7a-484f-9044-23e48fdcb25f": {
-  "airline_code": "RA",
-  "airline_name": "RoAir.eu",
-  "carrier_code": "RAEY",
+  "airline_code": "PU",
+  "airline_name": "PINK UP!",
+  "carrier_code": "PU",
   "division": "elysium"
  },
  "366f65c8-e5ae-458e-8952-9c688c95e9b1": {
@@ -1415,6 +1463,12 @@
   "carrier_code": "DI",
   "division": "vilis"
  },
+ "3aa9180c-c931-407e-9653-3014c2fa6ca4": {
+  "airline_code": "CV",
+  "airline_name": "Caboverde airlines",
+  "carrier_code": "CVPX",
+  "division": "proxima"
+ },
  "3ac659fe-ac6b-4501-a1cb-0fc0c2af877e": {
   "airline_code": "H9",
   "airline_name": "Atlantic Sea Air",
@@ -1438,6 +1492,12 @@
   "airline_name": "KLM",
   "carrier_code": "KL",
   "division": "aegis"
+ },
+ "3bea1819-8f6c-41e6-8cae-b843d4bf4ae0": {
+  "airline_code": "TM",
+  "airline_name": "Tamawing",
+  "carrier_code": "TM",
+  "division": "aura"
  },
  "3bea1cee-5249-4699-b49b-0b98e813602f": {
   "airline_code": "DN",
@@ -1464,10 +1524,10 @@
   "division": "kyra"
  },
  "3c6ff0bc-b703-403d-8ef3-bc2784d96404": {
-  "airline_code": "AI",
-  "airline_name": "AIR INDIA",
-  "carrier_code": "AIPX",
-  "division": "proxima"
+  "airline_code": "2N",
+  "airline_name": "27 NOVAE",
+  "carrier_code": "2N",
+  "division": "uzuri"
  },
  "3c7a07de-6b9f-41e9-9c2a-60cee65780af": {
   "airline_code": "SI",
@@ -1480,6 +1540,12 @@
   "airline_name": "British Airways",
   "carrier_code": "BAAG",
   "division": "aegis"
+ },
+ "3ca2c9bb-5c87-471e-ae8d-80fa2a853e27": {
+  "airline_code": "BA",
+  "airline_name": "BlueJay Airways",
+  "carrier_code": "BAEN",
+  "division": "elion"
  },
  "3cfc94b2-1680-4f72-954e-5936b502e79c": {
   "airline_code": "DD",
@@ -1553,6 +1619,12 @@
   "carrier_code": "BLVH",
   "division": "rhea"
  },
+ "410307d5-3d47-45c3-bac2-d33e117041ed": {
+  "airline_code": "RA",
+  "airline_name": "Royal K Air",
+  "carrier_code": "RAEN",
+  "division": "elion"
+ },
  "410c6851-4a52-4cd2-911a-77db4d338bd0": {
   "airline_code": "PK",
   "airline_name": "PIA",
@@ -1582,6 +1654,12 @@
   "airline_name": "ALTARA",
   "carrier_code": "ALPX",
   "division": "proxima"
+ },
+ "42204d84-cc64-4fc7-9e7e-a4025610d756": {
+  "airline_code": "KK",
+  "airline_name": "Kitkat.com",
+  "carrier_code": "KK",
+  "division": "rhea"
  },
  "422a64a1-ccdb-426f-8875-bc38dc851160": {
   "airline_code": "TH",
@@ -1668,9 +1746,9 @@
   "division": "rhea"
  },
  "454ecbb2-7489-4813-be03-493e835924d0": {
-  "airline_code": "4I",
-  "airline_name": "Discover ID",
-  "carrier_code": "4I",
+  "airline_code": "SA",
+  "airline_name": "ZAMARA",
+  "carrier_code": "SAAU1",
   "division": "aura"
  },
  "457f2f33-522a-406a-8877-643edce98ba8": {
@@ -1811,6 +1889,12 @@
   "carrier_code": "BAEO",
   "division": "eos"
  },
+ "48ff3049-67df-4184-905b-c5b83185b666": {
+  "airline_code": "AE",
+  "airline_name": "Aero American",
+  "carrier_code": "AEUZ",
+  "division": "uzuri"
+ },
  "491b5c9e-477e-4a7a-b8c6-b86d0e2ca839": {
   "airline_code": "SA",
   "airline_name": "Sterling Airways",
@@ -1914,9 +1998,9 @@
   "division": "eos"
  },
  "4d5c5170-6a8f-49b8-ac19-0eb3aebf6fc5": {
-  "airline_code": "LS",
-  "airline_name": "ALAS",
-  "carrier_code": "LSEO",
+  "airline_code": "NU",
+  "airline_name": "Polynesian Nui",
+  "carrier_code": "NUEO",
   "division": "eos"
  },
  "4d9ed5a6-9825-4aa2-8cc6-358f8f22cd50": {
@@ -1991,6 +2075,12 @@
   "carrier_code": "LAEY",
   "division": "elysium"
  },
+ "4f11edaa-a54e-4b29-94ff-00c3171427e4": {
+  "airline_code": "PE",
+  "airline_name": "Play europe",
+  "carrier_code": "PEVH",
+  "division": "rhea"
+ },
  "4fc1da9f-e568-4feb-9329-dd8e76013489": {
   "airline_code": "HY",
   "airline_name": "Hyosan Airways",
@@ -2028,9 +2118,9 @@
   "division": "elion"
  },
  "50d60274-d2b6-4f4f-a139-2db37aa00cb9": {
-  "airline_code": "PR",
-  "airline_name": "Solaris vega",
-  "carrier_code": "PRVH",
+  "airline_code": "SN",
+  "airline_name": "Solaris nomadus",
+  "carrier_code": "SNVH",
   "division": "rhea"
  },
  "50dd16ed-c609-490d-81e2-331f41e69f43": {
@@ -2056,6 +2146,12 @@
   "airline_name": "Pingui",
   "carrier_code": "PI",
   "division": "rhea"
+ },
+ "5202818d-43d0-447a-9a59-ebb5a466c070": {
+  "airline_code": "VD",
+  "airline_name": "VisitDenmark.com",
+  "carrier_code": "VD",
+  "division": "elion"
  },
  "5257f251-711e-4acd-94eb-bf8ba507d18b": {
   "airline_code": "FT",
@@ -2111,6 +2207,12 @@
   "carrier_code": "SAUZ",
   "division": "uzuri"
  },
+ "544ba93d-bbce-4405-b737-fac7cb3ccbf8": {
+  "airline_code": "69",
+  "airline_name": "OnlyWings",
+  "carrier_code": "69",
+  "division": "elysium"
+ },
  "54896133-cebe-49c4-9234-2cd07fde5842": {
   "airline_code": "F7",
   "airline_name": "FUN! Vienna",
@@ -2144,7 +2246,7 @@
  "55fd2070-11b4-46c4-bc38-e0f641bbc82e": {
   "airline_code": "LL",
   "airline_name": "LumeLink",
-  "carrier_code": "LL",
+  "carrier_code": "LLKY",
   "division": "kyra"
  },
  "5604f682-71b7-4ebb-bc9d-e3496a212ac5": {
@@ -2183,6 +2285,12 @@
   "carrier_code": "GAVH1",
   "division": "rhea"
  },
+ "575f19d6-1c28-48c9-abc7-07004c2506b1": {
+  "airline_code": "OS",
+  "airline_name": "Ossiestar Airlines",
+  "carrier_code": "OSAU",
+  "division": "aura"
+ },
  "57c1d2db-3e60-448f-881e-aeae6ac97533": {
   "airline_code": "KY",
   "airline_name": "ImaraAir",
@@ -2193,7 +2301,7 @@
   "airline_code": "FI",
   "airline_name": "Forward Air",
   "carrier_code": "FI",
-  "division": "aegis"
+  "division": "elion"
  },
  "5837a8f2-4f35-4475-bf00-bffe01071a23": {
   "airline_code": "BF",
@@ -2262,9 +2370,9 @@
   "division": "aura"
  },
  "5a8081f2-19ca-452d-86c2-8d8bc4cddae0": {
-  "airline_code": "BN",
-  "airline_name": "BNI",
-  "carrier_code": "BNAG",
+  "airline_code": "NA",
+  "airline_name": "NovaTech Aether",
+  "carrier_code": "NAAG2",
   "division": "aegis"
  },
  "5abdc749-ffe9-41ce-814e-bca2c6b438ce": {
@@ -2311,7 +2419,7 @@
  },
  "5c055431-e120-4c17-bdef-590f3a90356d": {
   "airline_code": "LB",
-  "airline_name": "Liberty Airlines",
+  "airline_name": "Meridian Airlines",
   "carrier_code": "LBEO",
   "division": "eos"
  },
@@ -2408,8 +2516,8 @@
  "5fb2ec6c-78c6-4a1c-a257-25aecc0eb4d8": {
   "airline_code": "KA",
   "airline_name": "Kleeblatt Airlines",
-  "carrier_code": "KAVH1",
-  "division": "rhea"
+  "carrier_code": "KAKY1",
+  "division": "kyra"
  },
  "6031f612-52e7-4808-93e5-3e8fb4d07dec": {
   "airline_code": "TP",
@@ -2484,10 +2592,10 @@
   "division": "rhea"
  },
  "642f0aea-7ae8-4dc5-a6e8-58cb5d12206a": {
-  "airline_code": "HU",
-  "airline_name": "Ufuk Hava Yolları",
-  "carrier_code": "HU",
-  "division": "aura"
+  "airline_code": "BJ",
+  "airline_name": "first airservices",
+  "carrier_code": "BJAG",
+  "division": "aegis"
  },
  "646a9b8a-1ecb-44f2-a40a-83c929cfb722": {
   "airline_code": "AV",
@@ -2548,6 +2656,12 @@
   "airline_name": "Crown",
   "carrier_code": "CRAU1",
   "division": "aura"
+ },
+ "66c353f2-204b-4ff7-b04c-645424b3f5dc": {
+  "airline_code": "EM",
+  "airline_name": "Éirejet Maple",
+  "carrier_code": "EM",
+  "division": "uzuri"
  },
  "66caba4f-2ee4-4e5a-a8e0-3b8daebc8907": {
   "airline_code": "ND",
@@ -2641,9 +2755,9 @@
  },
  "6a24f84e-1632-4b1f-8b68-efad23451901": {
   "airline_code": "PR",
-  "airline_name": "Play regional",
-  "carrier_code": "PRUZ",
-  "division": "uzuri"
+  "airline_name": "Play euroflyer",
+  "carrier_code": "PRVH",
+  "division": "rhea"
  },
  "6a46b698-2e05-410d-be97-651468ea6c9c": {
   "airline_code": "EJ",
@@ -2721,6 +2835,12 @@
   "airline_code": "AC",
   "airline_name": "Aero Caribbean",
   "carrier_code": "ACEN2",
+  "division": "elion"
+ },
+ "6cb15a03-0a08-4255-b776-669090dd2f23": {
+  "airline_code": "CY",
+  "airline_name": "CYPRUS AIRWAYS",
+  "carrier_code": "CY",
   "division": "elion"
  },
  "6cd1e9e8-fc8c-441a-9bfb-1f0565aa4ac6": {
@@ -2813,6 +2933,12 @@
   "carrier_code": "RDVS",
   "division": "vilis"
  },
+ "70952332-448d-4b59-9764-074524cd3a0b": {
+  "airline_code": "ES",
+  "airline_name": "EuroSky",
+  "carrier_code": "ESEO",
+  "division": "eos"
+ },
  "70b881b9-4c76-466f-906c-e0347f723eb0": {
   "airline_code": "CP",
   "airline_name": "Crown Pacific",
@@ -2843,11 +2969,23 @@
   "carrier_code": "AKAG",
   "division": "aegis"
  },
+ "71492b4b-6a99-476c-9604-c018baaf1a39": {
+  "airline_code": "HR",
+  "airline_name": "Horizon Airlines",
+  "carrier_code": "HRAG",
+  "division": "aegis"
+ },
  "714e84f4-51b9-435c-9c84-d579654afd26": {
   "airline_code": "CW",
   "airline_name": "Crest Airways",
   "carrier_code": "CWEN",
   "division": "elion"
+ },
+ "715e9ab1-71d5-4c0f-a1a9-50875843e3d8": {
+  "airline_code": "PP",
+  "airline_name": "Play pacific",
+  "carrier_code": "PPVH",
+  "division": "rhea"
  },
  "7161dd99-f487-4203-85f2-34ce91d946fa": {
   "airline_code": "JD",
@@ -2872,6 +3010,12 @@
   "airline_name": "Ivory Horizon Air",
   "carrier_code": "IH",
   "division": "proxima"
+ },
+ "720225df-45fc-4fb3-96f5-f50a3b701244": {
+  "airline_code": "EE",
+  "airline_name": "FlyEcho Express",
+  "carrier_code": "EE",
+  "division": "elysium"
  },
  "720eb338-cad2-4c6f-a9a0-a90cf6f72d58": {
   "airline_code": "FA",
@@ -2964,9 +3108,9 @@
   "division": "aegis"
  },
  "754313df-778d-4271-97b1-116e074e1fa5": {
-  "airline_code": "RF",
-  "airline_name": "ONE Aura",
-  "carrier_code": "RFAU",
+  "airline_code": "OA",
+  "airline_name": "ONE Arabia",
+  "carrier_code": "OAAU",
   "division": "aura"
  },
  "754a2f59-1faa-41c4-b2b1-5c4d76e6da1e": {
@@ -3107,6 +3251,12 @@
   "carrier_code": "RAAU1",
   "division": "aura"
  },
+ "7a8300ab-5de8-449a-ac55-2bd6d64abec7": {
+  "airline_code": "AS",
+  "airline_name": "Air Siam",
+  "carrier_code": "ASEO",
+  "division": "eos"
+ },
  "7a90d12c-8975-4fa4-b497-ca6529f7bb72": {
   "airline_code": "PV",
   "airline_name": "PalmVision Air",
@@ -3142,6 +3292,12 @@
   "airline_name": "Sveora Airways",
   "carrier_code": "SVPX1",
   "division": "proxima"
+ },
+ "7bd5489b-40ea-48fd-bc8a-baa333dbee2c": {
+  "airline_code": "CR",
+  "airline_name": "Cunard Line Intl.",
+  "carrier_code": "CRUZ",
+  "division": "uzuri"
  },
  "7bf7fb6b-5167-44cc-890f-b7e11dacce3d": {
   "airline_code": "AU",
@@ -3241,7 +3397,7 @@
  },
  "7f99c158-0686-487d-92f4-ee7fbecfc7f3": {
   "airline_code": "SG",
-  "airline_name": "Anansie",
+  "airline_name": "Northern Airlines",
   "carrier_code": "SGVH",
   "division": "rhea"
  },
@@ -3311,11 +3467,17 @@
   "carrier_code": "FK",
   "division": "kyra"
  },
+ "820e8f69-998b-4f64-90ec-960c35498da6": {
+  "airline_code": "SA",
+  "airline_name": "StarAfrica Airways",
+  "carrier_code": "SAAU2",
+  "division": "aura"
+ },
  "8212d2f9-2767-42cf-a673-76034085e967": {
   "airline_code": "LA",
   "airline_name": "Lanfranco Airways",
-  "carrier_code": "LAUZ",
-  "division": "uzuri"
+  "carrier_code": "LAKY1",
+  "division": "kyra"
  },
  "82138e65-8dd5-4881-92f7-5f2f3c403dc7": {
   "airline_code": "2B",
@@ -3388,6 +3550,12 @@
   "airline_name": "Karakoram Oriental",
   "carrier_code": "KJ",
   "division": "aura"
+ },
+ "8524e4f2-5ba5-4f7a-898d-39c8934855e4": {
+  "airline_code": "LN",
+  "airline_name": "Luxury Airlines",
+  "carrier_code": "LNPX",
+  "division": "proxima"
  },
  "8549288e-a457-4faa-958b-3295ac938791": {
   "airline_code": "AL",
@@ -3509,6 +3677,12 @@
   "carrier_code": "GOAG",
   "division": "aegis"
  },
+ "8926e092-9900-42d4-9679-1ac8eb6582d4": {
+  "airline_code": "PL",
+  "airline_name": "Phinox Airlines",
+  "carrier_code": "PLPX",
+  "division": "proxima"
+ },
  "894f0dd3-48ff-4117-a0e3-6bd24eaa8b81": {
   "airline_code": "FX",
   "airline_name": "Bengal Airlines",
@@ -3542,8 +3716,8 @@
  "8ace1434-a2e4-45fe-bcaa-f13a4419b42c": {
   "airline_code": "GP",
   "airline_name": "Grand Pacifica Air",
-  "carrier_code": "GPEO",
-  "division": "eos"
+  "carrier_code": "GPPX",
+  "division": "proxima"
  },
  "8ae6b766-01c3-444a-9100-d27a6ae8e1b3": {
   "airline_code": "SL",
@@ -3564,9 +3738,9 @@
   "division": "elion"
  },
  "8b1d9153-0d34-451a-b170-9525a0e64fbf": {
-  "airline_code": "VC",
-  "airline_name": "Air Vostok",
-  "carrier_code": "VC",
+  "airline_code": "NN",
+  "airline_name": "Northeast",
+  "carrier_code": "NNEO",
   "division": "eos"
  },
  "8b317480-ac2c-421b-8b5f-487a95306f8b": {
@@ -3641,6 +3815,12 @@
   "carrier_code": "AD",
   "division": "vilis"
  },
+ "8ec4a964-1e4c-4990-84cf-1f5bf66012b2": {
+  "airline_code": "SA",
+  "airline_name": "Sky Airways",
+  "carrier_code": "SAEY",
+  "division": "elysium"
+ },
  "8f5e6595-8be1-4b55-97a0-37b26799211f": {
   "airline_code": "EA",
   "airline_name": "EamesAir",
@@ -3671,11 +3851,23 @@
   "carrier_code": "TEUZ",
   "division": "uzuri"
  },
+ "9062dc14-4cf2-4f59-ab77-5dedad56fd85": {
+  "airline_code": "NU",
+  "airline_name": "Nui Loa",
+  "carrier_code": "NUAU",
+  "division": "aura"
+ },
  "90781a97-312d-4859-b47e-de05e9345b4d": {
   "airline_code": "CJ",
   "airline_name": "CôteJet",
   "carrier_code": "CJ",
   "division": "vilis"
+ },
+ "9082d2d7-ec72-4104-b367-6706b9c3ba3e": {
+  "airline_code": "SA",
+  "airline_name": "Sovereign Airways",
+  "carrier_code": "SAKY",
+  "division": "kyra"
  },
  "90b50dae-4c2f-4e2d-a549-4a2fe419eb65": {
   "airline_code": "RE",
@@ -3695,10 +3887,16 @@
   "carrier_code": "WNVH",
   "division": "rhea"
  },
+ "9167ab6f-4008-4287-b124-81e5c64c8dbe": {
+  "airline_code": "LB",
+  "airline_name": "Liberty Airlines",
+  "carrier_code": "LBAU",
+  "division": "aura"
+ },
  "91814d64-9de2-4b9d-9053-6388f62b227d": {
-  "airline_code": "GS",
-  "airline_name": "agoda airlines",
-  "carrier_code": "GS",
+  "airline_code": "ZZ",
+  "airline_name": null,
+  "carrier_code": "ZZVS",
   "division": "vilis"
  },
  "91bdd24b-83fd-4140-9590-0a88800b67b0": {
@@ -3732,9 +3930,9 @@
   "division": "kyra"
  },
  "9334807e-a1ce-409d-b034-b65b957f34a5": {
-  "airline_code": "NX",
+  "airline_code": "SW",
   "airline_name": "NordX",
-  "carrier_code": "NXUZ",
+  "carrier_code": "SWUZ",
   "division": "uzuri"
  },
  "933c42c8-e5e6-4a0b-8f18-03dadac70c8a": {
@@ -3881,6 +4079,12 @@
   "carrier_code": "LAUZ1",
   "division": "uzuri"
  },
+ "9a3e00b7-962e-41ee-ab87-701aadbda87d": {
+  "airline_code": "AM",
+  "airline_name": "ASTRUM",
+  "carrier_code": "AMVS",
+  "division": "vilis"
+ },
  "9a827a2f-313a-49a9-8b28-f830bd66f95c": {
   "airline_code": "HY",
   "airline_name": "Air Chariot",
@@ -3898,6 +4102,12 @@
   "airline_name": "ASTARA",
   "carrier_code": "ATUZ1",
   "division": "uzuri"
+ },
+ "9aed88c4-6bfb-4369-9446-8621683ad220": {
+  "airline_code": "TA",
+  "airline_name": "TanahAir",
+  "carrier_code": "TAEO2",
+  "division": "eos"
  },
  "9af774f3-7483-42c6-a4e0-f3e8d0254003": {
   "airline_code": "WA",
@@ -3953,10 +4163,22 @@
   "carrier_code": "LK",
   "division": "elion"
  },
+ "9be68cb0-38bf-435c-a0d9-134393f824d3": {
+  "airline_code": "RW",
+  "airline_name": "Redwood Airlines",
+  "carrier_code": "RW",
+  "division": "kyra"
+ },
  "9be7b3ff-1e9f-44af-8a95-e3e72f703610": {
   "airline_code": "XA",
   "airline_name": "Phoenix Airlines",
   "carrier_code": "XA",
+  "division": "proxima"
+ },
+ "9c22c005-f698-4c4f-96af-6f4aff2f8dae": {
+  "airline_code": "NA",
+  "airline_name": "Norfolk Airlines",
+  "carrier_code": "NAPX",
   "division": "proxima"
  },
  "9c9f5ba4-1540-411e-a0f9-039c285ce048": {
@@ -4019,6 +4241,12 @@
   "carrier_code": "HAAG",
   "division": "aegis"
  },
+ "9ee70fe0-72e4-4082-8585-6617fbf2d352": {
+  "airline_code": "HS",
+  "airline_name": "GERMANIC",
+  "carrier_code": "HSAG",
+  "division": "aegis"
+ },
  "9f09b8fc-e8d0-4d6d-a784-05b06e0737ac": {
   "airline_code": "TI",
   "airline_name": "Italiano Airways",
@@ -4070,8 +4298,8 @@
  "9f92d192-fb07-411d-bd4a-e1e6df00d319": {
   "airline_code": "EO",
   "airline_name": "EuroGo",
-  "carrier_code": "EO",
-  "division": "aegis"
+  "carrier_code": "EOUZ",
+  "division": "uzuri"
  },
  "9f9e3bc7-e351-40d5-b8ff-9ec7c347a17a": {
   "airline_code": "00",
@@ -4104,9 +4332,9 @@
   "division": "aura"
  },
  "9fff4f36-41a3-4c23-8e82-f4386033844a": {
-  "airline_code": "N4",
-  "airline_name": "Northernstar",
-  "carrier_code": "N4",
+  "airline_code": "G4",
+  "airline_name": "Flypals!",
+  "carrier_code": "G4",
   "division": "elion"
  },
  "a00028b6-b584-4078-89db-11a37238dd6d": {
@@ -4254,9 +4482,9 @@
   "division": "elion"
  },
  "a5ecde56-84bf-4d90-a369-331ecd9c700e": {
-  "airline_code": "TA",
-  "airline_name": "Air Tokyo",
-  "carrier_code": "TAUZ",
+  "airline_code": "PR",
+  "airline_name": "Air Paris",
+  "carrier_code": "PRUZ",
   "division": "uzuri"
  },
  "a5ef07b5-702d-4980-b543-edaae1ceccff": {
@@ -4355,10 +4583,16 @@
   "carrier_code": "A1VS",
   "division": "vilis"
  },
+ "a9fb0a44-554d-42e8-a9fd-91efe71ccac5": {
+  "airline_code": "FX",
+  "airline_name": "Fox Airline",
+  "carrier_code": "FXVH",
+  "division": "rhea"
+ },
  "aa494d87-7cb3-438e-8a33-74af8a74e541": {
-  "airline_code": "CR",
-  "airline_name": "Christmas Air",
-  "carrier_code": "CRAG1",
+  "airline_code": "BU",
+  "airline_name": "Bariway UK",
+  "carrier_code": "BUAG",
   "division": "aegis"
  },
  "aa806afb-6038-4f91-b874-433480fe41bd": {
@@ -4481,6 +4715,12 @@
   "carrier_code": "EKEY3",
   "division": "elysium"
  },
+ "af6631d7-a148-49c7-81b6-b80d54d8db40": {
+  "airline_code": "EU",
+  "airline_name": "EUA",
+  "carrier_code": "EUKY",
+  "division": "kyra"
+ },
  "af77b94d-28b9-426f-af96-bb5dab7b0727": {
   "airline_code": "BY",
   "airline_name": "Inter Bavaria Air",
@@ -4562,8 +4802,8 @@
  "b2d621d7-80ba-4857-9a52-20c0471c082e": {
   "airline_code": "RJ",
   "airline_name": "RJet",
-  "carrier_code": "RJEN",
-  "division": "elion"
+  "carrier_code": "RJAU",
+  "division": "aura"
  },
  "b342ec0a-23b6-4498-b94c-efd36b3e267e": {
   "airline_code": "MY",
@@ -4686,14 +4926,14 @@
   "division": "proxima"
  },
  "b86b98ea-c7af-4322-878c-d779ce7af34b": {
-  "airline_code": "OJ",
-  "airline_name": "GREEKBREEZE",
-  "carrier_code": "OJAG",
-  "division": "aegis"
+  "airline_code": "KJ",
+  "airline_name": "KABUL AIRWAYS",
+  "carrier_code": "KJUZ",
+  "division": "uzuri"
  },
  "b8a1a913-4ba5-4c32-b2c5-da61df9700ca": {
   "airline_code": "BL",
-  "airline_name": "LATAM Air",
+  "airline_name": "BESLAI",
   "carrier_code": "BLVH3",
   "division": "rhea"
  },
@@ -4883,6 +5123,12 @@
   "carrier_code": "ATEO",
   "division": "eos"
  },
+ "bfad4308-955d-4d2d-b790-0c192611fddf": {
+  "airline_code": "AP",
+  "airline_name": "Alpenair",
+  "carrier_code": "APPX1",
+  "division": "proxima"
+ },
  "bfd4f637-5a35-4337-bc65-5419e97cbf0f": {
   "airline_code": "HP",
   "airline_name": "H AIR Pacific",
@@ -4917,7 +5163,7 @@
   "airline_code": "AY",
   "airline_name": "AmeriFly",
   "carrier_code": "AY",
-  "division": "aegis"
+  "division": "rhea"
  },
  "c17faaf5-898b-4140-a524-13ce3e1f4df0": {
   "airline_code": "RA",
@@ -5082,10 +5328,16 @@
   "division": "kyra"
  },
  "c7df4324-0222-4714-a2e1-899e63f3b9ab": {
-  "airline_code": "BA",
-  "airline_name": "Belgian Airways",
-  "carrier_code": "BAAU",
+  "airline_code": "C9",
+  "airline_name": "Central Airlines",
+  "carrier_code": "C9",
   "division": "aura"
+ },
+ "c7fed4a6-85d1-4372-b93f-f51d5037e2f9": {
+  "airline_code": "XE",
+  "airline_name": "Little Europa",
+  "carrier_code": "XEEO",
+  "division": "eos"
  },
  "c83aad90-f45e-45d1-be88-e5b2de4d08ce": {
   "airline_code": "CG",
@@ -5215,7 +5467,7 @@
  },
  "ccc2cddd-d1b5-4c5a-b02c-07d22e308e0f": {
   "airline_code": "UK",
-  "airline_name": "National Airways",
+  "airline_name": "Sovereign Airways",
   "carrier_code": "UK",
   "division": "rhea"
  },
@@ -5240,8 +5492,8 @@
  "cdad2923-721e-4a02-8179-4a1ac107a26a": {
   "airline_code": "ZA",
   "airline_name": "Zipang Airlines",
-  "carrier_code": "ZAKY",
-  "division": "kyra"
+  "carrier_code": "ZAEN",
+  "division": "elion"
  },
  "cdb6d4c7-c16a-45bd-a74b-6aa6cffc8dda": {
   "airline_code": "ZX",
@@ -5381,6 +5633,12 @@
   "carrier_code": "NAAG3",
   "division": "aegis"
  },
+ "d1074084-2a62-4184-9a84-57103c479942": {
+  "airline_code": "SL",
+  "airline_name": "Air Salis",
+  "carrier_code": "SLVS",
+  "division": "vilis"
+ },
  "d153e1a8-3e42-42fc-81e9-7d4432907317": {
   "airline_code": "KA",
   "airline_name": "Kourtia Airlines",
@@ -5483,6 +5741,12 @@
   "carrier_code": "VTPX",
   "division": "proxima"
  },
+ "d49a6a94-31a2-4f5e-9b99-2ac3016f65f9": {
+  "airline_code": "HR",
+  "airline_name": "HANKOOK AIR",
+  "carrier_code": "HRVH",
+  "division": "rhea"
+ },
  "d4b7537f-91b7-4254-b153-60329a7b4718": {
   "airline_code": "AR",
   "airline_name": "Air Arirang",
@@ -5573,6 +5837,12 @@
   "carrier_code": "PRVH",
   "division": "rhea"
  },
+ "d81bcc88-717b-4837-895c-699e70d2ceef": {
+  "airline_code": "SF",
+  "airline_name": "Snowfox",
+  "carrier_code": "SF",
+  "division": "rhea"
+ },
  "d89be622-8abd-428d-9501-c53890d4e198": {
   "airline_code": "CR",
   "airline_name": "LACSA",
@@ -5601,6 +5871,12 @@
   "airline_code": "AA",
   "airline_name": "Air Albert",
   "carrier_code": "AAEO1",
+  "division": "eos"
+ },
+ "dc5d66df-1f66-4826-bd6f-375e64f89bc6": {
+  "airline_code": "6R",
+  "airline_name": "Middle East Corp.",
+  "carrier_code": "6R",
   "division": "eos"
  },
  "dc8caf65-e956-4509-a27a-076cdd6997df": {
@@ -5767,7 +6043,7 @@
  },
  "e36dda7a-f3c8-45b8-9179-373c5ea322fc": {
   "airline_code": "67",
-  "airline_name": "Ronin Airlines",
+  "airline_name": "Kronin Airways",
   "carrier_code": "67",
   "division": "elion"
  },
@@ -6012,9 +6288,9 @@
   "division": "elion"
  },
  "eb06c982-fdea-4f2f-81d8-5e69e15080a4": {
-  "airline_code": "HT",
-  "airline_name": "Heston Airlines",
-  "carrier_code": "HT",
+  "airline_code": "BS",
+  "airline_name": "Bariway Air",
+  "carrier_code": "BSPX",
   "division": "proxima"
  },
  "eb8eac2c-1bd0-4556-ad83-2ddc84a9686f": {
@@ -6082,6 +6358,12 @@
   "airline_name": "Vice Airways",
   "carrier_code": "MC",
   "division": "kyra"
+ },
+ "edbf147d-c27e-4159-8275-78050c6966ce": {
+  "airline_code": "CR",
+  "airline_name": "Crown Atlantic",
+  "carrier_code": "CRUZ1",
+  "division": "uzuri"
  },
  "edbf68e6-8429-404c-8b4c-73f68bd2aaa6": {
   "airline_code": "PM",
@@ -6275,6 +6557,12 @@
   "carrier_code": "A2VS",
   "division": "vilis"
  },
+ "f5721cfd-0e41-4996-9a37-771df029f155": {
+  "airline_code": "GZ",
+  "airline_name": "German Airlines",
+  "carrier_code": "GZAG",
+  "division": "aegis"
+ },
  "f58366c6-cd9e-4f2a-a0be-74e1e680bc16": {
   "airline_code": "FK",
   "airline_name": "Falcon Airlines",
@@ -6282,9 +6570,9 @@
   "division": "aegis"
  },
  "f62150a0-3938-41a1-aef2-e88f4a11c826": {
-  "airline_code": "OP",
-  "airline_name": "Oppo NT",
-  "carrier_code": "OP",
+  "airline_code": "NH",
+  "airline_name": "NovaTech Horizon",
+  "carrier_code": "NHVH",
   "division": "rhea"
  },
  "f6638a21-4606-4721-9387-368e6b47f7e5": {
@@ -6298,6 +6586,12 @@
   "airline_name": "Missisippi",
   "carrier_code": "M9",
   "division": "rhea"
+ },
+ "f6b1da34-8707-4399-987e-09fbddc32e0d": {
+  "airline_code": "CJ",
+  "airline_name": "CôteJet",
+  "carrier_code": "CJ",
+  "division": "vilis"
  },
  "f6ee81a1-3cb2-413c-8693-f1d00eacb465": {
   "airline_code": "FD",
@@ -6371,6 +6665,12 @@
   "carrier_code": "BH",
   "division": "eos"
  },
+ "f8c0e508-1bfb-4567-a9aa-d0eb05c25fa8": {
+  "airline_code": "HG",
+  "airline_name": "Hangul Air",
+  "carrier_code": "HG",
+  "division": "eos"
+ },
  "f8e58644-af41-4ed0-90e9-99297feac351": {
   "airline_code": "MI",
   "airline_name": "Air Ándalus",
@@ -6392,8 +6692,8 @@
  "f9f67bc5-a668-42d9-b6ff-8d84ec449337": {
   "airline_code": "NA",
   "airline_name": "NetworkAfrica",
-  "carrier_code": "NAAG2",
-  "division": "aegis"
+  "carrier_code": "NAKY",
+  "division": "kyra"
  },
  "fa8b08fa-f41a-44f2-9ae7-c5d92659aa1f": {
   "airline_code": "EC",
@@ -6542,8 +6842,8 @@
  "ffc6c811-2454-41e7-957e-25fbb82b4b7a": {
   "airline_code": "SS",
   "airline_name": "Swirl Airlines",
-  "carrier_code": "SSKY",
-  "division": "kyra"
+  "carrier_code": "SS",
+  "division": "aura"
  },
  "ffce4a85-0bca-414f-9567-91ff1f1d194b": {
   "airline_code": "S4",

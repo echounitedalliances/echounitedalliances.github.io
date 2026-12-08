@@ -56,10 +56,15 @@ select distinct on (l.origin_iata, d.dow, l.departure_minute)
   join public.airlines a on a.uid = l.airline_uid and a.is_published
   join public.flights  f on f.flight_id = l.flight_id
   join public.airports ap on ap.iata_code = l.destination_iata
-  cross join generate_series(0, 6) d(dow)
+  cross join (select {dow} as dow) d
  where (l.departure_days_mask::int >> d.dow) & 1 = 1
  order by l.origin_iata, d.dow, l.departure_minute, a.carrier_code, 5
 """
+# Run once per day of the week ({dow} = 0..6) and concatenated: one query over
+# all seven days sorts ~7M rows and, on the free plan's disk, ran out of room
+# for its temporary files (8 December 2026). Per day the sort is a seventh of
+# that, and since main() groups the rows by airport, each airport's slots still
+# come out in day, then time, order -- the same files as before.
 
 # The board's own airport, and how each destination is labelled on it.
 ORIGINS_SQL = """
@@ -153,6 +158,10 @@ def dump(name: str, sql: str) -> list[list[str]]:
     subprocess.run(
         [psql_exe(), connection_string(), '-X', '-q', '-v', 'ON_ERROR_STOP=1',
          '-c', 'set statement_timeout = 0',
+         # Sort in memory where possible, and in one process: parallel workers
+         # each spill their own temporary files, which the disk cannot hold.
+         '-c', 'set max_parallel_workers_per_gather = 0',
+         '-c', "set work_mem = '128MB'",
          '-c', f"\\copy ({one_line}) to '{path.as_posix()}' with (format csv)"],
         check=True, env=env)
     with path.open(encoding='utf-8', newline='') as f:
@@ -171,7 +180,7 @@ def nint(v: str):
 
 def main() -> None:
     print('==> reading the schedule out of mv_legs', flush=True)
-    board = dump('board', BOARD_SQL)
+    board = [r for dow in range(7) for r in dump(f'board_{dow}', BOARD_SQL.replace('{dow}', str(dow)))]
     origins = {r[0]: (r[1], r[2] or None) for r in dump('origins', ORIGINS_SQL)}
     places = {r[0]: r[1] for r in dump('places', PLACES_SQL)}
     airlines = {r[0]: r[1:] for r in dump('airlines', AIRLINES_SQL)}

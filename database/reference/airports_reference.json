@@ -829,16 +829,6 @@
   "tz": "Africa/Maputo",
   "tz_source": "dataset"
  },
- "APO": {
-  "city": "Carepa",
-  "country": "CO",
-  "iata": "APO",
-  "lat": 7.81196,
-  "lon": -76.7164,
-  "name": "Antonio Roldán Betancur Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "APW": {
   "city": "Apia",
   "country": "WS",
@@ -1087,16 +1077,6 @@
   "lon": -70.014281,
   "name": "Queen Beatrix International Airport",
   "tz": "America/Aruba",
-  "tz_source": "dataset"
- },
- "AUC": {
-  "city": "Arauca",
-  "country": "CO",
-  "iata": "AUC",
-  "lat": 7.06888,
-  "lon": -70.7369,
-  "name": "Santiago Perez Airport",
-  "tz": "America/Bogota",
   "tz_source": "dataset"
  },
  "AUH": {
@@ -5499,16 +5479,6 @@
   "tz": "Asia/Shanghai",
   "tz_source": "dataset"
  },
- "EOH": {
-  "city": "Medellín",
-  "country": "CO",
-  "iata": "EOH",
-  "lat": 6.219686,
-  "lon": -75.590597,
-  "name": "Enrique Olaya Herrera Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "ERC": {
   "city": "Erzincan",
   "country": "TR",
@@ -5887,16 +5857,6 @@
   "lon": 140.43099975585938,
   "name": "Fukushima Airport",
   "tz": "Asia/Tokyo",
-  "tz_source": "dataset"
- },
- "FLA": {
-  "city": "Florencia",
-  "country": "CO",
-  "iata": "FLA",
-  "lat": 1.58919,
-  "lon": -75.5644,
-  "name": "Gustavo Artunduaga Paredes Airport",
-  "tz": "America/Bogota",
   "tz_source": "dataset"
  },
  "FLG": {
@@ -9657,16 +9617,6 @@
   "lon": 115.90271,
   "name": "Nanchang Changbei International Airport",
   "tz": "Asia/Shanghai",
-  "tz_source": "dataset"
- },
- "KHS": {
-  "city": "Khasab",
-  "country": "OM",
-  "iata": "KHS",
-  "lat": 26.171,
-  "lon": 56.240601,
-  "name": "Khasab Airport",
-  "tz": "Asia/Muscat",
   "tz_source": "dataset"
  },
  "KHV": {
@@ -13529,16 +13479,6 @@
   "tz": "America/Argentina/Salta",
   "tz_source": "dataset"
  },
- "NQU": {
-  "city": "Nuquí",
-  "country": "CO",
-  "iata": "NQU",
-  "lat": 5.710348,
-  "lon": -77.261868,
-  "name": "Reyes Murillo Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "NQY": {
   "city": "Newquay",
   "country": "GB",
@@ -13829,16 +13769,6 @@
   "tz": "Asia/Tokyo",
   "tz_source": "dataset"
  },
- "OCC": {
-  "city": "Coca",
-  "country": "EC",
-  "iata": "OCC",
-  "lat": -0.462886,
-  "lon": -76.986801,
-  "name": "Francisco De Orellana Airport",
-  "tz": "America/Guayaquil",
-  "tz_source": "dataset"
- },
  "OCM": {
   "city": null,
   "country": "AU",
@@ -14047,16 +13977,6 @@
   "lon": 45.0686988831,
   "name": "Urmia Airport",
   "tz": "Asia/Tehran",
-  "tz_source": "dataset"
- },
- "OMM": {
-  "city": "Marmul",
-  "country": "OM",
-  "iata": "OMM",
-  "lat": 18.138999,
-  "lon": 55.179005,
-  "name": "Marmul Airport",
-  "tz": "Asia/Muscat",
   "tz_source": "dataset"
  },
  "OMO": {
@@ -15529,16 +15449,6 @@
   "tz": "Asia/Seoul",
   "tz_source": "dataset"
  },
- "PUU": {
-  "city": "Puerto Asís",
-  "country": "CO",
-  "iata": "PUU",
-  "lat": 0.505228,
-  "lon": -76.5008,
-  "name": "Tres De Mayo Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "PUW": {
   "city": "Pullman",
   "country": "US",
@@ -15768,16 +15678,6 @@
   "name": "Akwa Ibom International Airport",
   "tz": "Africa/Lagos",
   "tz_source": "country_default"
- },
- "RAB": {
-  "city": "Kokopo",
-  "country": "PG",
-  "iata": "RAB",
-  "lat": -4.34046,
-  "lon": 152.380005,
-  "name": "Tokua Airport",
-  "tz": "Pacific/Port_Moresby",
-  "tz_source": "dataset"
  },
  "RAE": {
   "city": "Arar",
@@ -18389,16 +18289,6 @@
   "tz": "Asia/Shanghai",
   "tz_source": "dataset"
  },
- "TCO": {
-  "city": "Tumaco",
-  "country": "CO",
-  "iata": "TCO",
-  "lat": 1.81442,
-  "lon": -78.7492,
-  "name": "La Florida Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "TCQ": {
   "city": "Tacna",
   "country": "PE",
@@ -19569,16 +19459,6 @@
   "tz": "Asia/Samarkand",
   "tz_source": "dataset"
  },
- "UIB": {
-  "city": "Quibdó",
-  "country": "CO",
-  "iata": "UIB",
-  "lat": 5.69076,
-  "lon": -76.6412,
-  "name": "El Caraño Airport",
-  "tz": "America/Bogota",
-  "tz_source": "dataset"
- },
  "UIH": {
   "city": "Quy Nohn",
   "country": "VN",
@@ -20577,16 +20457,6 @@
   "lon": 120.853465,
   "name": "Wenzhou Longwan International Airport",
   "tz": "Asia/Shanghai",
-  "tz_source": "dataset"
- },
- "WPU": {
-  "city": "Puerto Williams",
-  "country": "CL",
-  "iata": "WPU",
-  "lat": -54.931099,
-  "lon": -67.626297,
-  "name": "Guardia Marina Zañartu Airport",
-  "tz": "America/Argentina/Ushuaia",
   "tz_source": "dataset"
  },
  "WRE": {

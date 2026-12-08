@@ -8,6 +8,11 @@
 --
 --  Run from the repository root (the \copy paths are relative), after
 --  database/scripts/build_database.py. Nothing live changes in this step.
+--
+--  flight_assignments is not staged (8 December 2026). The live table is
+--  empty between weekly builds, so 2_merge.sql copies the CSV straight into
+--  it. A staged copy doubled that table's 117 MB during the merge, and with
+--  the write-ahead log beside it the free plan's disk ran out.
 -- =====================================================================
 \set ON_ERROR_STOP on
 
@@ -27,7 +32,6 @@ create table echo_stage.aircraft             (like public.aircraft             i
 create table echo_stage.aircraft_idle        (like public.aircraft_idle        including defaults);
 create table echo_stage.airline_unflown_routes (like public.airline_unflown_routes including defaults);
 create table echo_stage.flights              (like public.flights              including defaults);
-create table echo_stage.flight_assignments   (like public.flight_assignments   including defaults);
 
 \copy echo_stage.airports (iata_code) from 'database/csv/airports.csv' with (format csv, header true)
 \copy echo_stage.divisions (division_code, division_name, sort_order, alliance_uid, alliance_name, alliance_description, alliance_type, alliance_logo, alliance_logo_color, created_time, leader_uid) from 'database/csv/divisions.csv' with (format csv, header true, null '')
@@ -41,15 +45,13 @@ create table echo_stage.flight_assignments   (like public.flight_assignments   i
 \copy echo_stage.aircraft_idle (airline_uid, aircraft_model, idle_count) from 'database/csv/aircraft_idle.csv' with (format csv, header true)
 \copy echo_stage.airline_unflown_routes (airline_uid, origin_iata, destination_iata) from 'database/csv/airline_unflown_routes.csv' with (format csv, header true)
 \copy echo_stage.flights (flight_id, airline_uid, outbound_flight_number, inbound_flight_number, origin_iata, destination_iata, departure_daily_seconds, departure_day_offset, outbound_duration_minutes, inbound_duration_minutes, turnaround_offset_slots, is_stopover, child_stopover_flight_id) from 'database/csv/flights.csv' with (format csv, header true, null '')
-\copy echo_stage.flight_assignments (flight_id, aircraft_id, operating_days_per_week, operating_days_mask, eco_price, prem_eco_price, biz_price, first_price, eco_seats, prem_eco_seats, biz_seats, first_seats, eco_weekly_seats, prem_eco_weekly_seats, biz_weekly_seats, first_weekly_seats) from 'database/csv/flight_assignments.csv' with (format csv, header true, null '')
 
 create unique index on echo_stage.airlines (uid);
 create unique index on echo_stage.aircraft (aircraft_id);
 create unique index on echo_stage.flights (flight_id);
-create unique index on echo_stage.flight_assignments (flight_id, aircraft_id);
 create unique index on echo_stage.airports (iata_code);
 analyze echo_stage.airlines; analyze echo_stage.aircraft; analyze echo_stage.flights;
-analyze echo_stage.flight_assignments; analyze echo_stage.airports;
+analyze echo_stage.airports;
 
 select 'airlines' t, count(*) from echo_stage.airlines
 union all select 'airports', count(*) from echo_stage.airports
@@ -57,7 +59,6 @@ union all select 'aircraft', count(*) from echo_stage.aircraft
 union all select 'aircraft_idle (airframes)', coalesce(sum(idle_count), 0) from echo_stage.aircraft_idle
 union all select 'airline_unflown_routes', count(*) from echo_stage.airline_unflown_routes
 union all select 'flights', count(*) from echo_stage.flights
-union all select 'flight_assignments', count(*) from echo_stage.flight_assignments
 union all select 'airline_hubs', count(*) from echo_stage.airline_hubs
 union all select 'airline_liveries', count(*) from echo_stage.airline_liveries
 union all select 'airline_stats', count(*) from echo_stage.airline_stats

@@ -49,6 +49,12 @@
 
 begin;
 
+-- The pooler gives every session a 2 minute statement_timeout. On 8 December
+-- 2026 the flight_assignments upsert (732,115 rows, each checked against
+-- flights) ran past it and the whole merge rolled back. Lifted for this
+-- transaction only, as 3_refresh.sql and 4_finish.sql already do.
+set local statement_timeout = 0;
+
 set constraints all deferred;
 
 -- ---------------------------------------------------------------------
@@ -118,8 +124,16 @@ select flight_id from departing_flights where false;
 create temp table kept_aircraft on commit drop as
 select aircraft_id from departing_aircraft where false;
 
+-- An airline a member has claimed (54_airline_claims.sql), or whose
+-- description is in review (66), is kept the same way when it leaves the
+-- group: retired, unpublished, under an E-code, so the member's claim is not
+-- lost and the delete below does not trip over it. If the airline comes back,
+-- the upsert below republishes it under its own code, claim intact. Found
+-- 8 December 2026, when CôteJet (Vilis), claimed on 26 November, left.
 create temp table kept_airlines on commit drop as
-select uid from departing_airlines where false;
+select d.uid from departing_airlines d
+ where exists (select 1 from public.airline_claims c where c.airline_uid = d.uid)
+    or exists (select 1 from public.description_reviews r where r.airline_uid = d.uid);
 
 -- Where each carrier sat before, for its colour below.
 create temp table prior_airlines on commit drop as
@@ -357,41 +371,20 @@ on conflict (flight_id) do update
  where (flights.*) is distinct from (excluded.*);
 
 -- Since 50_assignments_weekly_only.sql the table is empty between weekly
--- builds, so in practice the delete below finds nothing and the insert loads
--- the whole week; 3_refresh.sql empties it again once everything is built.
--- Both are kept as written, so a merge run against a full table still works.
+-- builds: 3_refresh.sql builds everything the site reads from it and then
+-- empties it. So the week's assignments are copied straight in from the CSV
+-- (8 December 2026). They used to be staged in echo_stage first and upserted
+-- from there, which held a second 117 MB copy during the merge and, with the
+-- write-ahead log beside it, ran the free plan's disk out.
 --
--- Assignments nothing points at, so the ones that went are simply deleted.
--- This is also what retires a kept flight: without an assignment it has no
--- leg, and without a leg it cannot be found or sold.
-delete from public.flight_assignments p
- where not exists (select 1 from echo_stage.flight_assignments s
-                    where s.flight_id = p.flight_id and s.aircraft_id = p.aircraft_id);
+-- The delete finds nothing in practice. It is there so a merge run against a
+-- table that was somehow left full still ends with exactly this week's rows,
+-- and it is a delete rather than a truncate so it stays inside this
+-- transaction like everything else. An assignment that went is what retires
+-- a kept flight: without one it has no leg, and cannot be found or sold.
+delete from public.flight_assignments;
 
-insert into public.flight_assignments
-       (flight_id, aircraft_id, operating_days_per_week, operating_days_mask,
-        eco_price, prem_eco_price, biz_price, first_price,
-        eco_seats, prem_eco_seats, biz_seats, first_seats,
-        eco_weekly_seats, prem_eco_weekly_seats, biz_weekly_seats, first_weekly_seats)
-select flight_id, aircraft_id, operating_days_per_week, operating_days_mask,
-       eco_price, prem_eco_price, biz_price, first_price,
-       eco_seats, prem_eco_seats, biz_seats, first_seats,
-       eco_weekly_seats, prem_eco_weekly_seats, biz_weekly_seats, first_weekly_seats
-  from echo_stage.flight_assignments
-on conflict (flight_id, aircraft_id) do update
-   set operating_days_per_week = excluded.operating_days_per_week,
-       operating_days_mask = excluded.operating_days_mask,
-       eco_price = excluded.eco_price, prem_eco_price = excluded.prem_eco_price,
-       biz_price = excluded.biz_price, first_price = excluded.first_price,
-       eco_seats = excluded.eco_seats, prem_eco_seats = excluded.prem_eco_seats,
-       biz_seats = excluded.biz_seats, first_seats = excluded.first_seats,
-       eco_weekly_seats = excluded.eco_weekly_seats,
-       prem_eco_weekly_seats = excluded.prem_eco_weekly_seats,
-       biz_weekly_seats = excluded.biz_weekly_seats,
-       first_weekly_seats = excluded.first_weekly_seats
- -- Unchanged rows are left alone: no rewrite, no row lock held on a flight
- -- somebody is booking while this transaction runs.
- where (flight_assignments.*) is distinct from (excluded.*);
+\copy public.flight_assignments (flight_id, aircraft_id, operating_days_per_week, operating_days_mask, eco_price, prem_eco_price, biz_price, first_price, eco_seats, prem_eco_seats, biz_seats, first_seats, eco_weekly_seats, prem_eco_weekly_seats, biz_weekly_seats, first_weekly_seats) from 'database/csv/flight_assignments.csv' with (format csv, header true, null '')
 
 -- ---------------------------------------------------------------------
 --  6. Retire what a booking holds; delete the rest of what left
