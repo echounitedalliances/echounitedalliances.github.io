@@ -59,6 +59,11 @@ const WINDOW_MS = 10 * 60 * 1000
 const MIN_CHARS = 150
 const MAX_IMAGE_WIDTH = 1280
 const BUCKET = 'news-images'
+// news-images stops growing here (72_news_storage_limits.sql): past it,
+// stories publish without their pictures. Storage on the free plan is 1 GB.
+const IMAGE_BUDGET = 950 * 1024 * 1024
+// Raw messages are trimmed once this old; stories keep their own text.
+const TRIM_DAYS = 14
 
 export const CATEGORIES = [
   'Routes', 'Fleet', 'Cabin & service', 'Alliance', 'Partnership',
@@ -334,6 +339,8 @@ function memoryStore() {
     },
     async updateStory() {},
     async upload(path) { return `memory://${BUCKET}/${path}` },
+    async imageBytes() { return 0 },
+    async trim() { return { blanked: 0, deleted: 0 } },
   }
 }
 
@@ -404,6 +411,13 @@ function supabaseStore() {
       })
       return `${SUPABASE_URL}/storage/v1/object/public/${BUCKET}/${path}`
     },
+    async imageBytes() {
+      return Number(await sb('/rest/v1/rpc/news_images_bytes', { method: 'POST', body: {} })) || 0
+    },
+    async trim() {
+      const r = await sb('/rest/v1/rpc/news_trim_messages', { method: 'POST', body: { p_days: TRIM_DAYS } })
+      return r?.[0] ?? { blanked: 0, deleted: 0 }
+    },
   }
 }
 
@@ -441,7 +455,7 @@ function toRow(m) {
 /** A picture, shrunk by Discord's own image proxy to at most 1280 px wide, as WebP. */
 async function copyImage(store, folder, a) {
   const src = a.proxy_url || a.url
-  if (DRY) return `memory://${BUCKET}/${folder}/${a.id}`
+  if (DRY) return { url: `memory://${BUCKET}/${folder}/${a.id}`, size: 0 }
   const gif = /gif/i.test(a.content_type ?? '') || /\.gif$/i.test(a.filename ?? '')
   let url = src
   if (!gif) {
@@ -455,7 +469,7 @@ async function copyImage(store, folder, a) {
   const bytes = new Uint8Array(await res.arrayBuffer())
   const type = gif ? 'image/gif' : res.headers.get('content-type')?.split(';')[0] || 'image/webp'
   const ext = { 'image/gif': 'gif', 'image/png': 'png', 'image/jpeg': 'jpg' }[type] ?? 'webp'
-  return store.upload(`${folder}/${a.id}.${ext}`, bytes, type)
+  return { url: await store.upload(`${folder}/${a.id}.${ext}`, bytes, type), size: bytes.length }
 }
 
 /* ------------------------------------------------------------------ */
@@ -524,6 +538,8 @@ export async function run() {
   const verdicts = await classify(candidates)
   const roster = candidates.length ? await store.roster() : []
   const published = []
+  // What news-images holds now; counted up as this pass adds pictures.
+  let imageBytes = candidates.some((c) => c.images.length) ? await store.imageBytes() : 0
 
   for (const [i, c] of candidates.entries()) {
     const v = verdicts?.get(i) ?? {}
@@ -549,8 +565,14 @@ export async function run() {
 
     const images = []
     for (const a of c.images) {
+      if (imageBytes >= IMAGE_BUDGET) {
+        log(`picture budget reached (${Math.round(imageBytes / 1048576)} MB of ${IMAGE_BUDGET / 1048576}): published without pictures`)
+        break
+      }
       try {
-        images.push(await copyImage(store, first.message_id, a))
+        const got = await copyImage(store, first.message_id, a)
+        images.push(got.url)
+        imageBytes += got.size
       } catch (e) {
         log(`a picture could not be copied (${e.message})`)
       }
@@ -579,6 +601,11 @@ export async function run() {
     published.push(row)
     log(`published "${story.headline}" (${story.category}${airline ? `, ${airline.name}` : ''}${story.follow_up_of ? ', follow-up' : ''})`)
   }
+
+  // Raw messages past their usefulness: text and picture links go.
+  const trimmed = await store.trim()
+  if (trimmed.blanked || trimmed.deleted)
+    log(`trimmed messages older than ${TRIM_DAYS} days: ${trimmed.blanked} blanked, ${trimmed.deleted} deleted`)
 
   return { published, store }
 }
