@@ -25,6 +25,32 @@ type Row = {
   submitted_at: string
   decided_at: string | null
   decision_note: string | null
+  /** Who decided, as "name · email"; older decisions carry only the name. */
+  decided_by: string | null
+}
+
+/** One line of the logo log (71_logo_audit.sql): append-only, every step. */
+type LogRow = {
+  at: string
+  event: 'submitted' | 'approved' | 'rejected' | 'superseded' | 'withdrawn' | 'removed'
+  airline_uid: string | null
+  airline_name: string | null
+  carrier_code: string | null
+  division_code: string | null
+  airline_slug: string | null
+  review_id: number | null
+  actor_name: string | null
+  actor_email: string | null
+  note: string | null
+}
+
+const EVENT: Record<LogRow['event'], string> = {
+  submitted: 'uploaded',
+  approved: 'published',
+  rejected: 'turned down',
+  superseded: 'replaced by a newer upload',
+  withdrawn: 'withdrawn',
+  removed: 'taken down',
 }
 
 const when = (iso: string) =>
@@ -49,6 +75,18 @@ export default function AdminLogoReviews() {
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState<number | null>(null)
   const [notes, setNotes] = useState<Record<number, string>>({})
+  const [log, setLog] = useState<LogRow[] | null>(null)
+  const [showLog, setShowLog] = useState(false)
+
+  const loadLog = useCallback(async () => {
+    const { data, error: e } = await supabase.rpc('admin_logo_log', { p_limit: 300 })
+    if (e) setError(e.message)
+    else setLog((data as LogRow[]) ?? [])
+  }, [])
+
+  useEffect(() => {
+    if (isAdmin && showLog) void loadLog()
+  }, [isAdmin, showLog, loadLog])
 
   const load = useCallback(async () => {
     const { data, error: e } = await supabase.rpc('admin_logo_reviews_list', { p_status: showAll ? 'all' : 'pending' })
@@ -82,6 +120,7 @@ export default function AdminLogoReviews() {
       if (data) void supabase.storage.from(LOGO_BUCKET).remove([data as string])
       if (approve) refreshLogos()
       await load()
+      if (showLog) await loadLog()
     }
     setBusy(null)
   }
@@ -95,19 +134,66 @@ export default function AdminLogoReviews() {
             <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">{pending} waiting</span>
           )}
         </h2>
-        <button
-          type="button"
-          onClick={() => setShowAll((v) => !v)}
-          aria-pressed={showAll}
-          className={`chip ${showAll ? 'chip-on' : ''}`}
-        >
-          {showAll ? 'All' : 'Waiting only'}
-        </button>
+        <div className="flex gap-2">
+          <button
+            type="button"
+            onClick={() => setShowAll((v) => !v)}
+            aria-pressed={showAll}
+            className={`chip ${showAll ? 'chip-on' : ''}`}
+          >
+            {showAll ? 'All' : 'Waiting only'}
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowLog((v) => !v)}
+            aria-pressed={showLog}
+            className={`chip ${showLog ? 'chip-on' : ''}`}
+          >
+            Log
+          </button>
+        </div>
       </div>
       <p className="mt-2 max-w-[70ch] text-[12px] text-ink-faint">
         Logos uploaded by the members who claimed an airline. Nothing shows on the site until you publish
         it; turning one down deletes the file and shows the owner your note.
       </p>
+      {showLog && (
+        <div className="mt-4 border border-edge">
+          <p className="border-b border-edge-soft px-4 py-2 text-[12px] text-ink-faint">
+            Every logo step, newest first: who did it, and when. Nobody can edit or delete this log.
+          </p>
+          {log === null ? (
+            <p className="px-4 py-3 text-sm text-ink-dim">Loading…</p>
+          ) : log.length === 0 ? (
+            <p className="px-4 py-3 text-sm text-ink-dim">Nothing logged yet.</p>
+          ) : (
+            <ul className="max-h-[420px] overflow-auto">
+              {log.map((x, i) => (
+                <li key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 border-b border-edge-soft px-4 py-2 text-[13px] last:border-0">
+                  <span className="mono w-[118px] shrink-0 text-[11px] text-ink-faint">{when(x.at)}</span>
+                  <span className="text-ink">
+                    {x.division_code && x.airline_slug ? (
+                      <Link to={divisionPath(x.division_code, x.airline_slug)} className="hover:text-cyan">
+                        {x.airline_name ?? 'Unknown airline'}
+                      </Link>
+                    ) : (
+                      (x.airline_name ?? 'Unknown airline')
+                    )}
+                  </span>
+                  <span className={x.event === 'approved' ? 'text-good' : x.event === 'rejected' || x.event === 'removed' ? 'text-danger' : 'text-ink-dim'}>
+                    {EVENT[x.event]}
+                  </span>
+                  <span className="text-ink-faint">
+                    by {x.actor_name ?? 'unknown'}
+                    {x.actor_email && <span className="mono text-[11px]"> · {x.actor_email}</span>}
+                  </span>
+                  {x.note && <span className="w-full pl-[130px] text-[12px] text-ink-faint">Note: {x.note}</span>}
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
       {error && (
         <p className="mt-4 border-l-2 border-l-[color:var(--color-danger)] pl-3 text-sm text-danger">{error}</p>
       )}
@@ -168,6 +254,12 @@ export default function AdminLogoReviews() {
                     Turn down
                   </button>
                 </div>
+              )}
+              {(r.status === 'approved' || r.status === 'rejected') && (
+                <p className="mt-2 text-[12px] text-ink-dim">
+                  {r.status === 'approved' ? 'Published' : 'Turned down'} by {r.decided_by ?? 'unknown'}
+                  {r.decided_at && ` · ${when(r.decided_at)}`}
+                </p>
               )}
               {r.status !== 'pending' && r.decision_note && (
                 <p className="mt-2 text-[12px] text-ink-faint">Note: {r.decision_note}</p>

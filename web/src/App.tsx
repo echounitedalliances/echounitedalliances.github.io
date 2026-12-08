@@ -25,6 +25,7 @@ import { LivePreview, MarketPreview } from './pages/AppPreview'
 import { AudienceSwitch } from './components/Audience'
 import { AuthProvider, useAuth } from './lib/auth'
 import AdvisoryBar from './components/AdvisoryBar'
+import IncidentNotice from './components/IncidentNotice'
 import NavGroup from './components/NavGroup'
 import { NAV } from './lib/nav'
 import MobileMenu from './components/MobileMenu'
@@ -250,6 +251,8 @@ function Shell({ children }: { children: React.ReactNode }) {
           strip with the Travellers / Members tabs. */}
       <div ref={strip} className="sticky top-0 z-40">
         <AdvisoryBar onHome={pathname === '/'} />
+        {/* An accident a member airline reported in the last day, folded. */}
+        <IncidentNotice />
         <AudienceSwitch />
       </div>
       {/* The bar itself has no background: it floats over the page and is
