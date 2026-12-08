@@ -921,6 +921,14 @@ const dict: Record<string, string> = {
   "Don't show incident reports": "Jangan tampilkan laporan insiden",
   "Incident reports in the top bar are off on this browser.": "Laporan insiden di bilah atas dimatikan di browser ini.",
   "Turn them on": "Nyalakan",
+  // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
+  "This is how your logo will look on the site.": "Begini tampilan logo Anda di situs.",
+  "Airline page": "Halaman maskapai",
+  "Lists": "Daftar",
+  "Small": "Kecil",
+  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "Margin polos dipangkas otomatis. Jika sulit terbaca di ukuran terkecil, ikon persegi lebih jelas daripada tulisan panjang.",
+  "Send for review": "Kirim untuk ditinjau",
+  "Cancel": "Batal",
 }
 
 export default dict

@@ -180,8 +180,11 @@ h1.display .serif, h2.display .serif { color: var(--color-heading-serif); }
 }
 /* An uploaded logo (68_airline_logos.sql): on a light tile, since most are
    drawn for white, with a little room so a square logo does not touch the edge. */
-.mark-logo { background: #f4f5f7; overflow: hidden; padding: 8%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
-.mark-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+/* The tile's padding is set inline from its own size (ui.tsx, logoPadding):
+   a percentage here is a percentage of the *parent's* width, which on an
+   airline page left a 7 px box inside the 62 px tile (8 December 2026). */
+.mark-logo { background: #f4f5f7; overflow: hidden; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
+.mark-logo img { width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; display: block; }
 
 /* Scrollbars ------------------------------------------------------- */
 * { scrollbar-width: thin; scrollbar-color: var(--color-edge) transparent; }

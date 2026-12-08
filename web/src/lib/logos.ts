@@ -59,22 +59,72 @@ export function useLogo(uid: string | null | undefined): string | null {
  * longer side, WebP, transparency kept. A phone photo of several MB becomes a
  * few tens of kB, so Storage holds little and pages load it fast.
  */
+/**
+ * The part of a picture that is the logo: plain margins of the corner colour
+ * (or of transparency) trimmed away, with a thin edge kept. Eastwind Air's
+ * first logo was a wordmark in the middle of a white square, three quarters
+ * margin, and in a 62 px tile it came out a few pixels high.
+ */
+function contentBox(bitmap: ImageBitmap): { x: number; y: number; w: number; h: number } {
+  const whole = { x: 0, y: 0, w: bitmap.width, h: bitmap.height }
+  // Measured on a copy at most 1,024 px across: plenty to find the edges.
+  const k = Math.min(1, 1024 / Math.max(bitmap.width, bitmap.height))
+  const sw = Math.max(1, Math.round(bitmap.width * k))
+  const sh = Math.max(1, Math.round(bitmap.height * k))
+  const probe = document.createElement('canvas')
+  probe.width = sw
+  probe.height = sh
+  const pc = probe.getContext('2d', { willReadFrequently: true })
+  if (!pc) return whole
+  pc.drawImage(bitmap, 0, 0, sw, sh)
+  const px = pc.getImageData(0, 0, sw, sh).data
+  const at = (x: number, y: number) => (y * sw + x) * 4
+  // The background is whatever the top-left corner is.
+  const c = at(0, 0)
+  const [br, bg, bb, ba] = [px[c], px[c + 1], px[c + 2], px[c + 3]]
+  const isBackground = (i: number) =>
+    ba < 16
+      ? px[i + 3] < 16
+      : px[i + 3] >= 16 && Math.abs(px[i] - br) + Math.abs(px[i + 1] - bg) + Math.abs(px[i + 2] - bb) < 36
+  let x0 = sw, y0 = sh, x1 = -1, y1 = -1
+  for (let y = 0; y < sh; y++) {
+    for (let x = 0; x < sw; x++) {
+      if (isBackground(at(x, y))) continue
+      if (x < x0) x0 = x
+      if (x > x1) x1 = x
+      if (y < y0) y0 = y
+      if (y > y1) y1 = y
+    }
+  }
+  if (x1 < 0) return whole // nothing but background: leave it to the admin
+  // A thin edge of background around the logo, 3% of its longer side.
+  const edge = Math.round(Math.max(x1 - x0 + 1, y1 - y0 + 1) * 0.03)
+  x0 = Math.max(0, x0 - edge)
+  y0 = Math.max(0, y0 - edge)
+  x1 = Math.min(sw - 1, x1 + edge)
+  y1 = Math.min(sh - 1, y1 + edge)
+  const box = { x: x0 / k, y: y0 / k, w: (x1 - x0 + 1) / k, h: (y1 - y0 + 1) / k }
+  // Not worth it for a sliver of margin.
+  return box.w * box.h > 0.92 * bitmap.width * bitmap.height ? whole : box
+}
+
 export async function shrinkLogo(file: File, max = 512): Promise<Blob> {
   if (!/^image\/(png|jpeg|webp)$/.test(file.type)) {
     throw new Error('PNG, JPEG or WebP only.')
   }
   if (file.size > 15 * 1024 * 1024) throw new Error('That file is over 15 MB.')
   const bitmap = await createImageBitmap(file)
-  const scale = Math.min(1, max / Math.max(bitmap.width, bitmap.height))
-  const w = Math.max(1, Math.round(bitmap.width * scale))
-  const h = Math.max(1, Math.round(bitmap.height * scale))
+  const box = contentBox(bitmap)
+  const scale = Math.min(1, max / Math.max(box.w, box.h))
+  const w = Math.max(1, Math.round(box.w * scale))
+  const h = Math.max(1, Math.round(box.h * scale))
   const canvas = document.createElement('canvas')
   canvas.width = w
   canvas.height = h
   const ctx = canvas.getContext('2d')
   if (!ctx) throw new Error('This browser cannot prepare the picture.')
   ctx.imageSmoothingQuality = 'high'
-  ctx.drawImage(bitmap, 0, 0, w, h)
+  ctx.drawImage(bitmap, box.x, box.y, box.w, box.h, 0, 0, w, h)
   bitmap.close?.()
   const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/webp', 0.9))
   if (blob && blob.type === 'image/webp') return blob

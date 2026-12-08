@@ -4,6 +4,7 @@ import { supabase } from '../lib/supabase'
 import { useAuth } from '../lib/auth'
 import { divisionPath } from '../lib/alliance'
 import { LOGO_BUCKET, logoUrl, refreshLogos } from '../lib/logos'
+import { logoPadding } from './ui'
 
 /**
  * Logos that claimed airlines' owners uploaded (68_airline_logos.sql). Every
@@ -63,6 +64,23 @@ function Tile({ src, dark }: { src: string; dark?: boolean }) {
       style={{ background: dark ? '#0b0d12' : '#f4f5f7' }}
     >
       <img src={src} alt="" className="max-h-full max-w-full object-contain" />
+    </div>
+  )
+}
+
+/** The logo as the site will draw it: the airline page's 62 px tile and a list's 40 px one. */
+function AsShown({ src }: { src: string }) {
+  return (
+    <div className="flex items-end gap-2" title="As the site shows it">
+      {[62, 40].map((size) => (
+        <div
+          key={size}
+          className="mark mark-logo"
+          style={{ width: size, height: size, borderRadius: Math.round(size * 0.18), padding: logoPadding(size) }}
+        >
+          <img src={src} alt="" />
+        </div>
+      ))}
     </div>
   )
 }
@@ -222,6 +240,7 @@ export default function AdminLogoReviews() {
               <div className="mt-3 flex flex-wrap items-end gap-3">
                 {r.status !== 'rejected' && <Tile src={logoUrl(r.path)} />}
                 {r.status !== 'rejected' && <Tile src={logoUrl(r.path)} dark />}
+                {r.status !== 'rejected' && <AsShown src={logoUrl(r.path)} />}
                 {r.status === 'pending' && r.current_path && (
                   <div className="ml-3 text-[11px] text-ink-faint">
                     <div className="mb-1">Replaces</div>

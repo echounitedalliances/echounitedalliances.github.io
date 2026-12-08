@@ -928,6 +928,14 @@ const dict: Record<string, string> = {
   "Don't show incident reports": "사고 보고 표시 안 함",
   "Incident reports in the top bar are off on this browser.": "이 브라우저에서는 상단 바의 사고 보고가 꺼져 있어요.",
   "Turn them on": "다시 켜기",
+  // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
+  "This is how your logo will look on the site.": "사이트에서 로고가 이렇게 보입니다.",
+  "Airline page": "항공사 페이지",
+  "Lists": "목록",
+  "Small": "작게",
+  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "빈 여백은 자동으로 잘라 냅니다. 가장 작은 크기에서 알아보기 어렵다면 긴 워드마크보다 정사각형 아이콘이 더 잘 보입니다.",
+  "Send for review": "검토 요청",
+  "Cancel": "취소",
 }
 
 export default dict

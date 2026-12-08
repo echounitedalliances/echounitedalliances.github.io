@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase'
 import { LOGO_BUCKET, logoUrl, refreshLogos, shrinkLogo, useLogo } from '../lib/logos'
 import { tapError, tapSuccess } from '../lib/haptics'
 import { useT } from '../lib/i18n'
+import { logoPadding } from './ui'
 
 type LogoReview = {
   airline_uid: string
@@ -26,6 +27,8 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [preview, setPreview] = useState<string | null>(null)
+  // Prepared but not yet sent: the uploader sees it at the site's own sizes first.
+  const [draft, setDraft] = useState<{ blob: Blob; url: string } | null>(null)
   const input = useRef<HTMLInputElement>(null)
 
   const load = useCallback(async () => {
@@ -41,13 +44,32 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
   useEffect(() => () => {
     if (preview) URL.revokeObjectURL(preview)
   }, [preview])
+  useEffect(() => () => {
+    if (draft) URL.revokeObjectURL(draft.url)
+  }, [draft])
 
-  const upload = async (file: File) => {
+  const prepare = async (file: File) => {
+    setBusy(true)
+    setError(null)
+    try {
+      const blob = await shrinkLogo(file)
+      setDraft({ blob, url: URL.createObjectURL(blob) })
+    } catch (e) {
+      tapError()
+      setError(e instanceof Error ? e.message : t('That could not be uploaded.'))
+    } finally {
+      setBusy(false)
+      if (input.current) input.current.value = ''
+    }
+  }
+
+  const upload = async () => {
+    if (!draft) return
+    const blob = draft.blob
     setBusy(true)
     setError(null)
     let path: string | null = null
     try {
-      const blob = await shrinkLogo(file)
       const ext = blob.type === 'image/png' ? 'png' : 'webp'
       path = `${airlineUid}/${crypto.randomUUID()}.${ext}`
       const up = await supabase.storage.from(LOGO_BUCKET).upload(path, blob, {
@@ -59,6 +81,7 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
       const { error: e } = await supabase.rpc('submit_airline_logo', { p_airline_uid: airlineUid, p_path: path })
       if (e) throw new Error(e.message)
       setPreview(URL.createObjectURL(blob))
+      setDraft(null)
       tapSuccess()
       await load()
     } catch (e) {
@@ -67,7 +90,6 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
       setError(e instanceof Error ? e.message : t('That could not be uploaded.'))
     } finally {
       setBusy(false)
-      if (input.current) input.current.value = ''
     }
   }
 
@@ -98,7 +120,7 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
           width: 52,
           height: 52,
           borderRadius: 9,
-          ...(shown ? {} : { background: 'var(--color-surface-2)', color: 'var(--color-ink-faint)', fontSize: 18 }),
+          ...(shown ? { padding: logoPadding(52) } : { background: 'var(--color-surface-2)', color: 'var(--color-ink-faint)', fontSize: 18 }),
           opacity: waiting ? 0.75 : 1,
         }}
       >
@@ -116,7 +138,7 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
               disabled={busy}
               onChange={(e) => {
                 const f = e.target.files?.[0]
-                if (f) void upload(f)
+                if (f) void prepare(f)
               }}
             />
           </label>
@@ -140,6 +162,55 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
         </p>
         {error && <p className="mt-1 text-[12px] text-danger">{error}</p>}
       </div>
+
+      {draft && (
+        <div className="w-full border border-edge-soft bg-surface px-4 py-3">
+          <p className="text-[12px] text-ink-dim">{t('This is how your logo will look on the site.')}</p>
+          <div className="mt-3 flex flex-wrap items-end gap-6">
+            {[
+              [62, t('Airline page')],
+              [40, t('Lists')],
+              [28, t('Small')],
+            ].map(([size, label]) => (
+              <div key={size as number} className="flex flex-col items-center gap-1.5">
+                <div
+                  className="mark mark-logo"
+                  style={{
+                    width: size as number,
+                    height: size as number,
+                    borderRadius: Math.round((size as number) * 0.18),
+                    padding: logoPadding(size as number),
+                  }}
+                >
+                  <img src={draft.url} alt="" />
+                </div>
+                <span className="mono text-[10px] uppercase tracking-[0.12em] text-ink-faint">{label}</span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-3 text-[12px] text-ink-faint">
+            {t('Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.')}
+          </p>
+          <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => void upload()}
+              className="mono text-[11px] uppercase tracking-[0.14em] text-cyan hover:text-ink disabled:opacity-50"
+            >
+              {busy ? t('Uploading…') : t('Send for review')}
+            </button>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => setDraft(null)}
+              className="mono text-[11px] uppercase tracking-[0.14em] text-ink-faint hover:text-ink"
+            >
+              {t('Cancel')}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   )
 }

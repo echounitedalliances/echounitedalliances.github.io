@@ -10,6 +10,9 @@ import { useLogo } from '../lib/logos'
  * A carrier's identity: the logo its claimant uploaded and an admin approved
  * (68_airline_logos.sql), or, until then, its code on its division's accent.
  */
+/** Room around an uploaded logo inside its tile: 8% of the tile, in pixels. */
+export const logoPadding = (size: number) => Math.max(2, Math.round(size * 0.08))
+
 export function Mark({
   airline,
   size = 40,
@@ -23,7 +26,7 @@ export function Mark({
     return (
       <div
         className="mark mark-logo"
-        style={{ width: size, height: size, borderRadius: Math.round(size * 0.18) }}
+        style={{ width: size, height: size, borderRadius: Math.round(size * 0.18), padding: logoPadding(size) }}
         aria-hidden="true"
       >
         <img src={logo} alt="" loading="lazy" decoding="async" width={size} height={size} />

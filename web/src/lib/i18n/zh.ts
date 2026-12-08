@@ -928,6 +928,14 @@ const dict: Record<string, string> = {
   "Don't show incident reports": "不显示事故通报",
   "Incident reports in the top bar are off on this browser.": "此浏览器已关闭顶部栏的事故通报。",
   "Turn them on": "重新开启",
+  // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
+  "This is how your logo will look on the site.": "这是你的标志在网站上的样子。",
+  "Airline page": "航空公司页面",
+  "Lists": "列表",
+  "Small": "小尺寸",
+  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "空白边距会自动裁掉。如果在最小尺寸下难以辨认，方形图标会比长文字标志更清楚。",
+  "Send for review": "提交审核",
+  "Cancel": "取消",
 }
 
 export default dict

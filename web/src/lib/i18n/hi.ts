@@ -928,6 +928,14 @@ const dict: Record<string, string> = {
   "Don't show incident reports": "दुर्घटना रिपोर्ट न दिखाएँ",
   "Incident reports in the top bar are off on this browser.": "इस ब्राउज़र पर ऊपर की पट्टी में दुर्घटना रिपोर्ट बंद हैं।",
   "Turn them on": "फिर से चालू करें",
+  // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
+  "This is how your logo will look on the site.": "साइट पर आपका लोगो ऐसा दिखेगा।",
+  "Airline page": "एयरलाइन पेज",
+  "Lists": "सूचियाँ",
+  "Small": "छोटा",
+  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "खाली किनारे अपने-आप हटा दिए जाते हैं। अगर सबसे छोटे आकार में पहचानना मुश्किल हो, तो लंबे वर्डमार्क से वर्गाकार आइकन बेहतर दिखता है।",
+  "Send for review": "समीक्षा के लिए भेजें",
+  "Cancel": "रद्द करें",
 }
 
 export default dict
