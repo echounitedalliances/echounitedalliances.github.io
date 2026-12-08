@@ -907,6 +907,15 @@ const dict: Record<string, string> = {
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Echo Uzuri 소속 Eastwind Air(9W)는 샬럿, 마이애미, 필라델피아를 허브로 70대 전부 에어버스로 이루어진 기단을 운항합니다. 그중 A320neo가 30대이며, 105개 노선으로 66개 목적지를 잇습니다.",
   "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "Echo Uzuri 소속 ASTARA(AT)는 발릭파판을 허브로 에어버스 A321XLR이 주력인 기단을 운항하며, A319와 ATR 42-600 터보프롭도 함께 운용합니다.",
+  // Airline logos, 8 December 2026 (AirlineLogoUpload.tsx).
+  "Upload logo": "로고 업로드",
+  "Replace logo": "로고 교체",
+  "Remove logo": "로고 삭제",
+  "Uploading…": "업로드 중…",
+  "That could not be uploaded.": "업로드하지 못했습니다.",
+  "An admin turned down your last logo.": "관리자가 마지막 로고를 거절했습니다.",
+  "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "로고가 관리자 승인을 기다리고 있습니다. 그때까지는 현재 마크가 표시됩니다.",
+  "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG 또는 WebP. 정사각형이 가장 좋고, 투명 배경이면 더 좋습니다. 모든 로고는 표시되기 전에 관리자가 확인합니다.",
 }
 
 export default dict

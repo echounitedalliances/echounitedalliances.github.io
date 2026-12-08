@@ -178,6 +178,10 @@ h1.display .serif, h2.display .serif { color: var(--color-heading-serif); }
   color: #050505;
   flex: none;
 }
+/* An uploaded logo (68_airline_logos.sql): on a light tile, since most are
+   drawn for white, with a little room so a square logo does not touch the edge. */
+.mark-logo { background: #f4f5f7; overflow: hidden; padding: 8%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
+.mark-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
 /* Scrollbars ------------------------------------------------------- */
 * { scrollbar-width: thin; scrollbar-color: var(--color-edge) transparent; }

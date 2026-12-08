@@ -903,6 +903,15 @@ const dict: Record<string, string> = {
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Từ các trung tâm Charlotte, Miami và Philadelphia, Eastwind Air (9W) của Echo Uzuri khai thác đội bay toàn Airbus gồm 70 chiếc, dẫn đầu là 30 chiếc A320neo, trên 105 đường bay tới 66 điểm đến.",
   "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "Từ trung tâm Balikpapan, ASTARA (AT) của Echo Uzuri khai thác đội bay dẫn đầu là Airbus A321XLR, cùng các chiếc A319 và máy bay cánh quạt ATR 42-600.",
+  // Airline logos, 8 December 2026 (AirlineLogoUpload.tsx).
+  "Upload logo": "Tải logo lên",
+  "Replace logo": "Thay logo",
+  "Remove logo": "Gỡ logo",
+  "Uploading…": "Đang tải lên…",
+  "That could not be uploaded.": "Không tải lên được.",
+  "An admin turned down your last logo.": "Quản trị viên đã từ chối logo gần nhất của bạn.",
+  "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Logo của bạn đang chờ quản trị viên duyệt. Trong lúc chờ, trang vẫn hiển thị biểu tượng hiện tại.",
+  "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG hoặc WebP. Ảnh vuông là hợp nhất; nền trong suốt là đẹp nhất. Mọi logo đều được quản trị viên kiểm tra trước khi hiển thị.",
 }
 
 export default dict

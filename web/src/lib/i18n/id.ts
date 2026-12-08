@@ -900,6 +900,15 @@ const dict: Record<string, string> = {
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Dari hub-nya di Charlotte, Miami, dan Philadelphia, Eastwind Air (9W) dari Echo Uzuri menerbangkan armada serba-Airbus sebanyak 70 pesawat, dipimpin 30 A320neo, di 105 rute ke 66 destinasi.",
   "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "Dari hub-nya di Balikpapan, ASTARA (AT) dari Echo Uzuri menerbangkan armada yang dipimpin Airbus A321XLR, bersama A319 dan turboprop ATR 42-600.",
+  // Airline logos, 8 December 2026 (AirlineLogoUpload.tsx).
+  "Upload logo": "Unggah logo",
+  "Replace logo": "Ganti logo",
+  "Remove logo": "Hapus logo",
+  "Uploading…": "Mengunggah…",
+  "That could not be uploaded.": "Gagal mengunggah.",
+  "An admin turned down your last logo.": "Admin menolak logo terakhir Anda.",
+  "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Logo Anda menunggu persetujuan admin. Sampai saat itu situs menampilkan tanda Anda saat ini.",
+  "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG, atau WebP. Bentuk persegi paling cocok; latar transparan paling bagus. Setiap logo diperiksa admin sebelum tampil.",
 }
 
 export default dict

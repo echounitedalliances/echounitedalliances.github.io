@@ -855,6 +855,15 @@ const dict: Record<string, string> = {
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "Mula sa mga hub nito sa Charlotte, Miami at Philadelphia, nagpapalipad ang Eastwind Air (9W) ng Echo Uzuri ng purong Airbus na fleet na 70, pinangungunahan ng 30 A320neo, sa 105 ruta papunta sa 66 destinasyon.",
   "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "Mula sa hub nito sa Balikpapan, nagpapalipad ang ASTARA (AT) ng Echo Uzuri ng fleet na pinangungunahan ng Airbus A321XLR, kasama ang mga A319 at ATR 42-600 na turboprop.",
+  // Airline logos, 8 December 2026 (AirlineLogoUpload.tsx).
+  "Upload logo": "Mag-upload ng logo",
+  "Replace logo": "Palitan ang logo",
+  "Remove logo": "Alisin ang logo",
+  "Uploading…": "Nag-a-upload…",
+  "That could not be uploaded.": "Hindi ito na-upload.",
+  "An admin turned down your last logo.": "Tinanggihan ng admin ang huli mong logo.",
+  "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Naghihintay ang logo mo ng pag-apruba ng admin. Hanggang doon, ang kasalukuyang marka ang ipinapakita.",
+  "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG o WebP. Pinakamainam ang parisukat; pinakamaganda ang transparent na background. Sinusuri ng admin ang bawat logo bago ito lumabas.",
 }
 
 export default dict

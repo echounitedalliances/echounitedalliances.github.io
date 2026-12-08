@@ -4,16 +4,32 @@ import { accentOf, flag, initials, num } from '../lib/format'
 import EchoMark from './EchoMark'
 import { useT } from '../lib/i18n'
 import { divisionPath } from '../lib/alliance'
+import { useLogo } from '../lib/logos'
 
-/** A carrier's stand-in identity: its code on its division's accent. */
+/**
+ * A carrier's identity: the logo its claimant uploaded and an admin approved
+ * (68_airline_logos.sql), or, until then, its code on its division's accent.
+ */
 export function Mark({
   airline,
   size = 40,
 }: {
-  airline: Pick<Airline, 'airline_code' | 'carrier_code' | 'accent_color'>
+  airline: Pick<Airline, 'airline_code' | 'carrier_code' | 'accent_color'> & { uid?: string }
   size?: number
 }) {
   const accent = accentOf(airline)
+  const logo = useLogo(airline.uid)
+  if (logo) {
+    return (
+      <div
+        className="mark mark-logo"
+        style={{ width: size, height: size, borderRadius: Math.round(size * 0.18) }}
+        aria-hidden="true"
+      >
+        <img src={logo} alt="" loading="lazy" decoding="async" width={size} height={size} />
+      </div>
+    )
+  }
   return (
     <div
       className="mark"

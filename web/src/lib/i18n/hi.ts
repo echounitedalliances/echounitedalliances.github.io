@@ -907,6 +907,15 @@ const dict: Record<string, string> = {
   // Airline of the Week, 29 November 2026 (lib/alliance.ts).
   "From hubs at Charlotte, Miami and Philadelphia, Eastwind Air (9W) of Echo Uzuri flies an all-Airbus fleet of 70, led by 30 A320neos, across 105 routes to 66 destinations.": "शार्लट, मियामी और फ़िलाडेल्फ़िया के अपने हब से Echo Uzuri की Eastwind Air (9W) 70 विमानों का पूरी तरह एयरबस बेड़ा उड़ाती है, जिनमें सबसे आगे 30 A320neo हैं, 105 रूट पर 66 गंतव्यों तक।",
   "From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.": "बालिकपापन के अपने हब से Echo Uzuri की ASTARA (AT) एक ऐसा बेड़ा उड़ाती है जिसमें सबसे आगे एयरबस A321XLR है, साथ में A319 और ATR 42-600 टर्बोप्रॉप।",
+  // Airline logos, 8 December 2026 (AirlineLogoUpload.tsx).
+  "Upload logo": "लोगो अपलोड करें",
+  "Replace logo": "लोगो बदलें",
+  "Remove logo": "लोगो हटाएँ",
+  "Uploading…": "अपलोड हो रहा है…",
+  "That could not be uploaded.": "अपलोड नहीं हो सका।",
+  "An admin turned down your last logo.": "एक एडमिन ने आपका पिछला लोगो अस्वीकार कर दिया।",
+  "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "आपका लोगो एडमिन की मंज़ूरी का इंतज़ार कर रहा है। तब तक साइट आपका मौजूदा चिह्न दिखाएगी।",
+  "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG या WebP। वर्गाकार सबसे अच्छा रहता है; पारदर्शी पृष्ठभूमि सबसे बढ़िया। हर लोगो दिखने से पहले एक एडमिन जाँचता है।",
 }
 
 export default dict
