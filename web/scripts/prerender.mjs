@@ -184,7 +184,9 @@ function page(path, title, description, body, preview = {}) {
     title: pageTitle(title),
     description,
     body,
-    card: preview.card ?? 'echo.jpg',
+    // The "Join now" card since 8 December 2026 (new file name, so Discord
+    // and others fetch it rather than reuse a cached echo.jpg).
+    card: preview.card ?? 'echo-join.jpg',
     color: preview.color,
     lang: preview.lang ?? LANGS[0],
     // The page's own path without a language prefix, which its translations
@@ -195,7 +197,7 @@ function page(path, title, description, body, preview = {}) {
 }
 
 const cardFor = (divisionCode) =>
-  existsSync(join(webDir, 'public/brand/cards', `${divisionCode}.png`)) ? `${divisionCode}.png` : 'echo.jpg'
+  existsSync(join(webDir, 'public/brand/cards', `${divisionCode}.png`)) ? `${divisionCode}.png` : 'echo-join.jpg'
 
 const urlOf = (path) => `${ORIGIN}${path === '/' ? '/' : `${encodeURI(path)}/`}`
 

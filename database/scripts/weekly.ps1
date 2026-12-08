@@ -183,7 +183,13 @@ Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refres
 # what they are written from (51_schedule_summaries.sql). A failed upload
 # leaves the site on last week's files and the database 209 MB fuller than
 # usual, never with a board that has nothing to read.
-if ((Invoke-Native 'writing the boards and timetables to Storage' { & $python database/scripts/export_schedule.py }) -ne 0) {
+#
+# On 8 December 2026 the full run crashed twice in Python itself (exit 127,
+# then -1073741819, an access violation) just as the upload began, both times
+# after every CSV was written; a second process uploading those same CSVs
+# (--reuse) went through at once. So one retry from the CSVs comes first.
+if ((Invoke-Native 'writing the boards and timetables to Storage' { & $python database/scripts/export_schedule.py }) -ne 0 -and
+    (Invoke-Native 'uploading again from the CSVs just written' { & $python database/scripts/export_schedule.py --reuse }) -ne 0) {
     throw ("The upload failed, so mv_legs was left populated. Fix it (the keys are in .env), then run: " +
            "python database/scripts/export_schedule.py --reuse ; and then database/weekly/4_finish.sql")
 }

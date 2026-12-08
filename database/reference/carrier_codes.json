@@ -149,6 +149,12 @@
   "carrier_code": "MYEO",
   "division": "eos"
  },
+ "0631fb78-f874-4051-8a15-f36056fe6fb6": {
+  "airline_code": "HP",
+  "airline_name": "Western America",
+  "carrier_code": "HPVH",
+  "division": "rhea"
+ },
  "075b3c2c-de6f-43a6-9f38-adda9524c567": {
   "airline_code": "JV",
   "airline_name": "JetVietnam",
@@ -4013,6 +4019,12 @@
   "carrier_code": "AZEN1",
   "division": "elion"
  },
+ "96ab0742-1762-48d5-84e1-942e39a707ac": {
+  "airline_code": "AV",
+  "airline_name": "AVIATA Airlines",
+  "carrier_code": "AVUZ",
+  "division": "uzuri"
+ },
  "96eec8b2-279e-4211-b019-3faf62963f82": {
   "airline_code": "GZ",
   "airline_name": "GuangZhou skyways",
@@ -4138,6 +4150,12 @@
   "airline_name": "Imperial Airways",
   "carrier_code": "BAVH",
   "division": "rhea"
+ },
+ "9b4ffca0-280e-404d-979d-244666513d3a": {
+  "airline_code": "AX",
+  "airline_name": "Aero Express",
+  "carrier_code": "AXUZ",
+  "division": "uzuri"
  },
  "9b75fe11-03e9-4c54-8d90-cfe31fdff703": {
   "airline_code": "JS",
@@ -4332,9 +4350,9 @@
   "division": "aura"
  },
  "9fff4f36-41a3-4c23-8e82-f4386033844a": {
-  "airline_code": "G4",
-  "airline_name": "Flypals!",
-  "carrier_code": "G4",
+  "airline_code": "RC",
+  "airline_name": "R.S.S.C airlines",
+  "carrier_code": "RCEN",
   "division": "elion"
  },
  "a00028b6-b584-4078-89db-11a37238dd6d": {
@@ -4933,7 +4951,7 @@
  },
  "b8a1a913-4ba5-4c32-b2c5-da61df9700ca": {
   "airline_code": "BL",
-  "airline_name": "BESLAI",
+  "airline_name": "Metroliner",
   "carrier_code": "BLVH3",
   "division": "rhea"
  },
@@ -5765,6 +5783,12 @@
   "carrier_code": "SLVH",
   "division": "rhea"
  },
+ "d520f76d-309d-43e1-99a1-3cd00e3fdb42": {
+  "airline_code": "HA",
+  "airline_name": "Hawaiian Airlines",
+  "carrier_code": "HAAU1",
+  "division": "aura"
+ },
  "d562bbc9-487d-4deb-a484-c49e806f4cc6": {
   "airline_code": "NE",
   "airline_name": "Northeastern",
@@ -6417,6 +6441,12 @@
   "airline_code": "AS",
   "airline_name": "Infinity Airlines",
   "carrier_code": "ASVS",
+  "division": "vilis"
+ },
+ "ef3baf20-d02b-42b8-b460-229a2bf772fe": {
+  "airline_code": "AS",
+  "airline_name": "Alaskan Airlines",
+  "carrier_code": "ASVS1",
   "division": "vilis"
  },
  "ef4a94dc-dd5d-4698-b483-ea5d92a08e9e": {
