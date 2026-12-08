@@ -916,6 +916,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "एक एडमिन ने आपका पिछला लोगो अस्वीकार कर दिया।",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "आपका लोगो एडमिन की मंज़ूरी का इंतज़ार कर रहा है। तब तक साइट आपका मौजूदा चिह्न दिखाएगी।",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG या WebP। वर्गाकार सबसे अच्छा रहता है; पारदर्शी पृष्ठभूमि सबसे बढ़िया। हर लोगो दिखने से पहले एक एडमिन जाँचता है।",
+  "Hidden": "छिपाई गई",
+  "Follow-up to:": "इसका फ़ॉलो-अप:",
+  "an earlier story": "एक पिछली खबर",
+  "Hide from the site": "साइट से छिपाएँ",
+  "Show on the site again": "साइट पर फिर दिखाएँ",
+  "Incident report": "दुर्घटना रिपोर्ट",
+  "For more information, contact {airline}.": "अधिक जानकारी के लिए {airline} से संपर्क करें।",
+  "For more information, contact the airline.": "अधिक जानकारी के लिए एयरलाइन से संपर्क करें।",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "8 दिसंबर 2026 से खबरें सीधे EUA Discord के #airlines-news चैनल से भी आती हैं, जहाँ सदस्य एयरलाइंस अपनी खबरों की घोषणा करती हैं।",
 }
 
 export default dict

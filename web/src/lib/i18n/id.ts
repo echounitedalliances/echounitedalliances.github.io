@@ -909,6 +909,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "Admin menolak logo terakhir Anda.",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Logo Anda menunggu persetujuan admin. Sampai saat itu situs menampilkan tanda Anda saat ini.",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG, atau WebP. Bentuk persegi paling cocok; latar transparan paling bagus. Setiap logo diperiksa admin sebelum tampil.",
+  "Hidden": "Disembunyikan",
+  "Follow-up to:": "Lanjutan dari:",
+  "an earlier story": "berita sebelumnya",
+  "Hide from the site": "Sembunyikan dari situs",
+  "Show on the site again": "Tampilkan lagi di situs",
+  "Incident report": "Laporan insiden",
+  "For more information, contact {airline}.": "Untuk informasi lebih lanjut, hubungi {airline}.",
+  "For more information, contact the airline.": "Untuk informasi lebih lanjut, hubungi maskapai.",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Sejak 8 Desember 2026, berita juga datang langsung dari saluran #airlines-news di Discord EUA, tempat maskapai anggota mengumumkan berita mereka.",
 }
 
 export default dict

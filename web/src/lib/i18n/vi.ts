@@ -912,6 +912,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "Quản trị viên đã từ chối logo gần nhất của bạn.",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Logo của bạn đang chờ quản trị viên duyệt. Trong lúc chờ, trang vẫn hiển thị biểu tượng hiện tại.",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG hoặc WebP. Ảnh vuông là hợp nhất; nền trong suốt là đẹp nhất. Mọi logo đều được quản trị viên kiểm tra trước khi hiển thị.",
+  "Hidden": "Đã ẩn",
+  "Follow-up to:": "Tiếp theo của:",
+  "an earlier story": "một tin trước đó",
+  "Hide from the site": "Ẩn khỏi trang",
+  "Show on the site again": "Hiện lại trên trang",
+  "Incident report": "Báo cáo sự cố",
+  "For more information, contact {airline}.": "Để biết thêm thông tin, vui lòng liên hệ {airline}.",
+  "For more information, contact the airline.": "Để biết thêm thông tin, vui lòng liên hệ hãng bay.",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Từ ngày 8 tháng 12 năm 2026, tin tức còn đến trực tiếp từ kênh #airlines-news trên Discord của EUA, nơi các hãng thành viên công bố tin của mình.",
 }
 
 export default dict

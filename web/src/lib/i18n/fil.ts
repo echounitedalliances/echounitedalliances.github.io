@@ -864,6 +864,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "Tinanggihan ng admin ang huli mong logo.",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "Naghihintay ang logo mo ng pag-apruba ng admin. Hanggang doon, ang kasalukuyang marka ang ipinapakita.",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG o WebP. Pinakamainam ang parisukat; pinakamaganda ang transparent na background. Sinusuri ng admin ang bawat logo bago ito lumabas.",
+  "Hidden": "Nakatago",
+  "Follow-up to:": "Kasunod ng:",
+  "an earlier story": "isang naunang balita",
+  "Hide from the site": "Itago sa site",
+  "Show on the site again": "Ipakita muli sa site",
+  "Incident report": "Ulat ng insidente",
+  "For more information, contact {airline}.": "Para sa karagdagang impormasyon, makipag-ugnayan sa {airline}.",
+  "For more information, contact the airline.": "Para sa karagdagang impormasyon, makipag-ugnayan sa airline.",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Mula 8 Disyembre 2026, may mga balita na ring direktang nagmumula sa #airlines-news channel ng EUA Discord, kung saan inaanunsyo ng mga miyembrong airline ang kanilang balita.",
 }
 
 export default dict

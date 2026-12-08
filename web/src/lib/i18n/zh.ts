@@ -916,6 +916,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "管理员拒绝了你上一次的标志。",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "你的标志正在等待管理员批准。在此之前，网站仍显示当前标记。",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG、JPEG 或 WebP。方形效果最好，透明背景最佳。每个标志都会先经管理员审核再显示。",
+  "Hidden": "已隐藏",
+  "Follow-up to:": "后续报道：",
+  "an earlier story": "一篇较早的报道",
+  "Hide from the site": "从网站隐藏",
+  "Show on the site again": "重新在网站显示",
+  "Incident report": "事故通报",
+  "For more information, contact {airline}.": "如需了解更多信息，请联系 {airline}。",
+  "For more information, contact the airline.": "如需了解更多信息，请联系该航空公司。",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "自 2026 年 12 月 8 日起，新闻也直接来自 EUA Discord 的 #airlines-news 频道，成员航空公司在那里发布自己的消息。",
 }
 
 export default dict

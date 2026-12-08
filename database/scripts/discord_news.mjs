@@ -125,6 +125,10 @@ export function ownHeadline(body) {
         letters.replace(/[^A-Z]/g, '').length / letters.length > 0.8) head = p
   }
   if (!head) return null
+  // A teaser is not a headline: "Introducing..." opens a post well and tells
+  // a news reader nothing, so the model writes one instead.
+  const h0 = plain(head)
+  if (h0.length < 15 || /(\.\.\.|…)$/.test(h0)) return null
   const rest = [...lines.slice(0, at), ...lines.slice(at + 1)].join('\n').trim()
   return { headline: plain(head), body: rest }
 }

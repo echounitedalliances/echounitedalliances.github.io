@@ -916,6 +916,15 @@ const dict: Record<string, string> = {
   "An admin turned down your last logo.": "관리자가 마지막 로고를 거절했습니다.",
   "Your logo is waiting for an admin to approve it. Until then the site shows your current mark.": "로고가 관리자 승인을 기다리고 있습니다. 그때까지는 현재 마크가 표시됩니다.",
   "PNG, JPEG or WebP. Square works best; a transparent background looks best of all. Every logo is checked by an admin before it shows.": "PNG, JPEG 또는 WebP. 정사각형이 가장 좋고, 투명 배경이면 더 좋습니다. 모든 로고는 표시되기 전에 관리자가 확인합니다.",
+  "Hidden": "숨김",
+  "Follow-up to:": "후속 기사:",
+  "an earlier story": "이전 기사",
+  "Hide from the site": "사이트에서 숨기기",
+  "Show on the site again": "사이트에 다시 표시",
+  "Incident report": "사고 보고",
+  "For more information, contact {airline}.": "자세한 내용은 {airline}에 문의하세요.",
+  "For more information, contact the airline.": "자세한 내용은 해당 항공사에 문의하세요.",
+  "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "2026년 12월 8일부터는 멤버 항공사들이 소식을 발표하는 EUA Discord의 #airlines-news 채널에서도 기사가 바로 올라와요.",
 }
 
 export default dict
