@@ -925,13 +925,14 @@ const dict: Record<string, string> = {
   "Incident reports in the top bar are off on this browser.": "Báo cáo sự cố ở thanh trên cùng đang tắt trên trình duyệt này.",
   "Turn them on": "Bật lại",
   // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
-  "This is how your logo will look on the site.": "Logo của bạn sẽ trông như thế này trên trang.",
   "Airline page": "Trang hãng bay",
   "Lists": "Danh sách",
   "Small": "Nhỏ",
-  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "Phần lề trống được cắt tự động. Nếu khó nhìn ở cỡ nhỏ nhất, một biểu tượng vuông sẽ rõ hơn một dòng chữ dài.",
   "Send for review": "Gửi để duyệt",
   "Cancel": "Hủy",
+  "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "Kéo để di chuyển, rồi chụm, cuộn hoặc dùng thanh trượt để phóng to thu nhỏ, đến khi ô vuông trông vừa ý.",
+  "Zoom": "Thu phóng",
+  "Fit": "Vừa khung",
 }
 
 export default dict

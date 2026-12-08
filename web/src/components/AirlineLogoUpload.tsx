@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { supabase } from '../lib/supabase'
-import { LOGO_BUCKET, logoUrl, refreshLogos, shrinkLogo, useLogo } from '../lib/logos'
+import { LOGO_BUCKET, fitFrame, logoUrl, readLogo, refreshLogos, renderLogo, useLogo, type LogoFrame, type LogoSource } from '../lib/logos'
+import LogoCropper from './LogoCropper'
 import { tapError, tapSuccess } from '../lib/haptics'
 import { useT } from '../lib/i18n'
 import { logoPadding } from './ui'
@@ -27,8 +28,8 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [preview, setPreview] = useState<string | null>(null)
-  // Prepared but not yet sent: the uploader sees it at the site's own sizes first.
-  const [draft, setDraft] = useState<{ blob: Blob; url: string } | null>(null)
+  // Chosen but not yet sent: the uploader frames it in the square first.
+  const [draft, setDraft] = useState<{ source: LogoSource; frame: LogoFrame } | null>(null)
   const input = useRef<HTMLInputElement>(null)
 
   const load = useCallback(async () => {
@@ -44,16 +45,17 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
   useEffect(() => () => {
     if (preview) URL.revokeObjectURL(preview)
   }, [preview])
+  const draftUrl = draft?.source.url
   useEffect(() => () => {
-    if (draft) URL.revokeObjectURL(draft.url)
-  }, [draft])
+    if (draftUrl) URL.revokeObjectURL(draftUrl)
+  }, [draftUrl])
 
   const prepare = async (file: File) => {
     setBusy(true)
     setError(null)
     try {
-      const blob = await shrinkLogo(file)
-      setDraft({ blob, url: URL.createObjectURL(blob) })
+      const source = await readLogo(file)
+      setDraft({ source, frame: fitFrame(source) })
     } catch (e) {
       tapError()
       setError(e instanceof Error ? e.message : t('That could not be uploaded.'))
@@ -65,11 +67,11 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
 
   const upload = async () => {
     if (!draft) return
-    const blob = draft.blob
     setBusy(true)
     setError(null)
     let path: string | null = null
     try {
+      const blob = await renderLogo(draft.source, draft.frame)
       const ext = blob.type === 'image/png' ? 'png' : 'webp'
       path = `${airlineUid}/${crypto.randomUUID()}.${ext}`
       const up = await supabase.storage.from(LOGO_BUCKET).upload(path, blob, {
@@ -165,32 +167,15 @@ export default function AirlineLogoUpload({ airlineUid, code }: { airlineUid: st
 
       {draft && (
         <div className="w-full border border-edge-soft bg-surface px-4 py-3">
-          <p className="text-[12px] text-ink-dim">{t('This is how your logo will look on the site.')}</p>
-          <div className="mt-3 flex flex-wrap items-end gap-6">
-            {[
-              [62, t('Airline page')],
-              [40, t('Lists')],
-              [28, t('Small')],
-            ].map(([size, label]) => (
-              <div key={size as number} className="flex flex-col items-center gap-1.5">
-                <div
-                  className="mark mark-logo"
-                  style={{
-                    width: size as number,
-                    height: size as number,
-                    borderRadius: Math.round((size as number) * 0.18),
-                    padding: logoPadding(size as number),
-                  }}
-                >
-                  <img src={draft.url} alt="" />
-                </div>
-                <span className="mono text-[10px] uppercase tracking-[0.12em] text-ink-faint">{label}</span>
-              </div>
-            ))}
-          </div>
-          <p className="mt-3 text-[12px] text-ink-faint">
-            {t('Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.')}
+          <p className="mb-3 text-[12px] text-ink-dim">
+            {t('Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.')}
           </p>
+          <LogoCropper
+            key={draft.source.url}
+            source={draft.source}
+            frame={draft.frame}
+            onChange={(frame) => setDraft((d) => (d ? { ...d, frame } : d))}
+          />
           <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
             <button
               type="button"

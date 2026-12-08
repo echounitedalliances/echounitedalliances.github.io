@@ -55,11 +55,6 @@ export function useLogo(uid: string | null | undefined): string | null {
 }
 
 /**
- * Shrink a picture in the browser before it is uploaded: at most 512 px on its
- * longer side, WebP, transparency kept. A phone photo of several MB becomes a
- * few tens of kB, so Storage holds little and pages load it fast.
- */
-/**
  * The part of a picture that is the logo: plain margins of the corner colour
  * (or of transparency) trimmed away, with a thin edge kept. Eastwind Air's
  * first logo was a wordmark in the middle of a white square, three quarters
@@ -108,16 +103,26 @@ function contentBox(bitmap: ImageBitmap): { x: number; y: number; w: number; h: 
   return box.w * box.h > 0.92 * bitmap.width * bitmap.height ? whole : box
 }
 
-export async function shrinkLogo(file: File, max = 512): Promise<Blob> {
+/** A picture ready to frame: its plain margins trimmed, at most 2,048 px across. */
+export type LogoSource = { canvas: HTMLCanvasElement; w: number; h: number; url: string }
+
+/** Where the picture sits in the square: its top-left corner and its scale, in units of the square's side. */
+export type LogoFrame = { x: number; y: number; scale: number }
+
+/**
+ * Read an uploaded picture and trim it, for the framing step
+ * (components/LogoCropper.tsx). Nothing leaves the browser here.
+ */
+export async function readLogo(file: File): Promise<LogoSource> {
   if (!/^image\/(png|jpeg|webp)$/.test(file.type)) {
     throw new Error('PNG, JPEG or WebP only.')
   }
   if (file.size > 15 * 1024 * 1024) throw new Error('That file is over 15 MB.')
   const bitmap = await createImageBitmap(file)
   const box = contentBox(bitmap)
-  const scale = Math.min(1, max / Math.max(box.w, box.h))
-  const w = Math.max(1, Math.round(box.w * scale))
-  const h = Math.max(1, Math.round(box.h * scale))
+  const k = Math.min(1, 2048 / Math.max(box.w, box.h))
+  const w = Math.max(1, Math.round(box.w * k))
+  const h = Math.max(1, Math.round(box.h * k))
   const canvas = document.createElement('canvas')
   canvas.width = w
   canvas.height = h
@@ -126,7 +131,31 @@ export async function shrinkLogo(file: File, max = 512): Promise<Blob> {
   ctx.imageSmoothingQuality = 'high'
   ctx.drawImage(bitmap, box.x, box.y, box.w, box.h, 0, 0, w, h)
   bitmap.close?.()
-  const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/webp', 0.9))
+  const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/png'))
+  if (!blob) throw new Error('This browser cannot prepare the picture.')
+  return { canvas, w, h, url: URL.createObjectURL(blob) }
+}
+
+/** The frame a picture starts in: whole, centred, with a little room around it. */
+export function fitFrame(src: Pick<LogoSource, 'w' | 'h'>): LogoFrame {
+  const scale = 0.9 / Math.max(src.w, src.h)
+  return { scale, x: (1 - src.w * scale) / 2, y: (1 - src.h * scale) / 2 }
+}
+
+/**
+ * The square as framed, 512 by 512, WebP (PNG where the browser cannot write
+ * WebP). Whatever the picture does not cover stays transparent, and the site
+ * shows a logo on a light tile, so an uncovered edge reads as that tile.
+ */
+export async function renderLogo(src: LogoSource, f: LogoFrame, size = 512): Promise<Blob> {
+  const canvas = document.createElement('canvas')
+  canvas.width = size
+  canvas.height = size
+  const ctx = canvas.getContext('2d')
+  if (!ctx) throw new Error('This browser cannot prepare the picture.')
+  ctx.imageSmoothingQuality = 'high'
+  ctx.drawImage(src.canvas, f.x * size, f.y * size, src.w * f.scale * size, src.h * f.scale * size)
+  const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/webp', 0.92))
   if (blob && blob.type === 'image/webp') return blob
   // Safari before 17 cannot encode WebP: PNG instead.
   const png = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/png'))

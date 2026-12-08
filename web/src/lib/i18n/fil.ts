@@ -877,13 +877,14 @@ const dict: Record<string, string> = {
   "Incident reports in the top bar are off on this browser.": "Naka-off sa browser na ito ang mga ulat ng insidente sa itaas na bar.",
   "Turn them on": "I-on muli",
   // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
-  "This is how your logo will look on the site.": "Ganito ang magiging itsura ng logo mo sa site.",
   "Airline page": "Pahina ng airline",
   "Lists": "Mga listahan",
   "Small": "Maliit",
-  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "Kusang tinatanggal ang mga bakanteng gilid. Kung mahirap makita sa pinakamaliit na laki, mas malinaw ang parisukat na icon kaysa mahabang wordmark.",
   "Send for review": "Ipadala para suriin",
   "Cancel": "Kanselahin",
+  "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "I-drag para ilipat, at i-pinch, i-scroll o gamitin ang slider para mag-zoom, hanggang maging maganda ang parisukat.",
+  "Zoom": "Zoom",
+  "Fit": "Ikasya",
 }
 
 export default dict

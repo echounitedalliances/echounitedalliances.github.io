@@ -929,13 +929,14 @@ const dict: Record<string, string> = {
   "Incident reports in the top bar are off on this browser.": "এই ব্রাউজারে উপরের বারে দুর্ঘটনার প্রতিবেদন বন্ধ আছে।",
   "Turn them on": "আবার চালু করুন",
   // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
-  "This is how your logo will look on the site.": "সাইটে আপনার লোগো এভাবে দেখাবে।",
   "Airline page": "এয়ারলাইনের পাতা",
   "Lists": "তালিকা",
   "Small": "ছোট",
-  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "ফাঁকা কিনারা নিজে থেকেই ছেঁটে ফেলা হয়। সবচেয়ে ছোট আকারে চেনা কঠিন হলে লম্বা লেখার চেয়ে বর্গাকার আইকন ভালো দেখায়।",
   "Send for review": "পর্যালোচনার জন্য পাঠান",
   "Cancel": "বাতিল",
+  "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "সরাতে টেনে নিন, আর বর্গটি ঠিক দেখানো পর্যন্ত চিমটি দিয়ে, স্ক্রল করে বা স্লাইডার দিয়ে জুম করুন।",
+  "Zoom": "জুম",
+  "Fit": "মানানসই",
 }
 
 export default dict

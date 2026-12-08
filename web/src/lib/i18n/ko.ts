@@ -929,13 +929,14 @@ const dict: Record<string, string> = {
   "Incident reports in the top bar are off on this browser.": "이 브라우저에서는 상단 바의 사고 보고가 꺼져 있어요.",
   "Turn them on": "다시 켜기",
   // Logo preview before upload, 8 December 2026 (AirlineLogoUpload.tsx).
-  "This is how your logo will look on the site.": "사이트에서 로고가 이렇게 보입니다.",
   "Airline page": "항공사 페이지",
   "Lists": "목록",
   "Small": "작게",
-  "Plain margins are trimmed for you. If it is hard to make out at the smallest size, a square icon will read better than a long wordmark.": "빈 여백은 자동으로 잘라 냅니다. 가장 작은 크기에서 알아보기 어렵다면 긴 워드마크보다 정사각형 아이콘이 더 잘 보입니다.",
   "Send for review": "검토 요청",
   "Cancel": "취소",
+  "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "끌어서 옮기고, 핀치·스크롤·슬라이더로 확대하거나 축소해 정사각형이 보기 좋게 맞춰 주세요.",
+  "Zoom": "확대/축소",
+  "Fit": "맞춤",
 }
 
 export default dict
