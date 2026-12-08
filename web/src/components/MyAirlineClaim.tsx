@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useAuth } from '../lib/auth'
 import AirlineLogoUpload from './AirlineLogoUpload'
+import AirlineSiteRequest from './AirlineSiteRequest'
 import { supabase } from '../lib/supabase'
 import { tapError, tapSuccess } from '../lib/haptics'
 import { useT } from '../lib/i18n'
@@ -208,6 +209,7 @@ export default function MyAirlineClaim() {
                       )}
                     </div>
                     <AirlineLogoUpload airlineUid={c.airline_uid} code={c.carrier_code} />
+                    <AirlineSiteRequest airlineUid={c.airline_uid} airlineName={label} />
                     {reviews[c.airline_uid]?.status === 'pending' && (
                       <p className="mt-2 text-[12px] text-warn">
                         {t('Your latest description is waiting for an admin to review it. The previous one stays up until then.')}

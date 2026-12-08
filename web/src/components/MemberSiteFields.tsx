@@ -98,7 +98,7 @@ export async function saveDraft(d: SiteDraft): Promise<string> {
 }
 
 /** What each grade means to the admin choosing it. The traveller sees GRADE's label. */
-const GRADE_HELP: Record<SiteDraft['data_grade'], string> = {
+export const GRADE_HELP: Record<SiteDraft['data_grade'], string> = {
   live: 'schedules and fares trace to the live game data',
   sample: 'real, but only a small slice of the network is on it',
   illustrative: 'results are generated, so times and fares are decoration',
@@ -106,7 +106,7 @@ const GRADE_HELP: Record<SiteDraft['data_grade'], string> = {
   unverified: 'sign-in required or not yet compared, so unchecked',
 }
 
-const GRADES: SiteDraft['data_grade'][] = ['live', 'sample', 'illustrative', 'showcase', 'unverified']
+export const GRADES: SiteDraft['data_grade'][] = ['live', 'sample', 'illustrative', 'showcase', 'unverified']
 const KINDS: SiteDraft['kind'][] = ['booking', 'brochure', 'aggregator', 'account']
 
 const input =

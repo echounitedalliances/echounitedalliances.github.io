@@ -937,6 +937,18 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "拖动来移动，捏合、滚动或用滑块来缩放，直到方框里看起来合适。",
   "Zoom": "缩放",
   "Fit": "适应",
+  "None yet": "暂无",
+  "Add website": "添加网站",
+  "Change website": "更换网站",
+  "Remove website": "移除网站",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "{url} 正在等待管理员审核。在此之前，你的页面保持不变。",
+  "An admin turned down your last website.": "管理员拒绝了你上次提交的网站。",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "你的航空公司页面可以链接到你自己的网站。每个网站在显示前都会由管理员审核，并附上一段访客离开前会读到的简短说明。",
+  "Address": "网址",
+  "Website's name": "网站名称",
+  "What it is": "网站类型",
+  "For the admin (optional)": "给管理员（可选）",
+  "What visitors will find there, and how up to date its schedule is.": "访客在那里能看到什么，以及上面的航班时刻有多新。",
 }
 
 export default dict

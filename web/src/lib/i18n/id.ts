@@ -930,6 +930,18 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "Seret untuk menggeser, lalu cubit, gulir, atau pakai penggeser untuk memperbesar, sampai persegi terlihat pas.",
   "Zoom": "Perbesar",
   "Fit": "Pas",
+  "None yet": "Belum ada",
+  "Add website": "Tambah situs web",
+  "Change website": "Ganti situs web",
+  "Remove website": "Hapus situs web",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "{url} menunggu dicek admin. Sampai saat itu halaman Anda tetap seperti sekarang.",
+  "An admin turned down your last website.": "Admin menolak situs web terakhir Anda.",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "Halaman maskapai Anda bisa menautkan ke situs web Anda sendiri. Admin mengecek setiap situs web sebelum ditampilkan, dan menambahkan catatan singkat yang dibaca pengunjung sebelum pergi.",
+  "Address": "Alamat",
+  "Website's name": "Nama situs web",
+  "What it is": "Jenis situs",
+  "For the admin (optional)": "Untuk admin (opsional)",
+  "What visitors will find there, and how up to date its schedule is.": "Apa yang akan ditemukan pengunjung di sana, dan seberapa baru jadwalnya.",
 }
 
 export default dict

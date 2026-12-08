@@ -937,6 +937,18 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "끌어서 옮기고, 핀치·스크롤·슬라이더로 확대하거나 축소해 정사각형이 보기 좋게 맞춰 주세요.",
   "Zoom": "확대/축소",
   "Fit": "맞춤",
+  "None yet": "아직 없음",
+  "Add website": "웹사이트 추가",
+  "Change website": "웹사이트 변경",
+  "Remove website": "웹사이트 삭제",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "{url} 이(가) 관리자 확인을 기다리고 있습니다. 그때까지 페이지는 그대로 유지됩니다.",
+  "An admin turned down your last website.": "관리자가 마지막으로 제출한 웹사이트를 거절했습니다.",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "항공사 페이지에 직접 만든 웹사이트를 연결할 수 있습니다. 모든 웹사이트는 표시되기 전에 관리자가 확인하며, 방문자가 떠나기 전에 읽는 짧은 안내를 덧붙입니다.",
+  "Address": "주소",
+  "Website's name": "웹사이트 이름",
+  "What it is": "사이트 종류",
+  "For the admin (optional)": "관리자에게 (선택)",
+  "What visitors will find there, and how up to date its schedule is.": "방문자가 그곳에서 무엇을 볼 수 있는지, 그리고 스케줄이 얼마나 최신인지.",
 }
 
 export default dict

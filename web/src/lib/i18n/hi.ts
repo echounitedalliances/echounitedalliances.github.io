@@ -937,6 +937,18 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "खिसकाने के लिए खींचें, और वर्ग ठीक दिखने तक पिंच, स्क्रॉल या स्लाइडर से ज़ूम करें।",
   "Zoom": "ज़ूम",
   "Fit": "फ़िट",
+  "None yet": "अभी कोई नहीं",
+  "Add website": "वेबसाइट जोड़ें",
+  "Change website": "वेबसाइट बदलें",
+  "Remove website": "वेबसाइट हटाएँ",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "{url} एक एडमिन की जाँच का इंतज़ार कर रही है। तब तक आपका पेज जैसा है वैसा ही रहेगा।",
+  "An admin turned down your last website.": "एक एडमिन ने आपकी पिछली वेबसाइट अस्वीकार कर दी।",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "आपकी एयरलाइन का पेज आपकी अपनी वेबसाइट से लिंक कर सकता है। हर वेबसाइट दिखने से पहले एक एडमिन उसकी जाँच करता है, और एक छोटा नोट जोड़ता है जिसे विज़िटर जाने से पहले पढ़ते हैं।",
+  "Address": "पता",
+  "Website's name": "वेबसाइट का नाम",
+  "What it is": "यह किस तरह की है",
+  "For the admin (optional)": "एडमिन के लिए (वैकल्पिक)",
+  "What visitors will find there, and how up to date its schedule is.": "विज़िटर वहाँ क्या पाएँगे, और उसका शेड्यूल कितना ताज़ा है।",
 }
 
 export default dict

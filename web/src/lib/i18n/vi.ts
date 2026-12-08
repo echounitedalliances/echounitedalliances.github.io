@@ -933,6 +933,19 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "Kéo để di chuyển, rồi chụm, cuộn hoặc dùng thanh trượt để phóng to thu nhỏ, đến khi ô vuông trông vừa ý.",
   "Zoom": "Thu phóng",
   "Fit": "Vừa khung",
+  "Website": "Trang web",
+  "None yet": "Chưa có",
+  "Add website": "Thêm trang web",
+  "Change website": "Đổi trang web",
+  "Remove website": "Gỡ trang web",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "{url} đang chờ quản trị viên kiểm tra. Trong lúc đó trang của bạn vẫn giữ nguyên.",
+  "An admin turned down your last website.": "Quản trị viên đã từ chối trang web gần nhất của bạn.",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "Trang hãng bay của bạn có thể dẫn tới trang web riêng của bạn. Quản trị viên kiểm tra mọi trang web trước khi hiển thị và thêm một ghi chú ngắn để khách đọc trước khi rời đi.",
+  "Address": "Địa chỉ",
+  "Website's name": "Tên trang web",
+  "What it is": "Loại trang",
+  "For the admin (optional)": "Gửi quản trị viên (không bắt buộc)",
+  "What visitors will find there, and how up to date its schedule is.": "Khách sẽ thấy gì ở đó, và lịch bay trên đó cập nhật tới đâu.",
 }
 
 export default dict

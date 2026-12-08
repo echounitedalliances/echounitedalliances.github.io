@@ -7,6 +7,7 @@ import AdminSupportQueue from '../components/AdminSupportQueue'
 import AdminAirlineClaims from '../components/AdminAirlineClaims'
 import AdminDescriptionReviews from '../components/AdminDescriptionReviews'
 import AdminLogoReviews from '../components/AdminLogoReviews'
+import AdminSiteRequests from '../components/AdminSiteRequests'
 import AdminMembers from '../components/AdminMembers'
 import AdminCarrierSearch from '../components/AdminCarrierSearch'
 import AdminApplications from '../components/AdminApplications'
@@ -57,6 +58,7 @@ export default function AdminDashboard() {
       <AdminAirlineClaims />
       <AdminDescriptionReviews />
       <AdminLogoReviews />
+      <AdminSiteRequests />
       <AdminMembers />
       <AdminCarrierSearch />
       <AdminApplications />

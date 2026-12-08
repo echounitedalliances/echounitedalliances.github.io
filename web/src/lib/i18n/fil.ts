@@ -885,6 +885,19 @@ const dict: Record<string, string> = {
   "Drag to move it, and pinch, scroll or use the slider to zoom, until the square looks right.": "I-drag para ilipat, at i-pinch, i-scroll o gamitin ang slider para mag-zoom, hanggang maging maganda ang parisukat.",
   "Zoom": "Zoom",
   "Fit": "Ikasya",
+  "Website": "Website",
+  "None yet": "Wala pa",
+  "Add website": "Magdagdag ng website",
+  "Change website": "Palitan ang website",
+  "Remove website": "Alisin ang website",
+  "{url} is waiting for an admin to check it. Until then your page stays as it is.": "Hinihintay ng {url} na masuri ng isang admin. Hanggang doon, mananatili ang page mo.",
+  "An admin turned down your last website.": "Tinanggihan ng isang admin ang huli mong website.",
+  "Your airline page can link to your own website. An admin checks every website before it shows, and adds a short note visitors read before they leave.": "Maaaring mag-link ang page ng airline mo sa sarili mong website. Sinusuri ng admin ang bawat website bago ito ipakita, at nagdadagdag ng maikling paalala na babasahin ng mga bisita bago umalis.",
+  "Address": "Address",
+  "Website's name": "Pangalan ng website",
+  "What it is": "Uri nito",
+  "For the admin (optional)": "Para sa admin (opsyonal)",
+  "What visitors will find there, and how up to date its schedule is.": "Ano ang makikita ng mga bisita roon, at gaano kabago ang iskedyul nito.",
 }
 
 export default dict
