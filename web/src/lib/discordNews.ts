@@ -93,6 +93,39 @@ export async function setStoryHidden(storyId: string, hidden: boolean) {
   if (error) throw new Error(error.message)
 }
 
+/**
+ * A reader's own choices about incident reports, kept on their browser:
+ * which incident they closed, and whether they want them at all.
+ * (The pop-up before the top-strip bar used another key; a fresh one means
+ * closing that pop-up does not hide the bar.)
+ */
+const HIDDEN_ONE = 'eua-incident-closed'
+const ALL_OFF = 'eua-incidents-off'
+const EVENT = 'eua-incidents-changed'
+
+function read(k: string) {
+  try {
+    return localStorage.getItem(k)
+  } catch {
+    return null
+  }
+}
+function write(k: string, v: string | null) {
+  try {
+    if (v === null) localStorage.removeItem(k)
+    else localStorage.setItem(k, v)
+  } catch {
+    /* not remembered */
+  }
+  window.dispatchEvent(new Event(EVENT))
+}
+
+export const incidentsOff = () => read(ALL_OFF) === '1'
+export const setIncidentsOff = (off: boolean) => write(ALL_OFF, off ? '1' : null)
+export const incidentClosed = (id: string) => read(HIDDEN_ONE) === id
+export const closeIncident = (id: string) => write(HIDDEN_ONE, id)
+export const INCIDENTS_CHANGED = EVENT
+
 export type Incident = { storyId: string; headline: string; note: string; airline: string | null; time: number }
 
 /**

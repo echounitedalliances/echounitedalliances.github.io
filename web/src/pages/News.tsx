@@ -4,7 +4,7 @@ import Modal from '../components/Modal'
 import DiscordText from '../components/DiscordText'
 import { Loading } from '../components/ui'
 import { categoriesOf, loadNews, NEWS_SOURCE, type Article } from '../lib/news'
-import { loadDiscordStories, setStoryHidden } from '../lib/discordNews'
+import { INCIDENTS_CHANGED, incidentsOff, loadDiscordStories, setIncidentsOff, setStoryHidden } from '../lib/discordNews'
 import { useAuth } from '../lib/auth'
 import { rich, useI18n } from '../lib/i18n'
 
@@ -33,6 +33,13 @@ export default function News() {
   const { resonant } = useAuth()
   const isAdmin = Boolean(resonant?.is_admin)
   const [hiding, setHiding] = useState(false)
+  // Whether this reader turned incident reports off (IncidentNotice).
+  const [noIncidents, setNoIncidents] = useState(incidentsOff)
+  useEffect(() => {
+    const sync = () => setNoIncidents(incidentsOff())
+    window.addEventListener(INCIDENTS_CHANGED, sync)
+    return () => window.removeEventListener(INCIDENTS_CHANGED, sync)
+  }, [])
 
   // Two sources, one feed: VAFeed's sheet, and since 8 December 2026 the
   // #airlines-news channel on the EUA Discord. Either may fail on its own;
@@ -107,6 +114,18 @@ export default function News() {
         {t('Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.')}
         {lang !== 'en' && <> {t('Stories are shown in English, as their authors published them.')}</>}
       </p>
+      {noIncidents && (
+        <p className="mt-2 text-[12px] text-ink-faint">
+          {t('Incident reports in the top bar are off on this browser.')}{' '}
+          <button
+            type="button"
+            onClick={() => setIncidentsOff(false)}
+            className="text-cyan underline underline-offset-2"
+          >
+            {t('Turn them on')}
+          </button>
+        </p>
+      )}
 
       {error && (
         <div className="panel mt-10 p-8">

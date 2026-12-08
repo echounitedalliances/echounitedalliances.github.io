@@ -925,6 +925,9 @@ const dict: Record<string, string> = {
   "For more information, contact {airline}.": "자세한 내용은 {airline}에 문의하세요.",
   "For more information, contact the airline.": "자세한 내용은 해당 항공사에 문의하세요.",
   "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "2026년 12월 8일부터는 멤버 항공사들이 소식을 발표하는 EUA Discord의 #airlines-news 채널에서도 기사가 바로 올라와요.",
+  "Don't show incident reports": "사고 보고 표시 안 함",
+  "Incident reports in the top bar are off on this browser.": "이 브라우저에서는 상단 바의 사고 보고가 꺼져 있어요.",
+  "Turn them on": "다시 켜기",
 }
 
 export default dict

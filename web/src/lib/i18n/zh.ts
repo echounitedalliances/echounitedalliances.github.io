@@ -925,6 +925,9 @@ const dict: Record<string, string> = {
   "For more information, contact {airline}.": "如需了解更多信息，请联系 {airline}。",
   "For more information, contact the airline.": "如需了解更多信息，请联系该航空公司。",
   "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "自 2026 年 12 月 8 日起，新闻也直接来自 EUA Discord 的 #airlines-news 频道，成员航空公司在那里发布自己的消息。",
+  "Don't show incident reports": "不显示事故通报",
+  "Incident reports in the top bar are off on this browser.": "此浏览器已关闭顶部栏的事故通报。",
+  "Turn them on": "重新开启",
 }
 
 export default dict

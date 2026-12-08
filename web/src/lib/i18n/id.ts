@@ -918,6 +918,9 @@ const dict: Record<string, string> = {
   "For more information, contact {airline}.": "Untuk informasi lebih lanjut, hubungi {airline}.",
   "For more information, contact the airline.": "Untuk informasi lebih lanjut, hubungi maskapai.",
   "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Sejak 8 Desember 2026, berita juga datang langsung dari saluran #airlines-news di Discord EUA, tempat maskapai anggota mengumumkan berita mereka.",
+  "Don't show incident reports": "Jangan tampilkan laporan insiden",
+  "Incident reports in the top bar are off on this browser.": "Laporan insiden di bilah atas dimatikan di browser ini.",
+  "Turn them on": "Nyalakan",
 }
 
 export default dict

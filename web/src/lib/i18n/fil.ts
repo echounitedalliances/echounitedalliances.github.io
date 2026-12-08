@@ -873,6 +873,9 @@ const dict: Record<string, string> = {
   "For more information, contact {airline}.": "Para sa karagdagang impormasyon, makipag-ugnayan sa {airline}.",
   "For more information, contact the airline.": "Para sa karagdagang impormasyon, makipag-ugnayan sa airline.",
   "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Mula 8 Disyembre 2026, may mga balita na ring direktang nagmumula sa #airlines-news channel ng EUA Discord, kung saan inaanunsyo ng mga miyembrong airline ang kanilang balita.",
+  "Don't show incident reports": "Huwag ipakita ang mga ulat ng insidente",
+  "Incident reports in the top bar are off on this browser.": "Naka-off sa browser na ito ang mga ulat ng insidente sa itaas na bar.",
+  "Turn them on": "I-on muli",
 }
 
 export default dict

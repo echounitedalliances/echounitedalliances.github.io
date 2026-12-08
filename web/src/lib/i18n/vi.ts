@@ -921,6 +921,9 @@ const dict: Record<string, string> = {
   "For more information, contact {airline}.": "Để biết thêm thông tin, vui lòng liên hệ {airline}.",
   "For more information, contact the airline.": "Để biết thêm thông tin, vui lòng liên hệ hãng bay.",
   "Since 8 December 2026, stories also come straight from the #airlines-news channel on the EUA Discord, where member airlines announce their news.": "Từ ngày 8 tháng 12 năm 2026, tin tức còn đến trực tiếp từ kênh #airlines-news trên Discord của EUA, nơi các hãng thành viên công bố tin của mình.",
+  "Don't show incident reports": "Không hiện báo cáo sự cố",
+  "Incident reports in the top bar are off on this browser.": "Báo cáo sự cố ở thanh trên cùng đang tắt trên trình duyệt này.",
+  "Turn them on": "Bật lại",
 }
 
 export default dict
