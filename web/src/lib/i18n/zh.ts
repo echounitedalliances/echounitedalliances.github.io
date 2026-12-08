@@ -949,6 +949,7 @@ const dict: Record<string, string> = {
   "What it is": "网站类型",
   "For the admin (optional)": "给管理员（可选）",
   "What visitors will find there, and how up to date its schedule is.": "访客在那里能看到什么，以及上面的航班时刻有多新。",
+  "+{n} not flying": "另有 {n} 条未执飞",
 }
 
 export default dict

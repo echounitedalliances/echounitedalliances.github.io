@@ -380,6 +380,13 @@ export default function AirlinePage() {
                 <div key={l}>
                   <div className="mono text-2xl" style={{ color: accent }}>{v}</div>
                   <div className="text-[11px] uppercase tracking-[0.09em] text-ink-faint">{l}</div>
+                  {/* Routes counts what departs, as the map does (75_routes_with_departures.sql);
+                      the game's own count also has the pairs listed under "Not flying". */}
+                  {l === t('Routes') && idleRoutes.length > 0 && (
+                    <a href="#not-flying" className="text-[11px] text-ink-faint hover:text-ink-dim">
+                      {t('+{n} not flying', { n: num(idleRoutes.length) })}
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
@@ -640,7 +647,7 @@ export default function AirlinePage() {
           </div>
           <Pager paged={routePage} label="routes" />
           {idleRoutes.length > 0 && (
-            <div className="mt-5">
+            <div id="not-flying" className="mt-5 scroll-mt-24">
               <h3 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
                 {t('Not flying')} · {idleRoutes.length}
               </h3>

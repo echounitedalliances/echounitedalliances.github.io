@@ -898,6 +898,7 @@ const dict: Record<string, string> = {
   "What it is": "Uri nito",
   "For the admin (optional)": "Para sa admin (opsyonal)",
   "What visitors will find there, and how up to date its schedule is.": "Ano ang makikita ng mga bisita roon, at gaano kabago ang iskedyul nito.",
+  "+{n} not flying": "+{n} hindi lumilipad",
 }
 
 export default dict

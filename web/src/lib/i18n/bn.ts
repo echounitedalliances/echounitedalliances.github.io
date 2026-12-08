@@ -949,6 +949,7 @@ const dict: Record<string, string> = {
   "What it is": "এটি কী ধরনের",
   "For the admin (optional)": "অ্যাডমিনের জন্য (ঐচ্ছিক)",
   "What visitors will find there, and how up to date its schedule is.": "দর্শকরা সেখানে কী পাবেন, এবং সেখানকার সময়সূচি কতটা হালনাগাদ।",
+  "+{n} not flying": "+{n}টি চলছে না",
 }
 
 export default dict

@@ -946,6 +946,7 @@ const dict: Record<string, string> = {
   "What it is": "Loại trang",
   "For the admin (optional)": "Gửi quản trị viên (không bắt buộc)",
   "What visitors will find there, and how up to date its schedule is.": "Khách sẽ thấy gì ở đó, và lịch bay trên đó cập nhật tới đâu.",
+  "+{n} not flying": "+{n} chưa bay",
 }
 
 export default dict

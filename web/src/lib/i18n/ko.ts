@@ -949,6 +949,7 @@ const dict: Record<string, string> = {
   "What it is": "사이트 종류",
   "For the admin (optional)": "관리자에게 (선택)",
   "What visitors will find there, and how up to date its schedule is.": "방문자가 그곳에서 무엇을 볼 수 있는지, 그리고 스케줄이 얼마나 최신인지.",
+  "+{n} not flying": "+{n} 운항 안 함",
 }
 
 export default dict

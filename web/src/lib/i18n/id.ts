@@ -942,6 +942,7 @@ const dict: Record<string, string> = {
   "What it is": "Jenis situs",
   "For the admin (optional)": "Untuk admin (opsional)",
   "What visitors will find there, and how up to date its schedule is.": "Apa yang akan ditemukan pengunjung di sana, dan seberapa baru jadwalnya.",
+  "+{n} not flying": "+{n} tidak terbang",
 }
 
 export default dict
