@@ -34,15 +34,15 @@ export type Leader = {
  *
  * One row per leader, not per division, because the two do not match one to
  * one in either direction: a division can be led by more than one person, and
- * one person can lead more than one division -- since 1 December 2026 Ahnaf
- * leads Eos and Lior, Naofum leads Kyra, Aegis and Rhea, MayBe leads Uzuri,
+ * one person can lead more than one division -- since 8 December 2026 Ahnaf
+ * leads Eos and Lior, Naofum leads Kyra and Rhea, Dilan is back at Aegis, MayBe leads Uzuri,
  * Cancho leads Elion, and Aura is run by a trainee leader. That is
  * why nothing here counts the leaders and calls it the number of divisions;
  * the About page groups by division_code instead.
  */
 export const LEADERS: Leader[] = [
   { division_code: 'kyra', name: 'Naofum', discord: 'w4leste' },
-  { division_code: 'aegis', name: 'Naofum', discord: 'w4leste' },
+  { division_code: 'aegis', name: 'Dilan', discord: 'creativator_2001' },
   { division_code: 'elysium', name: 'Top G', discord: 'jet_gooning' },
   // Lior. Its code is still 'proxima': renamed 30 October 2026, the code is
   // the URL and the roster folder, so only the displayed name changed.
@@ -65,13 +65,14 @@ export const LEADERS: Leader[] = [
  * line here behaves the same way.
  */
 export const LEADER_EMAILS: Record<string, string> = {
-  w4leste: 'naofum@echoalliances.com', // Naofum, Kyra, Aegis and Rhea
+  w4leste: 'naofum@echoalliances.com', // Naofum, Kyra and Rhea
   jet_gooning: '', // Top G, Elysium
   _ahnafabrar_: '', // Ahnaf, Eos and Lior
   ykw_1009: '', // Yukai, Vilis
   maybeeezz_: '', // MayBe, Uzuri
   pitstopvelocity: '', // PitStopVelocity, Aura (trainee)
   dpd_613: '', // Cancho, Elion
+  creativator_2001: '', // Dilan, Aegis
 }
 
 export const SLOGAN = 'Home of the Excellence'
