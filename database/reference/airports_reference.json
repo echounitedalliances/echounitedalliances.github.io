@@ -19199,6 +19199,16 @@
   "tz": "Asia/Manila",
   "tz_source": "dataset"
  },
+ "TUI": {
+  "city": "Turaif",
+  "country": "SA",
+  "iata": "TUI",
+  "lat": 31.692188,
+  "lon": 38.731544,
+  "name": "Turaif Domestic Airport",
+  "tz": "Asia/Riyadh",
+  "tz_source": "dataset"
+ },
  "TUL": {
   "city": "Tulsa",
   "country": "US",

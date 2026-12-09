@@ -260,8 +260,8 @@
  "0c2e9908-982a-4a2a-85d2-b1310a30f390": {
   "airline_code": "HN",
   "airline_name": "HANA AIR",
-  "carrier_code": "HNVS",
-  "division": "vilis"
+  "carrier_code": "HNKY",
+  "division": "kyra"
  },
  "0c3c756d-e770-4bda-b043-1e7af907beee": {
   "airline_code": "RF",
@@ -1151,6 +1151,12 @@
   "carrier_code": "MLEO",
   "division": "eos"
  },
+ "2f7437c6-048c-4925-9190-1f4f23c5baa3": {
+  "airline_code": "NA",
+  "airline_name": "NAA Europe",
+  "carrier_code": "NAPX1",
+  "division": "proxima"
+ },
  "2f8fe12f-3734-4c8a-b452-0511fcd8dae2": {
   "airline_code": "JX",
   "airline_name": "STARLUX AIRLINES",
@@ -1499,6 +1505,12 @@
   "carrier_code": "KL",
   "division": "aegis"
  },
+ "3bb92693-e109-4b85-bb49-a57dba892c2b": {
+  "airline_code": "BG",
+  "airline_name": "Barcelona GO",
+  "carrier_code": "BGEN",
+  "division": "elion"
+ },
  "3bea1819-8f6c-41e6-8cae-b843d4bf4ae0": {
   "airline_code": "TM",
   "airline_name": "Tamawing",
@@ -1570,6 +1582,12 @@
   "airline_name": "Starlux",
   "carrier_code": "JXEN1",
   "division": "elion"
+ },
+ "3d5b48b4-a967-4be6-b4f9-811c945a002f": {
+  "airline_code": "RX",
+  "airline_name": "Riyadh Air",
+  "carrier_code": "RXVH",
+  "division": "rhea"
  },
  "3d79ec2c-a7f6-433d-a92a-6fe513b07a57": {
   "airline_code": "PN",
@@ -1812,10 +1830,10 @@
   "division": "aegis"
  },
  "46a94d23-3f3b-4cbb-8e3d-b6f29b7f448b": {
-  "airline_code": "AX",
-  "airline_name": "ASTRA by Starliner",
-  "carrier_code": "AXAG",
-  "division": "aegis"
+  "airline_code": "C7",
+  "airline_name": "CanadaGo by SR",
+  "carrier_code": "C7",
+  "division": "elysium"
  },
  "46dac811-2712-4f36-b1cb-23e0c5293824": {
   "airline_code": "AL",
@@ -1882,6 +1900,12 @@
   "airline_name": "SCOOT",
   "carrier_code": "TRUZ",
   "division": "uzuri"
+ },
+ "489500bc-8365-4186-8ecb-f3a46cd07964": {
+  "airline_code": "CA",
+  "airline_name": "Cyprus Air",
+  "carrier_code": "CAVS",
+  "division": "vilis"
  },
  "48b743b2-62f3-4d48-a033-4964ebe0e1b1": {
   "airline_code": "KP",
@@ -2394,9 +2418,9 @@
   "division": "eos"
  },
  "5afe0076-93da-4969-af47-ae9683a07134": {
-  "airline_code": "9W",
-  "airline_name": "Eastwind Air",
-  "carrier_code": "9W",
+  "airline_code": "F7",
+  "airline_name": "EASTWARD",
+  "carrier_code": "F7",
   "division": "uzuri"
  },
  "5b211670-0838-423f-a4c6-739d2f449f49": {
@@ -2801,6 +2825,12 @@
   "carrier_code": "JZ",
   "division": "eos"
  },
+ "6b2c333a-e6d4-4180-8825-1dfe533ab51c": {
+  "airline_code": "DC",
+  "airline_name": "Columbian Airlines",
+  "carrier_code": "DC",
+  "division": "kyra"
+ },
  "6b485eb1-d7c4-4bd4-a5a4-142bd748cc2a": {
   "airline_code": "GZ",
   "airline_name": "Guangzhou Airlines",
@@ -2896,6 +2926,12 @@
   "airline_name": "Voltric (Holdings)",
   "carrier_code": "AAEN2",
   "division": "elion"
+ },
+ "6ef05c91-9553-4031-a59c-8d059d71fabd": {
+  "airline_code": "NC",
+  "airline_name": "Nordic Air",
+  "carrier_code": "NC",
+  "division": "proxima"
  },
  "6f3b7372-4963-4151-8433-e6ecfad8930e": {
   "airline_code": "EX",
@@ -3881,6 +3917,12 @@
   "carrier_code": "RE",
   "division": "kyra"
  },
+ "90cfc69b-1ead-4dcf-bd0c-79ee6591ae9d": {
+  "airline_code": "UE",
+  "airline_name": "Utah Express",
+  "carrier_code": "UE",
+  "division": "vilis"
+ },
  "9101f1f6-1861-49ae-a99b-9e6dd823fa35": {
   "airline_code": "U2",
   "airline_name": "easyJet",
@@ -4135,7 +4177,7 @@
  },
  "9b134779-0394-4581-871c-0ecc8555d73e": {
   "airline_code": "AE",
-  "airline_name": "Mandarin Airlines",
+  "airline_name": "air greenland",
   "carrier_code": "AEPX",
   "division": "proxima"
  },
@@ -4210,6 +4252,12 @@
   "airline_name": "ROSE AIR",
   "carrier_code": "RO",
   "division": "proxima"
+ },
+ "9d353d88-62b4-4dfa-8a00-8609478207d2": {
+  "airline_code": "FN",
+  "airline_name": "FlyNord",
+  "carrier_code": "FNVH1",
+  "division": "rhea"
  },
  "9d3cd86e-5dae-4a23-8742-65a0dedf0ee5": {
   "airline_code": "GU",
@@ -4950,9 +4998,9 @@
   "division": "uzuri"
  },
  "b8a1a913-4ba5-4c32-b2c5-da61df9700ca": {
-  "airline_code": "BL",
-  "airline_name": "Metroliner",
-  "carrier_code": "BLVH3",
+  "airline_code": "RW",
+  "airline_name": "RCIA",
+  "carrier_code": "RWVH",
   "division": "rhea"
  },
  "b8bedb95-1657-435b-b1eb-1ea4a75c4e8f": {
@@ -5317,7 +5365,7 @@
  },
  "c6c21d1a-932d-4e29-ba33-7417dbefc9bd": {
   "airline_code": "RF",
-  "airline_name": "ONE Vilis",
+  "airline_name": "ONE Africa",
   "carrier_code": "RFVS",
   "division": "vilis"
  },
@@ -5909,6 +5957,12 @@
   "carrier_code": "NEAG",
   "division": "aegis"
  },
+ "dcbbe73b-0182-4dfc-8f89-59173c0b79c2": {
+  "airline_code": "XA",
+  "airline_name": "XANDER",
+  "carrier_code": "XA",
+  "division": "rhea"
+ },
  "dd0d79ff-e45e-41c9-9eb0-a8c348734514": {
   "airline_code": "KR",
   "airline_name": "Karona Air",
@@ -5950,6 +6004,12 @@
   "airline_name": "Glider",
   "carrier_code": "GD",
   "division": "uzuri"
+ },
+ "de18a4cf-f87a-4d75-92d0-0cdf34cb6ca4": {
+  "airline_code": "Y4",
+  "airline_name": "Kamikaze",
+  "carrier_code": "Y4",
+  "division": "elion"
  },
  "de942fe7-ea40-408d-ae2d-28052bd9f9ae": {
   "airline_code": "MJ",
@@ -6384,9 +6444,9 @@
   "division": "kyra"
  },
  "edbf147d-c27e-4159-8275-78050c6966ce": {
-  "airline_code": "CR",
+  "airline_code": "CW",
   "airline_name": "Crown Atlantic",
-  "carrier_code": "CRUZ1",
+  "carrier_code": "CWUZ",
   "division": "uzuri"
  },
  "edbf68e6-8429-404c-8b4c-73f68bd2aaa6": {
@@ -6725,6 +6785,12 @@
   "carrier_code": "NAKY",
   "division": "kyra"
  },
+ "fa66af60-d864-4db1-ac36-5b54873b0662": {
+  "airline_code": "GS",
+  "airline_name": "Greenland Airlines",
+  "carrier_code": "GS",
+  "division": "eos"
+ },
  "fa8b08fa-f41a-44f2-9ae7-c5d92659aa1f": {
   "airline_code": "EC",
   "airline_name": "Air Global",
@@ -6796,6 +6862,12 @@
   "airline_name": "QATAR AIRWAYS",
   "carrier_code": "QRVH",
   "division": "rhea"
+ },
+ "fdd05d98-1a1b-494c-8b07-72900e77ec8b": {
+  "airline_code": "CZ",
+  "airline_name": "CzechSun Airlines",
+  "carrier_code": "CZEY",
+  "division": "elysium"
  },
  "fe1429df-1c2b-4e76-b744-3d2a5f847229": {
   "airline_code": "SK",
@@ -6880,5 +6952,11 @@
   "airline_name": "STR4TX",
   "carrier_code": "S4",
   "division": "kyra"
+ },
+ "ffd67c69-d0f5-4b68-ad1a-be3397b5b01b": {
+  "airline_code": "CT",
+  "airline_name": "Air Catalonia",
+  "carrier_code": "CTEN1",
+  "division": "elion"
  }
 }

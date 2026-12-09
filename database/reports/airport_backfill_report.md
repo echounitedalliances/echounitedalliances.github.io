@@ -5,11 +5,11 @@ Sources: OurAirports (name, city, country, coordinates) and mwgg/Airports
 
 | metric | value |
 |---|---:|
-| airports in the network | 2203 |
-| resolved to a real airport | 2203 |
-| with coordinates | 2203 |
-| with an IANA timezone | 2203 |
-| timezone from a dataset | 2154 |
+| airports in the network | 2204 |
+| resolved to a real airport | 2204 |
+| with coordinates | 2204 |
+| with an IANA timezone | 2204 |
+| timezone from a dataset | 2155 |
 | timezone inferred from country | 44 |
 | still without a timezone | 0 |
 | still unnamed | 0 |
