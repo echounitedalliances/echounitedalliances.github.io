@@ -49,6 +49,14 @@
 
       9. Verifies everything the site reads.
 
+     10. With -Publish, builds every prerendered page and pushes it, so an
+         unattended run cannot leave the database ahead of the site.
+
+    Two things it does for itself, because a daily unattended run has nobody
+    watching: it waits for WAL to drop below 800 MB before the merge and before
+    the refresh (disk, not the 500 MB dashboard figure, is what runs out), and
+    it keeps only the newest divisions/.previous archive.
+
     It never runs database/sql/02_load_from_csv.sql. That truncates with
     CASCADE and would empty every account and booking.
 
@@ -58,11 +66,19 @@
 .EXAMPLE
     # the scrape finished but the load failed: load what is on disk again
     .\database\scripts\weekly.ps1 -SkipScrape
+
+.EXAMPLE
+    # unattended: load and put the pages live in one go
+    .\database\scripts\weekly.ps1 -Publish
 #>
 [CmdletBinding()]
 param(
     [string]$ConnectionString,
-    [switch]$SkipScrape
+    [switch]$SkipScrape,
+    # Publish and push the site at the end, so an unattended run does not leave
+    # the database ahead of the pages. Off by default: a person running this by
+    # hand usually wants to look at the figures before the world does.
+    [switch]$Publish
 )
 
 $ErrorActionPreference = 'Stop'
@@ -135,6 +151,79 @@ function Invoke-Sql([string]$Label, [string]$File) {
     if ($code -ne 0) { throw "$File failed. See above." }
 }
 
+# ------------------------------------------------------------- WAL headroom
+# On the free plan the binding limit is DISK -- database plus WAL, about
+# 1.55 GB in practice -- not the 500 MB the dashboard shows. A big merge
+# leaves WAL parked near max_wal_size, and WAL is only trimmed at a
+# checkpoint, which an idle database skips: it does NOT come back down on its
+# own between runs. On 8 December 2026 that ran the disk out mid-refresh
+# ("No space left" from a pgsql_tmp spill) and the boards had nothing to read.
+#
+# Until 10 December 2026 the fix was a person watching the number and waiting.
+# That cannot survive a daily unattended run, so the wait lives here now:
+# before each heavy step, measure WAL and, while it is too high, provoke
+# checkpoints and keep checking until there is room to write.
+function Get-WalMb {
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    $raw = (& $psql $ConnectionString -X -t -A -q -c `
+        "select coalesce(sum(size),0)/1048576 from pg_ls_waldir()" 2>$null | Select-Object -Last 1)
+    $ErrorActionPreference = $previous
+    if ("$raw".Trim() -match '^[0-9]+') { return [int][double]("$raw".Trim()) }
+    return -1
+}
+
+function Wait-ForWal {
+    param([int]$LimitMb = 800, [int]$MaxMinutes = 25)
+
+    $wal = Get-WalMb
+    if ($wal -lt 0) {
+        Write-Host "    (WAL size unreadable; going on)" -ForegroundColor Yellow
+        return
+    }
+    if ($wal -le $LimitMb) { return }
+
+    Write-Host ""
+    Write-Host "==> waiting for WAL to fall below $LimitMb MB (now $wal MB)" -ForegroundColor Cyan
+    $deadline = (Get-Date).AddMinutes($MaxMinutes)
+    while ((Get-Date) -lt $deadline) {
+        $previous = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
+        # CHECKPOINT if this role may; otherwise a tiny write, which is enough
+        # to let the time-based checkpoint fire and recycle the segments.
+        & $psql $ConnectionString -X -q -c "checkpoint" *>$null
+        & $psql $ConnectionString -X -q -c "analyze public.cabin_classes" *>$null
+        $ErrorActionPreference = $previous
+        Start-Sleep -Seconds 20
+        $wal = Get-WalMb
+        Write-Host "    WAL $wal MB" -ForegroundColor DarkGray
+        if ($wal -ge 0 -and $wal -le $LimitMb) {
+            Write-Host "    ok, there is room: going on" -ForegroundColor Green
+            return
+        }
+    }
+    throw ("WAL is still $wal MB after $MaxMinutes min, over the $LimitMb MB limit. Loading now " +
+           "risks running the disk out mid-refresh, which empties every departure board. Nothing " +
+           "has been loaded, so the site is untouched: run again later, or move off the free plan.")
+}
+
+# Last week's folders are the only copy of what was on disk before this run,
+# so one archive is kept as a way back. Everything older goes: a daily run
+# would otherwise add about 574 MB a day for ever.
+function Remove-OldPrevious {
+    param([int]$Keep = 1)
+
+    if (-not (Test-Path 'divisions/.previous')) { return }
+    $all = @(Get-ChildItem 'divisions/.previous' -Directory | Sort-Object Name -Descending)
+    if ($all.Count -le $Keep) { return }
+    Write-Host ""
+    Write-Host "==> pruning divisions/.previous (keeping the newest $Keep)" -ForegroundColor Cyan
+    foreach ($old in ($all | Select-Object -Skip $Keep)) {
+        Remove-Item $old.FullName -Recurse -Force -ErrorAction SilentlyContinue
+        Write-Host "    removed $($old.Name)"
+    }
+}
+
 # The game token. Since 9 December 2026 the scraper can hold its own sign-in
 # (divisions/game_session.py, set up once with "login"): with divisions/.session
 # present, a fresh token is fetched before every division, so a long run never
@@ -164,6 +253,7 @@ if (-not $SkipScrape) {
         Copy-Item "divisions/$d/members.json" "divisions/.previous/$stamp/$d/members.json" -ErrorAction SilentlyContinue
     }
     Write-Host "    ok" -ForegroundColor Green
+    Remove-OldPrevious
 
     foreach ($d in $divisions) {
         Update-GameToken
@@ -193,7 +283,10 @@ if ((Invoke-Native 'resolving new airports' { & $python database/scripts/backfil
 
 # ------------------------------------------------------------------------ load
 Invoke-Sql 'staging the scrape (nothing live changes)' 'database/weekly/1_stage.sql'
+Wait-ForWal
 Invoke-Sql 'merging into the live tables'              'database/weekly/2_merge.sql'
+# 3_refresh builds mv_legs, the step that ran the disk out on 8 December 2026.
+Wait-ForWal
 Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refresh.sql'
 
 # The departure boards, timetables and airport carrier lists go to Storage as
@@ -216,8 +309,10 @@ Invoke-Sql 'emptying the legs'                         'database/weekly/4_finish
 # ------------------------------------------------------------ link preview
 $previous = $ErrorActionPreference
 $ErrorActionPreference = 'Continue'
-$count = (& $psql $ConnectionString -X -t -A -q -c "select count(*) from public.mv_airline_directory" 2>$null | Select-Object -Last 1)
-$divs  = (& $psql $ConnectionString -X -t -A -q -c "select count(*) from public.divisions" 2>$null | Select-Object -Last 1)
+$count   = (& $psql $ConnectionString -X -t -A -q -c "select count(*) from public.mv_airline_directory" 2>$null | Select-Object -Last 1)
+$divs    = (& $psql $ConnectionString -X -t -A -q -c "select count(*) from public.divisions" 2>$null | Select-Object -Last 1)
+# Carried into the commit message, so `git log` reads as a record of the data.
+$flights = (& $psql $ConnectionString -X -t -A -q -c "select count(*) from public.flights" 2>$null | Select-Object -Last 1)
 $ErrorActionPreference = $previous
 # The division count is spelled out, as the page's own headline is.
 $words = @('Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve')
@@ -239,9 +334,50 @@ Write-Host "==> verifying everything the site reads" -ForegroundColor Cyan
 & "$PSScriptRoot/verify.ps1" -ConnectionString $ConnectionString
 if ($LASTEXITCODE -ne 0) { throw "The data is loaded but verification failed -- see above." }
 
-Write-Host ""
-Write-Host "Done. To publish the site with this week's figures:" -ForegroundColor Green
-Write-Host "    npm --prefix web run publish"
+# --------------------------------------------------------------------- publish
+# Without this the database moves ahead of the pages and the site quietly shows
+# yesterday's figures, because every division, airline and airport page is
+# prerendered. Only reached once verify.ps1 has passed.
+if ($Publish) {
+    if ((Invoke-Native 'publishing the site' { & npm --prefix web run publish }) -ne 0) {
+        throw "The publish failed. The data is loaded and verified, so just run the publish again."
+    }
+    # The diff is thousands of generated pages that nobody reads, so the
+    # message carries the figures instead: `git log --oneline` then reads as a
+    # record of how the alliance grew. No co-author line -- nobody wrote these.
+    $subject = "Weekly data: {0} airlines, {1} flights, {2} divisions" -f `
+        "$count".Trim(), ("{0:N0}" -f [int64]"$flights".Trim()), "$divs".Trim()
+    $body = "Scraped, loaded, verified and published by database/scripts/weekly.ps1 -Publish at {0}. Unattended: no one reviewed these figures before they went live." -f `
+        (Get-Date -Format 'yyyy-MM-dd HH:mm')
+    $pushed = Invoke-Native 'committing and pushing the pages' {
+        git add -A index.html 404.html assets brand sitemap.xml robots.txt published-pages.txt d airports
+        git add --pathspec-from-file=published-pages.txt
+        # Everything else a run legitimately rewrites. All of it is committed so
+        # the tree ends clean: left dirty, the next run's `git pull --rebase`
+        # refuses to start, which is how an unattended job silently stops.
+        git add web/index.html database/reference/carrier_codes.json
+        git add database/reference/airports_reference.json database/sql/03_airports_backfill.sql
+        git add database/reports
+        git add divisions/*/members.json
+        # --quiet says "no difference" through the exit code and prints nothing,
+        # so it has to be read from $LASTEXITCODE, not from the output.
+        git diff --cached --quiet
+        if ($LASTEXITCODE -eq 0) {
+            Write-Output "nothing to commit: the pages already match the data"
+        } else {
+            git commit -q -m $subject -m $body
+            git push origin master:main
+        }
+    }
+    if ($pushed -ne 0) {
+        throw ("The pages are built but not pushed. Check `git status`, then commit and " +
+               "run: git push origin master:main")
+    }
+} else {
+    Write-Host ""
+    Write-Host "Done. To publish the site with this week's figures:" -ForegroundColor Green
+    Write-Host "    npm --prefix web run publish"
+}
 # Publishing also rewrites the page for every division, airline and airport
 # (web/scripts/prerender.mjs): -A on d/ and airports/ stages the pages of
 # carriers and airports that have left, and the list adds the new ones.
