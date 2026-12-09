@@ -142,8 +142,9 @@ function Invoke-Sql([string]$Label, [string]$File) {
 function Update-GameToken {
     if (-not (Test-Path 'divisions/.session')) { return }
     if ((Invoke-Native 'renewing the game token' { & $python divisions/game_session.py }) -ne 0) {
-        throw ("The game sign-in could not be renewed. Run: python divisions/game_session.py login " +
-               "(or capture a token by hand into divisions/.token and delete divisions/.session).")
+        throw ("The game sign-in could not be renewed. Run: python divisions/game_session.py login-paste " +
+               "(sign in to livery.airline-simulator.com in a browser first; that script says how), " +
+               "or capture a token by hand into divisions/.token and delete divisions/.session.")
     }
 }
 
