@@ -350,15 +350,19 @@ if ($Publish) {
     $body = "Scraped, loaded, verified and published by database/scripts/weekly.ps1 -Publish at {0}. Unattended: no one reviewed these figures before they went live." -f `
         (Get-Date -Format 'yyyy-MM-dd HH:mm')
     $pushed = Invoke-Native 'committing and pushing the pages' {
-        git add -A index.html 404.html assets brand sitemap.xml robots.txt published-pages.txt d airports
+        # New pages first: these are untracked, so only an explicit add finds
+        # them. The list is what the publish just wrote.
         git add --pathspec-from-file=published-pages.txt
-        # Everything else a run legitimately rewrites. All of it is committed so
-        # the tree ends clean: left dirty, the next run's `git pull --rebase`
-        # refuses to start, which is how an unattended job silently stops.
-        git add web/index.html database/reference/carrier_codes.json
-        git add database/reference/airports_reference.json database/sql/03_airports_backfill.sql
-        git add database/reports
-        git add divisions/*/members.json
+        # Then every tracked change, deletions included. -u is deliberate:
+        # naming paths by hand missed the language prefixes (vi/ zh/ ko/ ...),
+        # so when an airline left, its translated pages were deleted on disk but
+        # never staged -- and that left the tree dirty, which makes the next
+        # run's `git pull --rebase` refuse to start. That is how an unattended
+        # job stops silently. -u also picks up web/index.html, the sticky
+        # carrier codes, the airport reference, the reports and the rosters.
+        # It assumes a checkout used only by this job: it would commit any
+        # unrelated tracked edit sitting in the tree.
+        git add -u
         # --quiet says "no difference" through the exit code and prints nothing,
         # so it has to be read from $LASTEXITCODE, not from the output.
         git diff --cached --quiet
