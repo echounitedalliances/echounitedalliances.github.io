@@ -1,6 +1,6 @@
 # Echo United Alliances -- build report
 
-Generated 2026-12-09 22:51 UTC by `database/scripts/build_database.py`.
+Generated 2026-12-09 23:19 UTC by `database/scripts/build_database.py`.
 
 ## Row counts
 
@@ -10,14 +10,14 @@ Generated 2026-12-09 22:51 UTC by `database/scripts/build_database.py`.
 | airports | 2,204 |
 | aircraft_models | 79 |
 | aircraft | 323,872 |
-| flights | 552,050 |
-| flight_assignments | 743,674 |
-| airline_hubs | 4,446 |
+| flights | 552,091 |
+| flight_assignments | 743,721 |
+| airline_hubs | 4,447 |
 | airline_stats | 46 |
 
 ## Data conditions handled
 
-- 8,935 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
+- 8,934 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
 - 0 aircraft have cabin ratios that do not sum to 1.0; they are loaded as exported and flagged by `v_aircraft_ratio_anomalies`.
 - 0 individual cabin ratios carried float noise just outside [0,1] (worst: -1.37e-17) and were snapped to the boundary.
 
@@ -96,7 +96,7 @@ Generated 2026-12-09 22:51 UTC by `database/scripts/build_database.py`.
 
 - 70 (airline, flight number, origin, destination) combinations appear on more than one flight_id - players may file the same number twice, so that tuple is indexed but not unique
 - all 18204 stopover children resolve to a known flight
-- 8,644 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
+- 8,578 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
 
 ### stats
 
