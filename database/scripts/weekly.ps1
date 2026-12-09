@@ -370,6 +370,10 @@ if ($Publish) {
             Write-Output "nothing to commit: the pages already match the data"
         } else {
             git commit -q -m $subject -m $body
+            # Someone else pushes to this repo too, so rebase onto whatever is
+            # there before pushing. This is safe only because the tree is clean
+            # by now (git add -u above), which is what a rebase requires.
+            git pull --rebase origin main
             git push origin master:main
         }
     }
