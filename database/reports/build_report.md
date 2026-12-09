@@ -1,6 +1,6 @@
 # Echo United Alliances -- build report
 
-Generated 2026-12-09 22:11 UTC by `database/scripts/build_database.py`.
+Generated 2026-12-09 22:51 UTC by `database/scripts/build_database.py`.
 
 ## Row counts
 
@@ -9,9 +9,9 @@ Generated 2026-12-09 22:11 UTC by `database/scripts/build_database.py`.
 | airlines | 757 |
 | airports | 2,204 |
 | aircraft_models | 79 |
-| aircraft | 323,864 |
-| flights | 552,045 |
-| flight_assignments | 743,669 |
+| aircraft | 323,872 |
+| flights | 552,050 |
+| flight_assignments | 743,674 |
 | airline_hubs | 4,446 |
 | airline_stats | 46 |
 
@@ -71,7 +71,7 @@ Generated 2026-12-09 22:11 UTC by `database/scripts/build_database.py`.
 
 ### identity
 
-- 739 airlines kept their carrier_code, 18 were assigned one; 518 of 757 carry a division-qualified code because the game code is shared or was once
+- 757 airlines kept their carrier_code, 0 were assigned one; 518 of 757 carry a division-qualified code because the game code is shared or was once
 - proxima/unknown_81846bbb: airline has no name in the export (uid 81846bbb-d6db-4c13-a507-7a1fd8df0cf8)
 - vilis/unknown_91814d64: airline has no name in the export (uid 91814d64-9de2-4b9d-9053-6388f62b227d)
 
