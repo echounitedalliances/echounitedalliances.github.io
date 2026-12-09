@@ -4,9 +4,11 @@
     without touching an account, a booking or a member-site button.
 
 .DESCRIPTION
-    Run from the repository root after putting a fresh token from the app into
-    divisions/.token. The token lasts about an hour; the whole run takes about
-    fifteen minutes, most of it the database.
+    Run from the repository root. With the scraper's own game sign-in
+    (python divisions/game_session.py login, once) the token renews itself;
+    without it, put a fresh token from the app into divisions/.token first --
+    it lasts about an hour. The whole run takes about fifteen minutes, most of
+    it the database.
 
     What it does, and why each step is there -- every one of these was a real
     failure on 16 September 2026:
@@ -133,8 +135,21 @@ function Invoke-Sql([string]$Label, [string]$File) {
     if ($code -ne 0) { throw "$File failed. See above." }
 }
 
+# The game token. Since 9 December 2026 the scraper can hold its own sign-in
+# (divisions/game_session.py, set up once with "login"): with divisions/.session
+# present, a fresh token is fetched before every division, so a long run never
+# outlives one. Without it, divisions/.token must hold a token captured by hand.
+function Update-GameToken {
+    if (-not (Test-Path 'divisions/.session')) { return }
+    if ((Invoke-Native 'renewing the game token' { & $python divisions/game_session.py }) -ne 0) {
+        throw ("The game sign-in could not be renewed. Run: python divisions/game_session.py login " +
+               "(or capture a token by hand into divisions/.token and delete divisions/.session).")
+    }
+}
+
 # --------------------------------------------------------------------- scrape
 if (-not $SkipScrape) {
+    Update-GameToken
     $stamp = Get-Date -Format 'yyyyMMdd-HHmm'
     Write-Host ""
     Write-Host "==> moving last week's airline folders to divisions/.previous/$stamp" -ForegroundColor Cyan
@@ -150,11 +165,13 @@ if (-not $SkipScrape) {
     Write-Host "    ok" -ForegroundColor Green
 
     foreach ($d in $divisions) {
+        Update-GameToken
         [void](Invoke-Native "scraping $d" { & $python divisions/scrape_members.py --division $d --force --workers 4 })
     }
     # Whatever the server refused the first time. Without --force this keeps
     # everything already fetched and only fills the gaps.
     foreach ($d in $divisions) {
+        Update-GameToken
         [void](Invoke-Native "filling gaps in $d" { & $python divisions/scrape_members.py --division $d --workers 2 })
     }
 }

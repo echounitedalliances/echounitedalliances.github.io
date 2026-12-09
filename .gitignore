@@ -26,6 +26,10 @@ database/reference/.cache/
 # ---------------------------------------------------------------------
 database/connection.txt
 divisions/.token
+divisions/.token.tmp
+# The scraper's own game sign-in (divisions/game_session.py): a refresh token.
+divisions/.session
+divisions/.session.tmp
 # Last week's airline folders, moved aside by database/scripts/weekly.ps1.
 divisions/.previous/
 divisions/*/members/.token
