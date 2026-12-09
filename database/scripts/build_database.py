@@ -255,9 +255,39 @@ def load_airlines(rosters):
                     (info.get("code") or "").strip().upper()),
                 "country": (info.get("country") or "").strip().upper() or None,
                 "path": p,
+                "mtime": os.path.getmtime(p),
                 "roster": rosters[div]["_members"].get(info["uid"], {}),
             })
-    return airlines
+    return dedupe_by_uid(airlines)
+
+
+def dedupe_by_uid(airlines):
+    """One record per PLAYER, not per folder: the uid is the identity.
+
+    A folder is named after the airline, so renaming one mid-run leaves two
+    folders for the same player -- the first pass writes the old name, the
+    gap-fill pass writes the new one. It happened on 10 December 2026
+    (Asianian / EJet Asiana in Rhea, folders four minutes apart) and stopped
+    the whole load: 1_stage could not put a unique index on airlines.uid.
+
+    Moving last week's folders aside only covers a rename BETWEEN runs. This
+    covers one DURING a run, which a daily unattended run will meet sooner or
+    later. The newest folder wins, being the one the game answered with last.
+    """
+    by_uid = {}
+    for a in airlines:
+        seen = by_uid.get(a["uid"])
+        if seen is None or a["mtime"] > seen["mtime"]:
+            by_uid[a["uid"]] = a
+    if len(by_uid) != len(airlines):
+        for a in airlines:
+            if by_uid[a["uid"]] is not a:
+                print(f"      {a['division']}/{a['folder']}: a stale folder for the same player as "
+                      f"{by_uid[a['uid']]['folder']} (renamed mid-scrape); ignoring the older one")
+    # The original order is kept exactly, by filtering rather than re-sorting:
+    # carrier codes are assigned in this order and are meant to be sticky, so
+    # reordering could hand established airlines each other's codes.
+    return [a for a in airlines if by_uid[a["uid"]] is a]
 
 
 CARRIER_LEDGER = os.path.join(ROOT, "database", "reference", "carrier_codes.json")
