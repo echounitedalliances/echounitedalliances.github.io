@@ -226,15 +226,22 @@ npm --prefix web run publish     # builds and copies index.html + assets/ to the
 git add -A && git commit -m "..." && git push
 ```
 
-The workflow ([`.github/workflows/deploy-web.yml`](.github/workflows/deploy-web.yml))
-only uploads those files. It does **not** build.
+GitHub Pages serves the `main` branch itself (Settings -> Pages, source: branch
+`main`, path `/`). There is no deploy workflow: pushing the built files *is*
+the deploy, and `pages build and deployment` publishes them.
 
-That is deliberate. It used to build in CI with the Supabase values coming from
-repository variables -- and an unset variable substitutes an *empty string*, so
-it produced a bundle with no credentials, deployed it, and served a blank white
-page over a working site. Building locally means the values come from
-`web/.env.local`, where they either work or visibly do not, and what ships is
-what was reviewed.
+Nothing builds in CI, and that is deliberate. It used to, with the Supabase
+values coming from repository variables -- and an unset variable substitutes an
+*empty string*, so it produced a bundle with no credentials, deployed it, and
+served a blank white page over a working site. Building locally means the
+values come from `web/.env.local`, where they either work or visibly do not,
+and what ships is what was reviewed.
+
+(A `deploy-web.yml` workflow used to sit alongside this, deploying the same
+files a second way through `actions/deploy-pages`. It had been failing on every
+push for some time -- `upload-pages-artifact@v3` writes to an artifact backend
+`deploy-pages@v4` cannot read -- and it only ever applied if Pages were set to
+"GitHub Actions" as its source, which it is not. Removed 10 December 2026.)
 
 `npm --prefix web run publish` is the only way to update the live site. Editing
 `index.html` or `assets/` by hand will be overwritten.

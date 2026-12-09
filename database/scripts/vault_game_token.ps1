@@ -37,6 +37,12 @@ $ErrorActionPreference = 'Stop'
 if (-not (Test-Path 'database/sql/01_schema.sql')) { throw "Run this from the repository root." }
 if ($Push -eq $Pull) { throw "Choose one: -Push (laptop -> Vault) or -Pull (Vault -> laptop)." }
 
+# Echo's password is in its own credential file. Without this, psql falls back
+# to the shared pgpass.conf, which another project's tool overwrites, and the
+# only symptom is "password authentication failed for user postgres".
+. (Join-Path $PSScriptRoot 'echo_credentials.ps1')
+Use-EchoCredentials
+
 if (-not $ConnectionString) {
     $cfg = @{}
     foreach ($line in Get-Content 'database/connection.txt') {

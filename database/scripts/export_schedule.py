@@ -44,6 +44,22 @@ OUT = REPO / 'database' / 'csv' / 'schedule'   # git-ignored, like the rest of d
 # for retrying an upload after mv_legs has been emptied.
 REUSE = '--reuse' in sys.argv
 
+# --build-only: write the CSVs and stop, without uploading.
+#
+# Uploading in the same process that ran the queries crashes, every time: five
+# attempts on 8 and 10 December 2026, all an access violation (exit
+# -1073741819) at the moment the upload starts, after every file was built.
+# Uploading from a FRESH process (--reuse) has never failed once in those same
+# five runs. The difference is that this path spawns about nine psql
+# subprocesses first and then starts 24 TLS threads; --reuse spawns none.
+#
+# The underlying fault is not understood -- an access violation in a native
+# extension, which would need a reproduction to chase, and each attempt costs a
+# whole weekly because the legs are emptied at the end of one. So the weekly
+# runs this twice: --build-only, then --reuse. Both halves have a perfect
+# record, and the combination never enters the path that has never worked.
+BUILD_ONLY = '--build-only' in sys.argv
+
 # One flight per departure slot per day: LHR alone pushes 143 flights at 06:00,
 # and a board listing them all is a single repeated time. Same rule, same
 # tie-break-free pick as board_departures, made deterministic here.
@@ -240,6 +256,11 @@ def main() -> None:
     total = sum(len(b) for b in files.values())
     print(f'==> {len(files):,} files, {total / 1e6:.1f} MB before compression; '
           f'largest {biggest[0]} {len(biggest[1]) / 1e3:.0f} KB', flush=True)
+
+    if BUILD_ONLY:
+        print('==> built, not uploading (--build-only); run again with --reuse to upload',
+              flush=True)
+        return
 
     s3 = echo_storage.client()
     started = time.time()

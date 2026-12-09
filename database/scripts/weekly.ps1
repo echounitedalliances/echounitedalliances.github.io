@@ -295,12 +295,15 @@ Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refres
 # leaves the site on last week's files and the database 209 MB fuller than
 # usual, never with a board that has nothing to read.
 #
-# On 8 December 2026 the full run crashed twice in Python itself (exit 127,
-# then -1073741819, an access violation) just as the upload began, both times
-# after every CSV was written; a second process uploading those same CSVs
-# (--reuse) went through at once. So one retry from the CSVs comes first.
-if ((Invoke-Native 'writing the boards and timetables to Storage' { & $python database/scripts/export_schedule.py }) -ne 0 -and
-    (Invoke-Native 'uploading again from the CSVs just written' { & $python database/scripts/export_schedule.py --reuse }) -ne 0) {
+# Two processes, deliberately. Uploading in the same process that ran the
+# queries has crashed every single time it has been tried -- five runs on 8 and
+# 10 December 2026, always an access violation the moment the upload began,
+# always after every file was built. Uploading from a fresh process has never
+# failed in those same five runs. Until 10 December the first was the normal
+# path and the second its retry, so every run crashed once on its way through.
+# Now the run only ever takes the half that works: build, then upload.
+if ((Invoke-Native 'reading the schedule out of the database' { & $python database/scripts/export_schedule.py --build-only }) -ne 0 -or
+    (Invoke-Native 'uploading the boards and timetables to Storage' { & $python database/scripts/export_schedule.py --reuse }) -ne 0) {
     throw ("The upload failed, so mv_legs was left populated. Fix it (the keys are in .env), then run: " +
            "python database/scripts/export_schedule.py --reuse ; and then database/weekly/4_finish.sql")
 }

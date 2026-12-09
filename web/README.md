@@ -51,18 +51,27 @@ routes will not render in a browser.
 
 ## Deploying to GitHub Pages
 
-`.github/workflows/deploy-web.yml` builds and publishes on every push to `main`
-that touches `web/`. Before the first run, in the repository:
+There is no deploy workflow. **Settings → Pages** is set to source: branch
+`main`, path `/`, so GitHub serves the files committed at the repository root
+and pushing them *is* the deploy.
 
-1. **Settings → Pages → Source: GitHub Actions**
-2. **Settings → Secrets and variables → Actions → Variables**, add:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
-   - `PAGES_BASE` — only for a user/organisation site served from the domain
-     root; set it to `/`. A project site needs no value, the workflow derives
-     `/<repo>/` from the repository name.
+So publishing is two steps, both local:
 
-Both Supabase values are repository *variables*, not secrets, on purpose: they
-are compiled into a public JavaScript bundle and are meant to be. The
-publishable key identifies the project; it authorises nothing. What protects
-the data is the row level security in `database/sql/08_rls_policies.sql`.
+```bash
+npm --prefix web run publish     # builds, and writes a page for every address
+git add -A && git commit -m "..." && git push
+```
+
+The build reads `web/.env.local` (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`),
+which is not in the repository. Building locally is deliberate: in CI an unset
+variable substitutes an *empty string*, which once shipped a bundle with no
+credentials and served a blank white page over a working site.
+
+Both Supabase values are safe to expose: they are compiled into a public
+JavaScript bundle and are meant to be. The publishable key identifies the
+project; it authorises nothing. What protects the data is the row level
+security in `database/sql/08_rls_policies.sql`.
+
+Push once per batch of changes. Several pushes in quick succession make the
+Pages build fail -- a build already in flight cancels the next -- and the
+failure is a bare "Page build failed" with a zero duration.
