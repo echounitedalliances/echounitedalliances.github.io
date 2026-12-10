@@ -383,6 +383,15 @@ if ($Publish -or $PublishOnly) {
         # New pages first: these are untracked, so only an explicit add finds
         # them. The list is what the publish just wrote.
         git add --pathspec-from-file=published-pages.txt
+        # The build's own files, new ones included. The bundle's file names
+        # carry a hash of their contents, so any change to the site's code
+        # makes NEW files under assets/ -- which -u below (tracked files only)
+        # never stages, while it does stage the OLD ones' deletion. index.html
+        # would then load a file that is not in the repository, and the site
+        # would be a blank page. Weekly runs alone never showed it -- the same
+        # code builds the same file names -- until a code change did, on 10
+        # December 2026, caught before it was pushed.
+        git add -A -- assets brand index.html 404.html .nojekyll favicon.ico sitemap.xml robots.txt published-pages.txt
         # Then every tracked change, deletions included. -u is deliberate:
         # naming paths by hand missed the language prefixes (vi/ zh/ ko/ ...),
         # so when an airline left, its translated pages were deleted on disk but
@@ -393,6 +402,20 @@ if ($Publish -or $PublishOnly) {
         # It assumes a checkout used only by this job: it would commit any
         # unrelated tracked edit sitting in the tree.
         git add -u
+        # Whatever the staging above becomes, never commit an index.html whose
+        # bundle is not in the commit: that is a blank site, published
+        # unattended. Every asset it loads must be in the index (":path").
+        $refs = [regex]::Matches([IO.File]::ReadAllText((Resolve-Path 'index.html')),
+                                 'assets/[A-Za-z0-9._-]+\.(?:js|css)') |
+                ForEach-Object { $_.Value } | Sort-Object -Unique
+        foreach ($r in $refs) {
+            git cat-file -e ":$r" 2>$null
+            if ($LASTEXITCODE -ne 0) {
+                Write-Output "index.html loads $r, which is not staged: refusing to publish a blank site"
+                $global:LASTEXITCODE = 1
+                return
+            }
+        }
         # --quiet says "no difference" through the exit code and prints nothing,
         # so it has to be read from $LASTEXITCODE, not from the output.
         git diff --cached --quiet
