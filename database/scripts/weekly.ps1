@@ -365,10 +365,10 @@ if ($Publish -or $PublishOnly) {
     # record of how the alliance grew. No co-author line -- nobody wrote these.
     $subject = "Weekly data: {0} airlines, {1} flights, {2} divisions" -f `
         "$count".Trim(), ("{0:N0}" -f [int64]"$flights".Trim()), "$divs".Trim()
-    # Where it ran, so a bad figure in the log leads straight to its run.
-    $where = if ($env:GITHUB_RUN_ID) {
-        "on GitHub Actions ($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID)"
-    } else { "locally" }   # not the machine name: this goes into a public repository
+    # Where it ran, so a bad figure in the log leads to its run. The run
+    # number only: the full URL names the repository the runner lives in, and
+    # this message is public. Not the machine name either, for the same reason.
+    $where = if ($env:GITHUB_RUN_ID) { "on GitHub Actions, run $env:GITHUB_RUN_ID" } else { "locally" }
     $what = if ($PublishOnly) {
         "Published by database/scripts/weekly.ps1 -PublishOnly, from data a separate run of it scraped, loaded and verified,"
     } else {
