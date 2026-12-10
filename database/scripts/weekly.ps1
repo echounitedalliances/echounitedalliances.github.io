@@ -200,8 +200,11 @@ function Wait-ForWal {
     while ((Get-Date) -lt $deadline) {
         $previous = $ErrorActionPreference
         $ErrorActionPreference = 'Continue'
-        # CHECKPOINT if this role may; otherwise a tiny write, which is enough
-        # to let the time-based checkpoint fire and recycle the segments.
+        # CHECKPOINT if this role may -- on Supabase it may not (no
+        # pg_checkpoint; checked 10 December 2026), so in practice the tiny
+        # write is what works: it gives the timed checkpoint (every 5 min,
+        # checkpoint_timeout) something to do, and that recycles segments.
+        # The first runner run waited 8.5 min here at 816 MB, then went on.
         & $psql $ConnectionString -X -q -c "checkpoint" *>$null
         & $psql $ConnectionString -X -q -c "analyze public.cabin_classes" *>$null
         $ErrorActionPreference = $previous
