@@ -139,11 +139,16 @@ body {
 h1.display, h2.display { color: var(--color-heading); }
 h1.display .serif, h2.display .serif { color: var(--color-heading-serif); }
 
-/* The one italic word a headline may carry. */
+/* The one italic word a headline may carry.
+   600, not 500: Bodoni Moda is a Didone, and its hairlines all but vanished
+   beside Anton's solid caps, especially on a light background. The weight is
+   LOADED at 600 (index.html, and Playfair Display for Vietnamese in
+   i18n.tsx) -- ask for a weight that was not loaded and the browser smears
+   the thin strokes to fake it. */
 .serif {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 500;
+  font-weight: 600;
   text-transform: none;
   letter-spacing: -0.02em;
 }
@@ -443,7 +448,7 @@ h1.display .serif, h2.display .serif { color: var(--color-heading-serif); }
   color: var(--color-ink-dim);
 }
 .welcome-slogan {
-  font: italic 500 clamp(20px, 3vw, 30px)/1.1 var(--font-serif);
+  font: italic 600 clamp(20px, 3vw, 30px)/1.1 var(--font-serif);
   color: var(--color-ink);
 }
 .welcome-skip {
