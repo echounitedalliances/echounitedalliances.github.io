@@ -1,6 +1,6 @@
 # Echo United Alliances -- build report
 
-Generated 2026-12-09 23:19 UTC by `database/scripts/build_database.py`.
+Generated 2026-12-10 00:48 UTC by `database/scripts/build_database.py`.
 
 ## Row counts
 
@@ -9,15 +9,15 @@ Generated 2026-12-09 23:19 UTC by `database/scripts/build_database.py`.
 | airlines | 757 |
 | airports | 2,204 |
 | aircraft_models | 79 |
-| aircraft | 323,872 |
-| flights | 552,091 |
-| flight_assignments | 743,721 |
-| airline_hubs | 4,447 |
+| aircraft | 325,081 |
+| flights | 552,239 |
+| flight_assignments | 743,932 |
+| airline_hubs | 4,453 |
 | airline_stats | 46 |
 
 ## Data conditions handled
 
-- 8,934 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
+- 8,933 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
 - 0 aircraft have cabin ratios that do not sum to 1.0; they are loaded as exported and flagged by `v_aircraft_ratio_anomalies`.
 - 0 individual cabin ratios carried float noise just outside [0,1] (worst: -1.37e-17) and were snapped to the boundary.
 
@@ -63,11 +63,11 @@ Generated 2026-12-09 23:19 UTC by `database/scripts/build_database.py`.
 - aegis/concordia_cn: duplicate registration B-7827 inside one fleet
 - aegis/concordia_cn: duplicate registration B-7828 inside one fleet
 - aegis/concordia_cn: duplicate registration B-7829 inside one fleet
-- ... and 533 more
+- ... and 1099 more
 
 ### hubs
 
-- 740 airlines had no hubAirports in their roster; their hubs were derived from the base airports of their fleet
+- 741 airlines had no hubAirports in their roster; their hubs were derived from the base airports of their fleet
 
 ### identity
 
@@ -95,8 +95,8 @@ Generated 2026-12-09 23:19 UTC by `database/scripts/build_database.py`.
 ### schedule
 
 - 70 (airline, flight number, origin, destination) combinations appear on more than one flight_id - players may file the same number twice, so that tuple is indexed but not unique
-- all 18204 stopover children resolve to a known flight
-- 8,578 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
+- all 18212 stopover children resolve to a known flight
+- 8,579 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
 
 ### stats
 
