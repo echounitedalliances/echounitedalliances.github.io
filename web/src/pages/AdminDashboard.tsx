@@ -3,6 +3,7 @@ import { isConfigured } from '../lib/supabase'
 import { NotConfigured } from '../components/ui'
 import { useAuth } from '../lib/auth'
 import AdminStats from '../components/AdminStats'
+import AdminWeeklyRefresh from '../components/AdminWeeklyRefresh'
 import AdminSupportQueue from '../components/AdminSupportQueue'
 import AdminAirlineClaims from '../components/AdminAirlineClaims'
 import AdminDescriptionReviews from '../components/AdminDescriptionReviews'
@@ -53,6 +54,7 @@ export default function AdminDashboard() {
       <p className="eyebrow text-cyan">Admin</p>
       <h1 className="display mt-3 text-[clamp(30px,4vw,46px)]">Dashboard</h1>
 
+      <AdminWeeklyRefresh />
       <AdminStats />
       <AdminSupportQueue />
       <AdminAirlineClaims />

@@ -251,7 +251,11 @@ foreach ($d in @(
     @{ name = 'moving a carrier, signed in but not admin'; sql = "set role authenticated; select count(*) from public.admin_move_airline('00000000-0000-0000-0000-000000000000'::uuid, 'kyra')" },
     @{ name = 'the network rebuild, signed in';           sql = "set role authenticated; select public.echo_refresh_division_network()" },
     @{ name = 'the member-site editor, signed in but not admin'; sql = "set role authenticated; select count(*) from public.admin_member_sites()" },
-    @{ name = 'relinking a carrier''s website, signed in but not admin'; sql = "set role authenticated; select count(*) from public.admin_set_airline_site('00000000-0000-0000-0000-000000000000'::uuid, null)" }
+    @{ name = 'relinking a carrier''s website, signed in but not admin'; sql = "set role authenticated; select count(*) from public.admin_set_airline_site('00000000-0000-0000-0000-000000000000'::uuid, null)" },
+    # Read-only, so safe to call. Starting a refresh is NOT probed by calling
+    # it -- if its check were ever broken, the probe itself would start one --
+    # and is covered by the grant check below instead.
+    @{ name = 'the refresh status, signed in but not admin'; sql = "set role authenticated; select public.admin_weekly_status()::text" }
 )) {
     $n = Invoke-Scalar $d.sql
     if ($null -ne $n) {
@@ -271,7 +275,8 @@ select count(*) from pg_proc p join pg_namespace n on n.oid = p.pronamespace
                      'admin_applications_list','decide_admin_application',
                      'admin_move_airline','admin_update_airline','echo_refresh_division_network',
                      'admin_member_sites','admin_save_member_site','admin_set_airline_site',
-                     'admin_delete_member_site')
+                     'admin_delete_member_site',
+                     'admin_weekly_status','admin_start_weekly','echo_dispatch_weekly')
    and has_function_privilege('anon', p.oid, 'execute')
 "@
 if ($null -eq $anonExec -or [int64]$anonExec -ne 0) {

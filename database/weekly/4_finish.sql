@@ -19,4 +19,15 @@ set statement_timeout = 0;
 
 refresh materialized view public.mv_legs with no data;
 
+-- The dashboard's record that a refresh finished (76_weekly_refresh_log.sql):
+-- what its "last refreshed" and four-hour notice go by. Guarded, so a
+-- database without the log still finishes.
+do $$
+begin
+    if to_regclass('public.echo_weekly_log') is not null then
+        insert into public.echo_weekly_log (kind) values ('finished');
+    end if;
+end
+$$;
+
 select pg_size_pretty(pg_database_size(current_database())) as database_size;
