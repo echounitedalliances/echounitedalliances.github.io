@@ -370,8 +370,13 @@ if ($Publish -or $PublishOnly) {
     $where = if ($env:GITHUB_RUN_ID) {
         "on GitHub Actions ($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID)"
     } else { "locally" }   # not the machine name: this goes into a public repository
-    $body = "Scraped, loaded, verified and published by database/scripts/weekly.ps1 {0} at {1}. Unattended: no one reviewed these figures before they went live." -f `
-        $where, ([DateTimeOffset]::Now.ToString('yyyy-MM-dd HH:mm zzz'))
+    $what = if ($PublishOnly) {
+        "Published by database/scripts/weekly.ps1 -PublishOnly, from data a separate run of it scraped, loaded and verified,"
+    } else {
+        "Scraped, loaded, verified and published by database/scripts/weekly.ps1"
+    }
+    $body = "{0} {1} at {2}. Unattended: no one reviewed these figures before they went live." -f `
+        $what, $where, ([DateTimeOffset]::Now.ToString('yyyy-MM-dd HH:mm zzz'))
     $pushed = Invoke-Native 'committing and pushing the pages' {
         # New pages first: these are untracked, so only an explicit add finds
         # them. The list is what the publish just wrote.
