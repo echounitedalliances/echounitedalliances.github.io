@@ -72,8 +72,8 @@
     .\database\scripts\weekly.ps1 -Publish
 
 .EXAMPLE
-    # what the GitHub runner does (echo-scraper's weekly.yml): load, then
-    # publish separately with a push token minted just for that step
+    # what the scheduled runner does: load, then publish separately with a
+    # push token minted just for that step
     .\database\scripts\weekly.ps1
     .\database\scripts\weekly.ps1 -PublishOnly
 #>
@@ -242,9 +242,8 @@ function Remove-OldPrevious {
 function Update-GameToken {
     if (-not (Test-Path 'divisions/.session')) { return }
     if ((Invoke-Native 'renewing the game token' { & $python divisions/game_session.py }) -ne 0) {
-        throw ("The game sign-in could not be renewed. Run: python divisions/game_session.py login-paste " +
-               "(sign in to livery.airline-simulator.com in a browser first; that script says how), " +
-               "or capture a token by hand into divisions/.token and delete divisions/.session.")
+        throw ("The game sign-in could not be renewed. How to sign in again is in the script itself: " +
+               "python divisions/game_session.py help")
     }
 }
 

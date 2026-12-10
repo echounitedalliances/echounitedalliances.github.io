@@ -55,8 +55,7 @@ web/tsconfig.tsbuildinfo
 
 # Word filter terms (66_description_moderation.sql): slurs stay off the public repo.
 database/moderation/
-# Working files of the scraper's game sign-in (divisions/game_session.py):
-# a one-time Apple ticket, and a traffic log from working out how it signs in.
+# Local working files of divisions/game_session.py.
 divisions/.apple_ticket
 divisions/.apple_ticket.tmp
 divisions/.mitm_diag.log
