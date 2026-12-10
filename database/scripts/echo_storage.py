@@ -25,6 +25,10 @@ BUCKET = 'schedule'
 PUBLIC_BASE = f'https://{PROJECT_REF}.supabase.co/storage/v1/object/public/{BUCKET}/'
 
 
+REQUIRED = ('SUPABASE_S3_ENDPOINT', 'SUPABASE_S3_REGION',
+            'SUPABASE_S3_ACCESS_KEY_ID', 'SUPABASE_S3_SECRET_ACCESS_KEY')
+
+
 def _env() -> dict[str, str]:
     values: dict[str, str] = {}
     path = REPO / '.env'
@@ -34,7 +38,11 @@ def _env() -> dict[str, str]:
             if m:
                 values[m[1]] = m[2].strip('\'"')
     # The process environment wins, so a CI runner can supply them instead.
-    for k in list(values) + ['SUPABASE_S3_ACCESS_KEY_ID', 'SUPABASE_S3_SECRET_ACCESS_KEY']:
+    # ALL of them: this once took from the environment only the keys .env
+    # already had plus the two secret ones, so a runner -- which has no .env --
+    # never saw the endpoint or the region, and the first weekly on GitHub
+    # (10 December 2026) stopped at the upload with both "missing".
+    for k in set(values) | set(REQUIRED):
         if os.environ.get(k):
             values[k] = os.environ[k]
     return values
@@ -42,9 +50,7 @@ def _env() -> dict[str, str]:
 
 def client():
     env = _env()
-    missing = [k for k in ('SUPABASE_S3_ENDPOINT', 'SUPABASE_S3_REGION',
-                           'SUPABASE_S3_ACCESS_KEY_ID', 'SUPABASE_S3_SECRET_ACCESS_KEY')
-               if not env.get(k)]
+    missing = [k for k in REQUIRED if not env.get(k)]
     if missing:
         raise SystemExit(f'.env is missing {", ".join(missing)} (see .env.example).')
     return boto3.client(
