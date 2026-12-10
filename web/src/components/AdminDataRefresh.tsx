@@ -27,7 +27,8 @@ type Status = {
 
 const RECENT_HOURS = 4
 /** The evening run, in UTC: supabase/weekly_dispatch.sql in the private repository. */
-const SCHEDULE_UTC_HOUR = 18
+const SCHEDULE_UTC_HOUR = 17
+const SCHEDULE_UTC_MINUTE = 30
 
 function ago(fromIso: string, nowIso: string): string {
   const mins = Math.max(0, Math.round((Date.parse(nowIso) - Date.parse(fromIso)) / 60000))
@@ -45,10 +46,10 @@ function when(iso: string): string {
   })
 }
 
-/** 18:00 UTC in the viewer's own clock, so admins anywhere read it right. */
+/** The evening run in the viewer's own clock, so admins anywhere read it right. */
 function scheduleLocal(): string {
   const d = new Date()
-  d.setUTCHours(SCHEDULE_UTC_HOUR, 0, 0, 0)
+  d.setUTCHours(SCHEDULE_UTC_HOUR, SCHEDULE_UTC_MINUTE, 0, 0)
   return d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })
 }
 
@@ -133,7 +134,7 @@ export default function AdminDataRefresh() {
       }
     >
       <p className="max-w-2xl text-[14px] leading-relaxed text-ink-dim">
-        The site's figures update by themselves every evening at {SCHEDULE_UTC_HOUR}:00 UTC ({scheduleLocal()} your
+        The site's figures update by themselves every evening at {SCHEDULE_UTC_HOUR}:{String(SCHEDULE_UTC_MINUTE).padStart(2, '0')} UTC ({scheduleLocal()} your
         time). Start one here only when they have to be fresher than that. It takes about 35&ndash;40 minutes, and
         the site changes when it finishes.
       </p>
