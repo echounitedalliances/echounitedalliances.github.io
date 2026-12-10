@@ -3798,9 +3798,9 @@
   "division": "elion"
  },
  "8b1d9153-0d34-451a-b170-9525a0e64fbf": {
-  "airline_code": "SI",
-  "airline_name": "Susi Air",
-  "carrier_code": "SI",
+  "airline_code": "VJ",
+  "airline_name": "Virgin Indonesia",
+  "carrier_code": "VJEO",
   "division": "eos"
  },
  "8b317480-ac2c-421b-8b5f-487a95306f8b": {
@@ -4326,9 +4326,9 @@
   "division": "aegis"
  },
  "9ee70fe0-72e4-4082-8585-6617fbf2d352": {
-  "airline_code": "HS",
+  "airline_code": "GN",
   "airline_name": "GERMANIC",
-  "carrier_code": "HSAG",
+  "carrier_code": "GN",
   "division": "aegis"
  },
  "9f09b8fc-e8d0-4d6d-a784-05b06e0737ac": {
