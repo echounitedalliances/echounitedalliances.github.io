@@ -70,6 +70,12 @@
 .EXAMPLE
     # unattended: load and put the pages live in one go
     .\database\scripts\weekly.ps1 -Publish
+
+.EXAMPLE
+    # what the GitHub runner does (echo-scraper's weekly.yml): load, then
+    # publish separately with a push token minted just for that step
+    .\database\scripts\weekly.ps1
+    .\database\scripts\weekly.ps1 -PublishOnly
 #>
 [CmdletBinding()]
 param(
@@ -78,7 +84,12 @@ param(
     # Publish and push the site at the end, so an unattended run does not leave
     # the database ahead of the pages. Off by default: a person running this by
     # hand usually wants to look at the figures before the world does.
-    [switch]$Publish
+    [switch]$Publish,
+    # Only publish and push: no scrape, no load, no verify. For a runner, which
+    # loads first and then publishes in a second step with a FRESH push token --
+    # the token it starts with expires after an hour, and a run with two WAL
+    # waits can take longer than that.
+    [switch]$PublishOnly
 )
 
 $ErrorActionPreference = 'Stop'
@@ -238,7 +249,7 @@ function Update-GameToken {
 }
 
 # --------------------------------------------------------------------- scrape
-if (-not $SkipScrape) {
+if (-not $SkipScrape -and -not $PublishOnly) {
     Update-GameToken
     $stamp = Get-Date -Format 'yyyyMMdd-HHmm'
     Write-Host ""
@@ -267,47 +278,49 @@ if (-not $SkipScrape) {
     }
 }
 
-if ((Invoke-Native 'checking the scrape is complete' { & $python divisions/check_scrape.py }) -ne 0) {
-    throw ("The scrape is incomplete, so nothing has been loaded. If the token expired, capture a " +
-           "fresh one into divisions/.token and run again with -SkipScrape after re-scraping the " +
-           "divisions named above, or run the whole thing again.")
-}
+if (-not $PublishOnly) {
+    if ((Invoke-Native 'checking the scrape is complete' { & $python divisions/check_scrape.py }) -ne 0) {
+        throw ("The scrape is incomplete, so nothing has been loaded. If the token expired, capture a " +
+               "fresh one into divisions/.token and run again with -SkipScrape after re-scraping the " +
+               "divisions named above, or run the whole thing again.")
+    }
 
-# ----------------------------------------------------------------------- build
-if ((Invoke-Native 'building the CSVs' { & $python database/scripts/build_database.py }) -ne 0) {
-    throw "build_database.py failed."
-}
-if ((Invoke-Native 'resolving new airports' { & $python database/scripts/backfill_airports.py --rebuild }) -ne 0) {
-    throw "backfill_airports.py failed."
-}
+    # ------------------------------------------------------------------- build
+    if ((Invoke-Native 'building the CSVs' { & $python database/scripts/build_database.py }) -ne 0) {
+        throw "build_database.py failed."
+    }
+    if ((Invoke-Native 'resolving new airports' { & $python database/scripts/backfill_airports.py --rebuild }) -ne 0) {
+        throw "backfill_airports.py failed."
+    }
 
-# ------------------------------------------------------------------------ load
-Invoke-Sql 'staging the scrape (nothing live changes)' 'database/weekly/1_stage.sql'
-Wait-ForWal
-Invoke-Sql 'merging into the live tables'              'database/weekly/2_merge.sql'
-# 3_refresh builds mv_legs, the step that ran the disk out on 8 December 2026.
-Wait-ForWal
-Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refresh.sql'
+    # -------------------------------------------------------------------- load
+    Invoke-Sql 'staging the scrape (nothing live changes)' 'database/weekly/1_stage.sql'
+    Wait-ForWal
+    Invoke-Sql 'merging into the live tables'              'database/weekly/2_merge.sql'
+    # 3_refresh builds mv_legs, the step that ran the disk out on 8 December 2026.
+    Wait-ForWal
+    Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refresh.sql'
 
-# The departure boards, timetables and airport carrier lists go to Storage as
-# files, and only once they are there is mv_legs emptied: until then it is
-# what they are written from (51_schedule_summaries.sql). A failed upload
-# leaves the site on last week's files and the database 209 MB fuller than
-# usual, never with a board that has nothing to read.
-#
-# Two processes, deliberately. Uploading in the same process that ran the
-# queries has crashed every single time it has been tried -- five runs on 8 and
-# 10 December 2026, always an access violation the moment the upload began,
-# always after every file was built. Uploading from a fresh process has never
-# failed in those same five runs. Until 10 December the first was the normal
-# path and the second its retry, so every run crashed once on its way through.
-# Now the run only ever takes the half that works: build, then upload.
-if ((Invoke-Native 'reading the schedule out of the database' { & $python database/scripts/export_schedule.py --build-only }) -ne 0 -or
-    (Invoke-Native 'uploading the boards and timetables to Storage' { & $python database/scripts/export_schedule.py --reuse }) -ne 0) {
-    throw ("The upload failed, so mv_legs was left populated. Fix it (the keys are in .env), then run: " +
-           "python database/scripts/export_schedule.py --reuse ; and then database/weekly/4_finish.sql")
+    # The departure boards, timetables and airport carrier lists go to Storage
+    # as files, and only once they are there is mv_legs emptied: until then it
+    # is what they are written from (51_schedule_summaries.sql). A failed upload
+    # leaves the site on last week's files and the database 209 MB fuller than
+    # usual, never with a board that has nothing to read.
+    #
+    # Two processes, deliberately. Uploading in the same process that ran the
+    # queries has crashed every single time it has been tried -- five runs on 8
+    # and 10 December 2026, always an access violation the moment the upload
+    # began, always after every file was built. Uploading from a fresh process
+    # has never failed in those same five runs. Until 10 December the first was
+    # the normal path and the second its retry, so every run crashed once on
+    # its way through. Now the run only ever takes the half that works.
+    if ((Invoke-Native 'reading the schedule out of the database' { & $python database/scripts/export_schedule.py --build-only }) -ne 0 -or
+        (Invoke-Native 'uploading the boards and timetables to Storage' { & $python database/scripts/export_schedule.py --reuse }) -ne 0) {
+        throw ("The upload failed, so mv_legs was left populated. Fix it (the keys are in .env), then run: " +
+               "python database/scripts/export_schedule.py --reuse ; and then database/weekly/4_finish.sql")
+    }
+    Invoke-Sql 'emptying the legs'                         'database/weekly/4_finish.sql'
 }
-Invoke-Sql 'emptying the legs'                         'database/weekly/4_finish.sql'
 
 # ------------------------------------------------------------ link preview
 $previous = $ErrorActionPreference
@@ -332,16 +345,19 @@ if ("$count".Trim() -match '^\d+$' -and "$divs".Trim() -match '^\d+$') {
 }
 
 # ---------------------------------------------------------------------- verify
-Write-Host ""
-Write-Host "==> verifying everything the site reads" -ForegroundColor Cyan
-& "$PSScriptRoot/verify.ps1" -ConnectionString $ConnectionString
-if ($LASTEXITCODE -ne 0) { throw "The data is loaded but verification failed -- see above." }
+# -PublishOnly follows a load that has already been verified, so not again.
+if (-not $PublishOnly) {
+    Write-Host ""
+    Write-Host "==> verifying everything the site reads" -ForegroundColor Cyan
+    & "$PSScriptRoot/verify.ps1" -ConnectionString $ConnectionString
+    if ($LASTEXITCODE -ne 0) { throw "The data is loaded but verification failed -- see above." }
+}
 
 # --------------------------------------------------------------------- publish
 # Without this the database moves ahead of the pages and the site quietly shows
 # yesterday's figures, because every division, airline and airport page is
 # prerendered. Only reached once verify.ps1 has passed.
-if ($Publish) {
+if ($Publish -or $PublishOnly) {
     if ((Invoke-Native 'publishing the site' { & npm --prefix web run publish }) -ne 0) {
         throw "The publish failed. The data is loaded and verified, so just run the publish again."
     }
@@ -350,8 +366,12 @@ if ($Publish) {
     # record of how the alliance grew. No co-author line -- nobody wrote these.
     $subject = "Weekly data: {0} airlines, {1} flights, {2} divisions" -f `
         "$count".Trim(), ("{0:N0}" -f [int64]"$flights".Trim()), "$divs".Trim()
-    $body = "Scraped, loaded, verified and published by database/scripts/weekly.ps1 -Publish at {0}. Unattended: no one reviewed these figures before they went live." -f `
-        (Get-Date -Format 'yyyy-MM-dd HH:mm')
+    # Where it ran, so a bad figure in the log leads straight to its run.
+    $where = if ($env:GITHUB_RUN_ID) {
+        "on GitHub Actions ($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID)"
+    } else { "locally" }   # not the machine name: this goes into a public repository
+    $body = "Scraped, loaded, verified and published by database/scripts/weekly.ps1 {0} at {1}. Unattended: no one reviewed these figures before they went live." -f `
+        $where, ([DateTimeOffset]::Now.ToString('yyyy-MM-dd HH:mm zzz'))
     $pushed = Invoke-Native 'committing and pushing the pages' {
         # New pages first: these are untracked, so only an explicit add finds
         # them. The list is what the publish just wrote.
@@ -372,17 +392,25 @@ if ($Publish) {
         if ($LASTEXITCODE -eq 0) {
             Write-Output "nothing to commit: the pages already match the data"
         } else {
+            # Each step checked before the next: run back to back, a failed
+            # commit or rebase would be followed by a push anyway, and only the
+            # LAST exit code would be seen. `return` leaves the failing step's
+            # code in $LASTEXITCODE, which is what Invoke-Native reports.
             git commit -q -m $subject -m $body
+            if ($LASTEXITCODE -ne 0) { return }
             # Someone else pushes to this repo too, so rebase onto whatever is
             # there before pushing. This is safe only because the tree is clean
             # by now (git add -u above), which is what a rebase requires.
             git pull --rebase origin main
-            git push origin master:main
+            if ($LASTEXITCODE -ne 0) { return }
+            # HEAD, not a branch name: this laptop works on master, a runner's
+            # checkout is on main, and both publish to main.
+            git push origin HEAD:main
         }
     }
     if ($pushed -ne 0) {
-        throw ("The pages are built but not pushed. Check `git status`, then commit and " +
-               "run: git push origin master:main")
+        throw ("The pages are built but not pushed. Check `git status` (if a rebase stopped " +
+               "half way, `git rebase --abort` first), then: git push origin HEAD:main")
     }
 } else {
     Write-Host ""

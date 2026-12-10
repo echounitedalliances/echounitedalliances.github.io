@@ -167,8 +167,11 @@ def dump(name: str, sql: str) -> list[list[str]]:
             return list(csv.reader(f))
     one_line = ' '.join(sql.split())
     env = dict(os.environ)
-    # The weekly script sets this; a standalone run finds Echo's own file.
-    env.setdefault('PGPASSFILE', str(Path(os.environ.get('APPDATA', '')) / 'postgresql' / 'echo-united-alliances.pgpass'))
+    # The weekly script sets this; a standalone run finds Echo's own file. A
+    # runner has no APPDATA and supplies PGPASSWORD instead, which libpq uses
+    # before any file -- so only point at the file where there is one.
+    if os.environ.get('APPDATA') and not os.environ.get('PGPASSWORD'):
+        env.setdefault('PGPASSFILE', str(Path(os.environ['APPDATA']) / 'postgresql' / 'echo-united-alliances.pgpass'))
     env['PGCLIENTENCODING'] = 'UTF8'
     started = time.time()
     subprocess.run(

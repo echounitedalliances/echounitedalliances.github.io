@@ -25,12 +25,22 @@
     cannot reach an Echo connection. It is set for this process only -- never
     for the user account, which would redirect every other project's psql to
     Echo's file and break them instead.
+
+    On a GitHub runner (the scheduled weekly, since 10 December 2026) there is
+    no APPDATA and no credential file: the password arrives as PGPASSWORD from
+    the repository's secrets, and libpq uses that before any file.
 #>
 
-$EchoPgpassPath = Join-Path (Join-Path $env:APPDATA 'postgresql') 'echo-united-alliances.pgpass'
+# APPDATA is Windows-only. Without this guard the Join-Path below fails on a
+# Linux runner the moment this file is dot-sourced, before anything is checked.
+$EchoPgpassPath = if ($env:APPDATA) {
+    Join-Path (Join-Path $env:APPDATA 'postgresql') 'echo-united-alliances.pgpass'
+} else { $null }
 
 function Use-EchoCredentials {
-    if (-not (Test-Path $EchoPgpassPath)) {
+    # A runner supplies the password itself; there is no file to point at.
+    if ($env:PGPASSWORD) { return }
+    if (-not $EchoPgpassPath -or -not (Test-Path $EchoPgpassPath)) {
         throw ("Echo's database password has not been saved. Run " +
                ".\database\scripts\save_password.ps1 -- it keeps the password in " +
                "$EchoPgpassPath, which no other project writes to.")
