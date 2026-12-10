@@ -4,6 +4,7 @@ import { useAuth } from '../lib/auth'
 import { Loading } from './ui'
 import Pager, { usePaged } from './Pager'
 import type { AdminTicket, TicketStatus } from '../lib/types'
+import AdminSection from './AdminSection'
 
 /**
  * The support inbox: every bug report and suggestion sent through /support,
@@ -103,16 +104,12 @@ export default function AdminSupportQueue() {
   }
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Support tickets
-          {openCount > 0 && (
-            <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">
-              {openCount} open
-            </span>
-          )}
-        </h2>
+    <AdminSection
+      id="tickets"
+      title="Support tickets"
+      defaultOpen={openCount > 0}
+      badge={openCount > 0 ? { text: `${openCount} open`, tone: 'warn' } : null}
+      actions={
         <button
           type="button"
           onClick={() => setShowAll((v) => !v)}
@@ -121,7 +118,8 @@ export default function AdminSupportQueue() {
         >
           {showAll ? 'All' : 'Open only'}
         </button>
-      </div>
+      }
+    >
 
       {error && (
         <p className="mt-4 border-l-2 border-l-[color:var(--color-danger)] pl-3 text-sm text-danger">
@@ -262,6 +260,6 @@ export default function AdminSupportQueue() {
           <Pager paged={paged} label="tickets" />
         </>
       )}
-    </section>
+    </AdminSection>
   )
 }

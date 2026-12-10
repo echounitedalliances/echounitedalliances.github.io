@@ -6,6 +6,7 @@ import { divisionPath } from '../lib/alliance'
 import type { MemberSiteRow } from '../lib/types'
 import { GRADE, KIND, NoticeBody } from './MemberSite'
 import { GRADES, GRADE_HELP } from './MemberSiteFields'
+import AdminSection from './AdminSection'
 
 /**
  * Websites proposed by the members who claimed an airline
@@ -99,14 +100,12 @@ export default function AdminSiteRequests() {
   }
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Airline websites
-          {pending > 0 && (
-            <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">{pending} waiting</span>
-          )}
-        </h2>
+    <AdminSection
+      id="airline-websites"
+      title="Airline websites"
+      defaultOpen={pending > 0}
+      badge={pending > 0 ? { text: `${pending} waiting`, tone: 'warn' } : null}
+      actions={
         <button
           type="button"
           onClick={() => setShowAll((v) => !v)}
@@ -115,7 +114,8 @@ export default function AdminSiteRequests() {
         >
           {showAll ? 'All' : 'Waiting only'}
         </button>
-      </div>
+      }
+    >
       <p className="mt-2 max-w-[70ch] text-[12px] text-ink-faint">
         Websites proposed by the members who claimed an airline. Open the link and check it first. Publishing gives
         the airline page a “Visit” button behind the notice you write here; you can edit it later under Member
@@ -265,6 +265,6 @@ export default function AdminSiteRequests() {
           })}
         </ul>
       )}
-    </section>
+    </AdminSection>
   )
 }

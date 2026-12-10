@@ -4,6 +4,7 @@ import { useAuth } from '../lib/auth'
 import { Loading } from './ui'
 import Pager, { usePaged } from './Pager'
 import type { AdminAirlineClaim } from '../lib/types'
+import AdminSection from './AdminSection'
 
 /**
  * The airline-claim inbox: the review step admin_decide_airline_claim adds
@@ -124,49 +125,46 @@ export default function AdminAirlineClaims() {
   }
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Airline claims
-          {pendingCount > 0 && (
-            <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">
-              {pendingCount} waiting
-            </span>
-          )}
-        </h2>
-        <div className="flex items-center gap-3">
-          {pendingCount > 0 && (
+    <AdminSection
+      id="claims"
+      title="Airline claims"
+      defaultOpen={pendingCount > 0}
+      badge={pendingCount > 0 ? { text: `${pendingCount} waiting`, tone: 'warn' } : null}
+      actions={
+          <div className="flex items-center gap-3">
+            {pendingCount > 0 && (
+              <button
+                type="button"
+                onClick={() =>
+                  setSelected((prev) => {
+                    const pendingIds = (rows ?? [])
+                      .filter((r) => r.status === 'pending')
+                      .map((r) => r.claim_id)
+                    // Toggle: clear it if everything waiting is already
+                    // selected, select everything waiting otherwise.
+                    return prev.size === pendingIds.length
+                      ? new Set()
+                      : new Set(pendingIds)
+                  })
+                }
+                className="mono text-[11px] uppercase tracking-[0.14em] text-ink-faint hover:text-ink-dim"
+              >
+                {selected.size === pendingCount && pendingCount > 0
+                  ? 'Deselect all waiting'
+                  : 'Select all waiting'}
+              </button>
+            )}
             <button
               type="button"
-              onClick={() =>
-                setSelected((prev) => {
-                  const pendingIds = (rows ?? [])
-                    .filter((r) => r.status === 'pending')
-                    .map((r) => r.claim_id)
-                  // Toggle: clear it if everything waiting is already
-                  // selected, select everything waiting otherwise.
-                  return prev.size === pendingIds.length
-                    ? new Set()
-                    : new Set(pendingIds)
-                })
-              }
-              className="mono text-[11px] uppercase tracking-[0.14em] text-ink-faint hover:text-ink-dim"
+              onClick={() => setShowAll((v) => !v)}
+              aria-pressed={showAll}
+              className={`chip ${showAll ? 'chip-on' : ''}`}
             >
-              {selected.size === pendingCount && pendingCount > 0
-                ? 'Deselect all waiting'
-                : 'Select all waiting'}
+              {showAll ? 'All' : 'Waiting only'}
             </button>
-          )}
-          <button
-            type="button"
-            onClick={() => setShowAll((v) => !v)}
-            aria-pressed={showAll}
-            className={`chip ${showAll ? 'chip-on' : ''}`}
-          >
-            {showAll ? 'All' : 'Waiting only'}
-          </button>
-        </div>
-      </div>
+          </div>
+      }
+    >
 
       {error && (
         <p className="mt-4 border-l-2 border-l-[color:var(--color-danger)] pl-3 text-sm text-danger">
@@ -412,6 +410,6 @@ export default function AdminAirlineClaims() {
           <Pager paged={paged} label="claims" />
         </>
       )}
-    </section>
+    </AdminSection>
   )
 }

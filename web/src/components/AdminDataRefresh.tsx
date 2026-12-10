@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { supabase } from '../lib/supabase'
 import Modal from './Modal'
+import AdminSection from './AdminSection'
 
 /**
  * Start the weekly data refresh by hand (76_weekly_refresh_log.sql).
@@ -63,7 +64,7 @@ const btnWarn =
 const btnQuiet =
   'mono border border-edge px-4 py-2 text-[11px] uppercase tracking-[0.14em] text-ink-faint transition-colors hover:text-ink'
 
-export default function AdminWeeklyRefresh() {
+export default function AdminDataRefresh() {
   const [status, setStatus] = useState<Status | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [asking, setAsking] = useState(false)
@@ -109,25 +110,33 @@ export default function AdminWeeklyRefresh() {
   }
 
   return (
-    <section className="panel mt-6 p-5">
-      <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="min-w-0 max-w-2xl">
-          <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">Weekly data refresh</h2>
-          <p className="mt-2 text-[14px] leading-relaxed text-ink-dim">
-            The site's figures refresh by themselves every evening at {SCHEDULE_UTC_HOUR}:00 UTC ({scheduleLocal()}{' '}
-            your time). Start one here only when they have to be fresher than that. It takes about 35&ndash;40
-            minutes, and the site changes when it finishes.
-          </p>
-        </div>
+    <AdminSection
+      id="data"
+      title="Site data"
+      defaultOpen
+      badge={
+        status?.running
+          ? { text: 'refreshing now', tone: 'warn' }
+          : status?.last_finished_at
+            ? { text: `updated ${ago(status.last_finished_at, status.now)}`, tone: recent ? 'warn' : 'dim' }
+            : null
+      }
+      actions={
         <button
           type="button"
           className={btnGood}
           disabled={!status || busy || status.running || !status.can_start}
           onClick={() => setAsking(true)}
         >
-          Run the weekly now
+          Run the update now
         </button>
-      </div>
+      }
+    >
+      <p className="max-w-2xl text-[14px] leading-relaxed text-ink-dim">
+        The site's figures update by themselves every evening at {SCHEDULE_UTC_HOUR}:00 UTC ({scheduleLocal()} your
+        time). Start one here only when they have to be fresher than that. It takes about 35&ndash;40 minutes, and
+        the site changes when it finishes.
+      </p>
 
       {status && (
         <dl className="mt-4 grid gap-x-8 gap-y-2 text-[13px] sm:grid-cols-[max-content_1fr]">
@@ -214,6 +223,6 @@ export default function AdminWeeklyRefresh() {
           </div>
         </Modal>
       )}
-    </section>
+    </AdminSection>
   )
 }

@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase'
 import { useAuth } from '../lib/auth'
 import { Loading } from './ui'
 import type { DashboardStats } from '../lib/types'
+import AdminSection from './AdminSection'
 
 /**
  * The dashboard's numbers: how many members there are, how many of them
@@ -85,8 +86,7 @@ export default function AdminStats() {
   const signupsMax = Math.max(1, ...stats.signups_last_30d.map((d) => d.count))
 
   return (
-    <section className="panel mt-4 p-5">
-      <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">The numbers</h2>
+    <AdminSection id="stats" title="The numbers">
 
       <div className="mt-4 flex flex-wrap gap-8">
         <div>
@@ -128,6 +128,6 @@ export default function AdminStats() {
         Support tickets by category
       </p>
       <Bars data={stats.tickets_by_category} labels={CATEGORY_LABEL} />
-    </section>
+    </AdminSection>
   )
 }

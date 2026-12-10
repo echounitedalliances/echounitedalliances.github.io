@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase'
 import { useAuth } from '../lib/auth'
 import { Loading } from './ui'
 import Pager, { usePaged } from './Pager'
+import AdminSection from './AdminSection'
 
 /**
  * The admin inbox, and the form that fills it.
@@ -142,35 +143,32 @@ export default function AdminApplications() {
   }
 
   return (
-    <section className="panel mt-8 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Admin applications
-          {pendingCount > 0 && (
-            <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">
-              {pendingCount} waiting
-            </span>
-          )}
-        </h2>
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setShowAll((v) => !v)}
-            aria-pressed={showAll}
-            className={`chip ${showAll ? 'chip-on' : ''}`}
-          >
-            {showAll ? 'All' : 'Waiting only'}
-          </button>
-          <button
-            type="button"
-            onClick={() => setLogging((v) => !v)}
-            aria-expanded={logging}
-            className="chip"
-          >
-            Log one from Discord
-          </button>
-        </div>
-      </div>
+    <AdminSection
+      id="admin-applications"
+      title="Admin applications"
+      defaultOpen={pendingCount > 0}
+      badge={pendingCount > 0 ? { text: `${pendingCount} waiting`, tone: 'warn' } : null}
+      actions={
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setShowAll((v) => !v)}
+              aria-pressed={showAll}
+              className={`chip ${showAll ? 'chip-on' : ''}`}
+            >
+              {showAll ? 'All' : 'Waiting only'}
+            </button>
+            <button
+              type="button"
+              onClick={() => setLogging((v) => !v)}
+              aria-expanded={logging}
+              className="chip"
+            >
+              Log one from Discord
+            </button>
+          </div>
+      }
+    >
 
       {logging && (
         <div className="mt-4 border-l-2 border-l-[color:var(--color-accent)] pl-4">
@@ -372,6 +370,6 @@ export default function AdminApplications() {
           <Pager paged={paged} label="applications" />
         </>
       )}
-    </section>
+    </AdminSection>
   )
 }

@@ -15,6 +15,7 @@ import { supabase } from '../lib/supabase'
 import { useAuth } from '../lib/auth'
 import type { AdminMemberSite, Airline } from '../lib/types'
 import { divisionPath } from '../lib/alliance'
+import AdminSection from './AdminSection'
 
 /**
  * Every member website in one list, for admins.
@@ -173,16 +174,18 @@ export default function AdminMemberSites() {
   const carrierNames = (site?.carriers ?? []).map(carrierLabel)
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Member websites
-          {sites && sites.length > 0 && <span className="ml-3 text-ink-dim">{sites.length}</span>}
-        </h2>
-        <button type="button" onClick={() => edit(null)} className="btn btn-ghost">
-          Add a website
-        </button>
-      </div>
+    <AdminSection
+      id="member-websites"
+      title="Member websites"
+      badge={sites && sites.length > 0 ? { text: String(sites.length) } : null}
+      actions={
+        <>
+          <button type="button" onClick={() => edit(null)} className="btn btn-ghost">
+            Add a website
+          </button>
+        </>
+      }
+    >
       <p className="mt-2 max-w-[62ch] text-sm text-ink-dim">
         The websites members built for their airlines, each behind a notice on the carrier's
         page. Edit what a notice says here, or open a carrier's page to change which website
@@ -405,6 +408,6 @@ export default function AdminMemberSites() {
           </div>
         </Modal>
       )}
-    </section>
+    </AdminSection>
   )
 }

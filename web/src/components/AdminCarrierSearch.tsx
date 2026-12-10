@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth'
 import AdminAirlineEdit from './AdminAirlineEdit'
 import { divisionPath } from '../lib/alliance'
 import type { Airline } from '../lib/types'
+import AdminSection from './AdminSection'
 
 /**
  * Finding any carrier to edit, without first opening its page.
@@ -48,8 +49,7 @@ export default function AdminCarrierSearch() {
   if (!isAdmin) return null
 
   return (
-    <section className="panel mt-4 p-5">
-      <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">Edit a carrier</h2>
+    <AdminSection id="carrier" title="Edit a carrier">
       <p className="mt-2 max-w-[62ch] text-sm text-ink-dim">
         Find any carrier by name or code to change its name, description or division.
       </p>
@@ -85,6 +85,6 @@ export default function AdminCarrierSearch() {
           ))}
         </ul>
       )}
-    </section>
+    </AdminSection>
   )
 }

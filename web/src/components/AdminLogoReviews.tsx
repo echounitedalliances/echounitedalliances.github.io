@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth'
 import { divisionPath } from '../lib/alliance'
 import { LOGO_BUCKET, logoUrl, refreshLogos } from '../lib/logos'
 import { logoPadding } from './ui'
+import AdminSection from './AdminSection'
 
 /**
  * Logos that claimed airlines' owners uploaded (68_airline_logos.sql). Every
@@ -144,33 +145,32 @@ export default function AdminLogoReviews() {
   }
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Airline logos
-          {pending > 0 && (
-            <span className="ml-3 border border-[color:var(--color-warn)] px-2 py-0.5 text-warn">{pending} waiting</span>
-          )}
-        </h2>
-        <div className="flex gap-2">
-          <button
-            type="button"
-            onClick={() => setShowAll((v) => !v)}
-            aria-pressed={showAll}
-            className={`chip ${showAll ? 'chip-on' : ''}`}
-          >
-            {showAll ? 'All' : 'Waiting only'}
-          </button>
-          <button
-            type="button"
-            onClick={() => setShowLog((v) => !v)}
-            aria-pressed={showLog}
-            className={`chip ${showLog ? 'chip-on' : ''}`}
-          >
-            Log
-          </button>
-        </div>
-      </div>
+    <AdminSection
+      id="logos"
+      title="Airline logos"
+      defaultOpen={pending > 0}
+      badge={pending > 0 ? { text: `${pending} waiting`, tone: 'warn' } : null}
+      actions={
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => setShowAll((v) => !v)}
+              aria-pressed={showAll}
+              className={`chip ${showAll ? 'chip-on' : ''}`}
+            >
+              {showAll ? 'All' : 'Waiting only'}
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowLog((v) => !v)}
+              aria-pressed={showLog}
+              className={`chip ${showLog ? 'chip-on' : ''}`}
+            >
+              Log
+            </button>
+          </div>
+      }
+    >
       <p className="mt-2 max-w-[70ch] text-[12px] text-ink-faint">
         Logos uploaded by the members who claimed an airline. Nothing shows on the site until you publish
         it; turning one down deletes the file and shows the owner your note.
@@ -287,6 +287,6 @@ export default function AdminLogoReviews() {
           ))}
         </ul>
       )}
-    </section>
+    </AdminSection>
   )
 }

@@ -3,7 +3,7 @@ import { isConfigured } from '../lib/supabase'
 import { NotConfigured } from '../components/ui'
 import { useAuth } from '../lib/auth'
 import AdminStats from '../components/AdminStats'
-import AdminWeeklyRefresh from '../components/AdminWeeklyRefresh'
+import AdminDataRefresh from '../components/AdminDataRefresh'
 import AdminSupportQueue from '../components/AdminSupportQueue'
 import AdminAirlineClaims from '../components/AdminAirlineClaims'
 import AdminDescriptionReviews from '../components/AdminDescriptionReviews'
@@ -26,6 +26,12 @@ import { usePageTitle } from '../lib/pageMeta'
  * not translate for (see web/src/lib/i18n.tsx). Every section here already
  * hides itself from anyone who is not an admin, so this page does the same
  * at the top rather than flashing admin-only panels at everyone else first.
+ *
+ * Every panel opens and closes (AdminSection), and the page is in two parts:
+ * the queues an admin acts on, which open by themselves when something is
+ * waiting, and the things they go looking for, which stay shut. Expanded,
+ * eleven panels of lists ran to several screens and the one you wanted was
+ * always past the end.
  */
 export default function AdminDashboard() {
   usePageTitle('Admin dashboard')
@@ -54,16 +60,22 @@ export default function AdminDashboard() {
       <p className="eyebrow text-cyan">Admin</p>
       <h1 className="display mt-3 text-[clamp(30px,4vw,46px)]">Dashboard</h1>
 
-      <AdminWeeklyRefresh />
-      <AdminStats />
+      {/* Anything waiting opens itself; the rest stay shut until asked for. */}
+      <h2 className="eyebrow mt-10 text-ink-faint">Waiting for you</h2>
       <AdminSupportQueue />
       <AdminAirlineClaims />
       <AdminDescriptionReviews />
       <AdminLogoReviews />
       <AdminSiteRequests />
+      <AdminApplications />
+
+      <h2 className="eyebrow mt-10 text-ink-faint">The site</h2>
+      <AdminDataRefresh />
+      <AdminStats />
+
+      <h2 className="eyebrow mt-10 text-ink-faint">Look something up</h2>
       <AdminMembers />
       <AdminCarrierSearch />
-      <AdminApplications />
       <AdminMemberSites />
     </div>
   )

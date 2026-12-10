@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase'
 import { useAuth } from '../lib/auth'
 import { Loading } from './ui'
 import type { AdminResonant } from '../lib/types'
+import AdminSection from './AdminSection'
 
 /**
  * Every Resonance account, searchable, with promoting, demoting and removing
@@ -97,18 +98,19 @@ export default function AdminMembers() {
   }
 
   return (
-    <section className="panel mt-4 p-5">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h2 className="mono text-[11px] uppercase tracking-[0.12em] text-ink-faint">
-          Members{rows && <span className="ml-3 text-ink-dim">{rows.length}</span>}
-        </h2>
+    <AdminSection
+      id="members"
+      title="Members"
+      badge={rows ? { text: String(rows.length) } : null}
+      actions={
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search by name or email"
           className="w-full max-w-xs border border-edge bg-ground-2 px-3 py-2 text-sm text-ink outline-none placeholder:text-ink-faint focus:border-accent"
         />
-      </div>
+      }
+    >
 
       {error && (
         <p className="mt-4 border-l-2 border-l-[color:var(--color-danger)] pl-3 text-sm text-danger">
@@ -196,6 +198,6 @@ export default function AdminMembers() {
           })}
         </ul>
       )}
-    </section>
+    </AdminSection>
   )
 }
