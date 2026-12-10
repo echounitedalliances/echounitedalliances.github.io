@@ -17,6 +17,12 @@
   "carrier_code": "CAEO",
   "division": "eos"
  },
+ "013638ce-5b4e-4221-bf91-576dd223f4a0": {
+  "airline_code": "PA",
+  "airline_name": "Pegasus Airlines",
+  "carrier_code": "PAEY1",
+  "division": "elysium"
+ },
  "01acd831-4f18-49b5-a710-2e6c78fe73ab": {
   "airline_code": "LX",
   "airline_name": "Lartux",
@@ -601,7 +607,7 @@
  },
  "194740fc-253b-4d3b-93c2-a85935473a5a": {
   "airline_code": "CA",
-  "airline_name": "Costal air",
+  "airline_name": "Coastal air",
   "carrier_code": "CAPX1",
   "division": "proxima"
  },
@@ -646,6 +652,12 @@
   "airline_name": "Colombian",
   "carrier_code": "CO",
   "division": "eos"
+ },
+ "1aa466f2-86bd-4ed5-8c8a-37002ec12be7": {
+  "airline_code": "AL",
+  "airline_name": "AIRLINK +",
+  "carrier_code": "ALVH",
+  "division": "rhea"
  },
  "1abe60c3-64e0-4778-99ce-8312021400dd": {
   "airline_code": "PA",
@@ -928,6 +940,12 @@
   "airline_name": "FlyJapan US",
   "carrier_code": "FJ",
   "division": "aegis"
+ },
+ "261d0657-cffb-44ce-984c-67329f7abea8": {
+  "airline_code": "RM",
+  "airline_name": "RomAir",
+  "carrier_code": "RMVH",
+  "division": "rhea"
  },
  "26507146-93d1-4ecb-b7f7-fca5ff9de97a": {
   "airline_code": "SE",
@@ -1621,7 +1639,7 @@
  },
  "3f561966-d5d0-4b13-9cac-92f7a2b14bd0": {
   "airline_code": "GJ",
-  "airline_name": "GJA",
+  "airline_name": "Global Panda Air",
   "carrier_code": "GJ",
   "division": "kyra"
  },
@@ -2401,7 +2419,7 @@
  },
  "5a8081f2-19ca-452d-86c2-8d8bc4cddae0": {
   "airline_code": "NA",
-  "airline_name": "NovaTech Aether",
+  "airline_name": "NovaTech JP",
   "carrier_code": "NAAG2",
   "division": "aegis"
  },
@@ -2419,7 +2437,7 @@
  },
  "5afe0076-93da-4969-af47-ae9683a07134": {
   "airline_code": "F7",
-  "airline_name": "EASTWARD",
+  "airline_name": "AT-PAC Connector",
   "carrier_code": "F7",
   "division": "uzuri"
  },
@@ -3337,7 +3355,7 @@
  },
  "7bd5489b-40ea-48fd-bc8a-baa333dbee2c": {
   "airline_code": "CR",
-  "airline_name": "Cunard Line Intl.",
+  "airline_name": "Cunard Air Service",
   "carrier_code": "CRUZ",
   "division": "uzuri"
  },
@@ -3780,9 +3798,9 @@
   "division": "elion"
  },
  "8b1d9153-0d34-451a-b170-9525a0e64fbf": {
-  "airline_code": "NN",
-  "airline_name": "Northeast",
-  "carrier_code": "NNEO",
+  "airline_code": "SI",
+  "airline_name": "Susi Air",
+  "carrier_code": "SI",
   "division": "eos"
  },
  "8b317480-ac2c-421b-8b5f-487a95306f8b": {
@@ -5027,6 +5045,12 @@
   "carrier_code": "O7",
   "division": "aura"
  },
+ "b9c0fb17-698e-4294-a661-d6e28f3eae32": {
+  "airline_code": "GS",
+  "airline_name": "GWE AIRWAYS",
+  "carrier_code": "GSVH",
+  "division": "rhea"
+ },
  "b9e4d48e-f51b-44e0-8edf-f8896bcbe91d": {
   "airline_code": "AF",
   "airline_name": "France Air",
@@ -5495,6 +5519,12 @@
   "carrier_code": "AMAG",
   "division": "aegis"
  },
+ "cb0ba0de-1d9b-43fe-8805-7dd6c04ad337": {
+  "airline_code": "NR",
+  "airline_name": "NORRÆNA",
+  "carrier_code": "NRVH",
+  "division": "rhea"
+ },
  "cb14b0a2-1b34-4948-8e89-a3fa9c484c05": {
   "airline_code": "DK",
   "airline_name": "Duckies Air",
@@ -5920,6 +5950,12 @@
   "airline_name": "LACSA",
   "carrier_code": "CRAG",
   "division": "aegis"
+ },
+ "d8b4eaa8-03ec-4e24-97b1-9bfa745daf8b": {
+  "airline_code": "BH",
+  "airline_name": "Bouhamra air",
+  "carrier_code": "BHVH",
+  "division": "rhea"
  },
  "d8bbbbe4-2c16-4dbd-85c6-7ef7b11c01fd": {
   "airline_code": "LA",
@@ -6661,7 +6697,7 @@
  },
  "f62150a0-3938-41a1-aef2-e88f4a11c826": {
   "airline_code": "NH",
-  "airline_name": "NovaTech Horizon",
+  "airline_name": "NovaTech DE",
   "carrier_code": "NHVH",
   "division": "rhea"
  },

@@ -1,23 +1,23 @@
 # Echo United Alliances -- build report
 
-Generated 2026-12-10 00:48 UTC by `database/scripts/build_database.py`.
+Generated 2026-12-10 12:39 UTC by `database/scripts/build_database.py`.
 
 ## Row counts
 
 | table | rows |
 |---|---:|
-| airlines | 757 |
+| airlines | 758 |
 | airports | 2,204 |
 | aircraft_models | 79 |
-| aircraft | 325,081 |
-| flights | 552,239 |
-| flight_assignments | 743,932 |
-| airline_hubs | 4,453 |
+| aircraft | 324,768 |
+| flights | 553,152 |
+| flight_assignments | 744,288 |
+| airline_hubs | 4,466 |
 | airline_stats | 46 |
 
 ## Data conditions handled
 
-- 8,933 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
+- 8,897 flights depart outside the 0-86399s day and were split into a time of day plus a signed day offset (the raw value is `departure_day_offset * 86400 + departure_daily_seconds`).
 - 0 aircraft have cabin ratios that do not sum to 1.0; they are loaded as exported and flagged by `v_aircraft_ratio_anomalies`.
 - 0 individual cabin ratios carried float noise just outside [0,1] (worst: -1.37e-17) and were snapped to the boundary.
 
@@ -63,7 +63,7 @@ Generated 2026-12-10 00:48 UTC by `database/scripts/build_database.py`.
 - aegis/concordia_cn: duplicate registration B-7827 inside one fleet
 - aegis/concordia_cn: duplicate registration B-7828 inside one fleet
 - aegis/concordia_cn: duplicate registration B-7829 inside one fleet
-- ... and 1099 more
+- ... and 533 more
 
 ### hubs
 
@@ -71,13 +71,13 @@ Generated 2026-12-10 00:48 UTC by `database/scripts/build_database.py`.
 
 ### identity
 
-- 757 airlines kept their carrier_code, 0 were assigned one; 518 of 757 carry a division-qualified code because the game code is shared or was once
+- 751 airlines kept their carrier_code, 7 were assigned one; 518 of 758 carry a division-qualified code because the game code is shared or was once
 - proxima/unknown_81846bbb: airline has no name in the export (uid 81846bbb-d6db-4c13-a507-7a1fd8df0cf8)
 - vilis/unknown_91814d64: airline has no name in the export (uid 91814d64-9de2-4b9d-9053-6388f62b227d)
 
 ### livery
 
-- 671 of 757 liveries yield a brand colour; the rest fly white and fall back to the division accent
+- 669 of 758 liveries yield a brand colour; the rest fly white and fall back to the division accent
 
 ### roster
 
@@ -95,9 +95,9 @@ Generated 2026-12-10 00:48 UTC by `database/scripts/build_database.py`.
 ### schedule
 
 - 70 (airline, flight number, origin, destination) combinations appear on more than one flight_id - players may file the same number twice, so that tuple is indexed but not unique
-- all 18212 stopover children resolve to a known flight
-- 8,579 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
+- all 18169 stopover children resolve to a known flight
+- 8,697 routes are opened in the game with no flight on them (airline_unflown_routes); they count as routes, nothing sells
 
 ### stats
 
-- member stats exist for 46 of 757 airlines (only Aegis exported members_stats.json)
+- member stats exist for 46 of 758 airlines (only Aegis exported members_stats.json)
