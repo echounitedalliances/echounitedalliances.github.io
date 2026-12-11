@@ -3978,9 +3978,9 @@
   "division": "aura"
  },
  "91814d64-9de2-4b9d-9053-6388f62b227d": {
-  "airline_code": "ZZ",
-  "airline_name": null,
-  "carrier_code": "ZZVS",
+  "airline_code": "H2",
+  "airline_name": "CityBird",
+  "carrier_code": "H2VS",
   "division": "vilis"
  },
  "91bdd24b-83fd-4140-9590-0a88800b67b0": {
@@ -4684,6 +4684,12 @@
   "airline_name": "AmericaONE",
   "carrier_code": "A1VS",
   "division": "vilis"
+ },
+ "a9faccab-3e3c-492b-93a3-ed5c566c2c4a": {
+  "airline_code": "SE",
+  "airline_name": "Southeast Airways",
+  "carrier_code": "SEAU",
+  "division": "aura"
  },
  "a9fb0a44-554d-42e8-a9fd-91efe71ccac5": {
   "airline_code": "FX",
