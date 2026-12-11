@@ -31,13 +31,16 @@ export default function AdminMembers() {
   const [error, setError] = useState<string | null>(null)
   const [busyId, setBusyId] = useState<string | null>(null)
   const [removing, setRemoving] = useState<string | null>(null)
+  // "Admins only" fetches up to 200 accounts (the server cap; not the usual 50) and keeps
+  // the admins, so none can hide past the page limit.
+  const [adminsOnly, setAdminsOnly] = useState(false)
 
   const isAdmin = me?.is_admin ?? false
 
-  const load = useCallback(async (q: string) => {
+  const load = useCallback(async (q: string, onlyAdmins = false) => {
     const { data, error: e } = await supabase.rpc('admin_resonants_list', {
       p_query: q.trim() || null,
-      p_limit: 50,
+      p_limit: onlyAdmins ? 200 : 50,
       p_offset: 0,
     })
     if (e) {
@@ -46,19 +49,15 @@ export default function AdminMembers() {
       return
     }
     setError(null)
-    setRows((data as AdminResonant[]) ?? [])
+    const list = (data as AdminResonant[]) ?? []
+    setRows(onlyAdmins ? list.filter((r) => r.is_admin) : list)
   }, [])
 
   useEffect(() => {
     if (!isAdmin) return
-    void load('')
-  }, [isAdmin, load])
-
-  useEffect(() => {
-    if (!isAdmin) return
-    const t = setTimeout(() => void load(query), 220)
+    const t = setTimeout(() => void load(query, adminsOnly), 220)
     return () => clearTimeout(t)
-  }, [query, isAdmin, load])
+  }, [query, adminsOnly, isAdmin, load])
 
   // Hooks above this line, always.
   if (!isAdmin) return null
@@ -72,7 +71,7 @@ export default function AdminMembers() {
         p_note: 'from the admin dashboard',
       })
       if (e) throw new Error(e.message)
-      await load(query)
+      await load(query, adminsOnly)
     } catch (e) {
       setError(e instanceof Error ? e.message : 'That could not be changed.')
     } finally {
@@ -89,7 +88,7 @@ export default function AdminMembers() {
       })
       if (e) throw new Error(e.message)
       setRemoving(null)
-      await load(query)
+      await load(query, adminsOnly)
     } catch (e) {
       setError(e instanceof Error ? e.message : 'That account could not be removed.')
     } finally {
@@ -101,14 +100,28 @@ export default function AdminMembers() {
     <AdminSection
       id="members"
       title="Members"
-      badge={rows ? { text: String(rows.length) } : null}
+      badge={rows ? { text: adminsOnly ? `${rows.length} admins` : String(rows.length) } : null}
       actions={
+        <div className="flex w-full max-w-md items-center gap-2">
+        <button
+          type="button"
+          aria-pressed={adminsOnly}
+          onClick={() => setAdminsOnly((v) => !v)}
+          className={`mono shrink-0 border px-3 py-2 text-[10px] uppercase tracking-[0.14em] transition-colors ${
+            adminsOnly
+              ? 'border-[color:var(--color-warn)] text-warn'
+              : 'border-edge text-ink-dim hover:text-ink'
+          }`}
+        >
+          Admins only
+        </button>
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search by name or email"
           className="w-full max-w-xs border border-edge bg-ground-2 px-3 py-2 text-sm text-ink outline-none placeholder:text-ink-faint focus:border-accent"
         />
+        </div>
       }
     >
 
@@ -121,7 +134,9 @@ export default function AdminMembers() {
       {rows === null ? (
         <Loading label="Searching members" />
       ) : rows.length === 0 ? (
-        <p className="mt-4 text-sm text-ink-dim">No matching account.</p>
+        <p className="mt-4 text-sm text-ink-dim">
+          {adminsOnly ? 'No matching admin.' : 'No matching account.'}
+        </p>
       ) : (
         <ul className="mt-4 border-t border-edge-soft">
           {rows.map((r) => {
