@@ -119,6 +119,12 @@
   "carrier_code": "ATEY",
   "division": "elysium"
  },
+ "055447ef-4f5a-4a8b-ab12-e10678201002": {
+  "airline_code": "HX",
+  "airline_name": "Hexair",
+  "carrier_code": "HXAG",
+  "division": "aegis"
+ },
  "0557abdc-8f8e-4601-bca6-1a49443bcf5a": {
   "airline_code": "DN",
   "airline_name": "Konkordat DNL",
@@ -1788,9 +1794,9 @@
   "division": "rhea"
  },
  "454ecbb2-7489-4813-be03-493e835924d0": {
-  "airline_code": "SA",
-  "airline_name": "ZAMARA",
-  "carrier_code": "SAAU1",
+  "airline_code": "IW",
+  "airline_name": "Wizz Air Indonesia",
+  "carrier_code": "IW",
   "division": "aura"
  },
  "457f2f33-522a-406a-8877-643edce98ba8": {
@@ -2291,6 +2297,12 @@
   "carrier_code": "GN",
   "division": "rhea"
  },
+ "555eec21-2bac-47ee-9937-41c30edf78e3": {
+  "airline_code": "VA",
+  "airline_name": "Volée Akhun",
+  "carrier_code": "VAUZ",
+  "division": "uzuri"
+ },
  "55fd2070-11b4-46c4-bc38-e0f641bbc82e": {
   "airline_code": "LL",
   "airline_name": "LumeLink",
@@ -2421,6 +2433,12 @@
   "airline_code": "NA",
   "airline_name": "NovaTech JP",
   "carrier_code": "NAAG2",
+  "division": "aegis"
+ },
+ "5a8a8f25-58f3-466d-bd3b-f10e022803f7": {
+  "airline_code": "C1",
+  "airline_name": "Coral",
+  "carrier_code": "C1AG",
   "division": "aegis"
  },
  "5abdc749-ffe9-41ce-814e-bca2c6b438ce": {
@@ -2648,8 +2666,8 @@
  "646a9b8a-1ecb-44f2-a40a-83c929cfb722": {
   "airline_code": "AV",
   "airline_name": "Auervia",
-  "carrier_code": "AVPX1",
-  "division": "proxima"
+  "carrier_code": "AVAG",
+  "division": "aegis"
  },
  "64d81e47-d157-4bf5-9aeb-03d0c94d64df": {
   "airline_code": "OT",
@@ -2802,9 +2820,9 @@
   "division": "aura"
  },
  "6a24f84e-1632-4b1f-8b68-efad23451901": {
-  "airline_code": "PR",
-  "airline_name": "Play euroflyer",
-  "carrier_code": "PRVH",
+  "airline_code": "PU",
+  "airline_name": "Play UK",
+  "carrier_code": "PUVH",
   "division": "rhea"
  },
  "6a46b698-2e05-410d-be97-651468ea6c9c": {
@@ -3144,9 +3162,9 @@
   "division": "kyra"
  },
  "74cf44a2-c471-419c-9030-cd04a74997e2": {
-  "airline_code": "RF",
-  "airline_name": "ONE AIR",
-  "carrier_code": "RFKY",
+  "airline_code": "OE",
+  "airline_name": "ONE Eustachia",
+  "carrier_code": "OEKY",
   "division": "kyra"
  },
  "75177a66-ac5a-4e07-ac58-6136b7c820f4": {
@@ -3168,9 +3186,9 @@
   "division": "aegis"
  },
  "754313df-778d-4271-97b1-116e074e1fa5": {
-  "airline_code": "OA",
-  "airline_name": "ONE Arabia",
-  "carrier_code": "OAAU",
+  "airline_code": "OE",
+  "airline_name": "ONE Europe",
+  "carrier_code": "OEAU",
   "division": "aura"
  },
  "754a2f59-1faa-41c4-b2b1-5c4d76e6da1e": {
@@ -5291,6 +5309,12 @@
   "carrier_code": "SXPX",
   "division": "proxima"
  },
+ "c253c449-e8c6-4194-bb33-73df67fd8cab": {
+  "airline_code": "GM",
+  "airline_name": "Grand Meridian",
+  "carrier_code": "GMAG",
+  "division": "aegis"
+ },
  "c260681a-f8e5-4bd6-85a2-bb6a31da82aa": {
   "airline_code": "UL",
   "airline_name": "Srilankan airlines",
@@ -6684,9 +6708,9 @@
   "division": "vilis"
  },
  "f5721cfd-0e41-4996-9a37-771df029f155": {
-  "airline_code": "GZ",
-  "airline_name": "German Airlines",
-  "carrier_code": "GZAG",
+  "airline_code": "NK",
+  "airline_name": "Novara",
+  "carrier_code": "NKAG",
   "division": "aegis"
  },
  "f58366c6-cd9e-4f2a-a0be-74e1e680bc16": {
