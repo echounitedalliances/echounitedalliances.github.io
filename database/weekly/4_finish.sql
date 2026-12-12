@@ -30,4 +30,16 @@ begin
 end
 $$;
 
+-- Today's roster against the watchlist (77_uid_watchlist.sql): a match
+-- posts a Discord alert to the admins. Guarded like the log above.
+do $$
+declare n int;
+begin
+    if to_regprocedure('public.echo_watchlist_check(boolean)') is not null then
+        n := public.echo_watchlist_check(true);
+        raise notice 'watchlist: % account(s) found in Echo', n;
+    end if;
+end
+$$;
+
 select pg_size_pretty(pg_database_size(current_database())) as database_size;
