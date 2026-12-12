@@ -948,12 +948,6 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "Khách sẽ thấy gì ở đó, và lịch bay trên đó cập nhật tới đâu.",
   "+{n} not flying": "+{n} chưa bay",
   "Notice": "Thông báo",
-  "“Echo Wizman” is not part of Echo": "“Echo Wizman” không thuộc Echo",
-  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "“Echo Wizman”, do Ilulissat Air dẫn dắt, không liên quan đến Echo United Alliances.",
-  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "Một liên minh tên “Echo Wizman” đã xuất hiện trong The Airline Simulator và tự nhận là một division của Echo. Đó không phải là division của chúng tôi. Liên minh này do Ilulissat Air dẫn dắt và không có liên hệ nào với Echo United Alliances.",
-  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "Echo có mười division: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri và Vilis. Tất cả đều có trên trang Division của chúng tôi, và bạn tham gia qua Discord của chúng tôi.",
-  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "Nếu bạn được mời tham gia “Echo Wizman”, hay bất cứ nơi nào dùng tên Echo mà không có trong danh sách trên, đó không phải là chúng tôi.",
-  "Unsure about an alliance? Ask an Echo admin in our Discord.": "Không chắc về một liên minh? Hãy hỏi admin của Echo trong Discord của chúng tôi.",
 }
 
 export default dict

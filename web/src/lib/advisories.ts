@@ -41,23 +41,7 @@ export type Advisory = {
   everyPage?: boolean
 }
 
-export const ADVISORIES: Advisory[] = [
-  {
-    // 12 December 2026. Remove the entry when it is no longer needed.
-    id: 'echo-wizman-not-affiliated',
-    label: 'Notice',
-    title: '“Echo Wizman” is not part of Echo',
-    headline: '“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.',
-    body: [
-      'An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.',
-      'Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.',
-      'If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.',
-    ],
-    footnote: 'Unsure about an alliance? Ask an Echo admin in our Discord.',
-    permanent: true,
-    everyPage: true,
-  },
-]
+export const ADVISORIES: Advisory[] = []
 
 /** The advisory currently running, if any. */
 export function currentAdvisory(): Advisory | undefined {

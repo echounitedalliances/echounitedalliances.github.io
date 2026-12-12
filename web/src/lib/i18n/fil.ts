@@ -900,12 +900,6 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "Ano ang makikita ng mga bisita roon, at gaano kabago ang iskedyul nito.",
   "+{n} not flying": "+{n} hindi lumilipad",
   "Notice": "Paunawa",
-  "“Echo Wizman” is not part of Echo": "Hindi bahagi ng Echo ang “Echo Wizman”",
-  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "Ang “Echo Wizman”, na pinamumunuan ng Ilulissat Air, ay walang kaugnayan sa Echo United Alliances.",
-  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "May lumitaw na alliance na tinatawag na “Echo Wizman” sa The Airline Simulator, na nagpapakilalang isang division ng Echo. Hindi ito sa amin. Pinamumunuan ito ng Ilulissat Air at wala itong anumang kaugnayan sa Echo United Alliances.",
-  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "May sampung division ang Echo: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri at Vilis. Nasa aming pahina ng Mga division ang bawat isa, at sumasali ka sa mga ito sa pamamagitan ng aming Discord.",
-  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "Kung inanyayahan kang sumali sa “Echo Wizman”, o sa anumang gumagamit ng pangalang Echo na wala sa listahang iyon, hindi kami iyon.",
-  "Unsure about an alliance? Ask an Echo admin in our Discord.": "Hindi sigurado sa isang alliance? Magtanong sa isang admin ng Echo sa aming Discord.",
 }
 
 export default dict

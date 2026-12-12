@@ -951,12 +951,6 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "방문자가 그곳에서 무엇을 볼 수 있는지, 그리고 스케줄이 얼마나 최신인지.",
   "+{n} not flying": "+{n} 운항 안 함",
   "Notice": "공지",
-  "“Echo Wizman” is not part of Echo": "“Echo Wizman”은 Echo 소속이 아닙니다",
-  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "Ilulissat Air가 이끄는 “Echo Wizman”은 Echo United Alliances와 관련이 없습니다.",
-  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "The Airline Simulator에 “Echo Wizman”이라는 얼라이언스가 나타나 Echo의 디비전이라고 소개하고 있습니다. 저희 디비전이 아닙니다. Ilulissat Air가 이끌고 있으며 Echo United Alliances와 아무런 관련이 없습니다.",
-  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "Echo에는 Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri, Vilis의 열 개 디비전이 있습니다. 모두 저희 디비전 페이지에 나와 있으며, 가입은 저희 Discord를 통해 하실 수 있습니다.",
-  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "“Echo Wizman”이나 위 목록에 없으면서 Echo 이름을 쓰는 곳에서 가입 초대를 받으셨다면, 그것은 저희가 아닙니다.",
-  "Unsure about an alliance? Ask an Echo admin in our Discord.": "얼라이언스가 확실하지 않으신가요? 저희 Discord에서 Echo 관리자에게 문의하세요.",
 }
 
 export default dict

@@ -951,12 +951,6 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "访客在那里能看到什么，以及上面的航班时刻有多新。",
   "+{n} not flying": "另有 {n} 条未执飞",
   "Notice": "声明",
-  "“Echo Wizman” is not part of Echo": "“Echo Wizman”不属于 Echo",
-  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "由 Ilulissat Air 领导的“Echo Wizman”与 Echo United Alliances 无关。",
-  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "The Airline Simulator 中出现了一个名为“Echo Wizman”的联盟，自称是 Echo 的分部。它不是我们的分部。它由 Ilulissat Air 领导，与 Echo United Alliances 没有任何关系。",
-  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "Echo 共有十个分部：Aegis、Aura、Elion、Elysium、Eos、Kyra、Lior、Rhea、Uzuri 和 Vilis。每一个都列在我们的分部页面上，请通过我们的 Discord 加入。",
-  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "如果有人邀请你加入“Echo Wizman”，或任何使用 Echo 名义但不在上述名单中的联盟，那都不是我们。",
-  "Unsure about an alliance? Ask an Echo admin in our Discord.": "对某个联盟有疑问？请在我们的 Discord 中询问 Echo 管理员。",
 }
 
 export default dict
