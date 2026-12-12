@@ -749,6 +749,12 @@
   "carrier_code": "HX",
   "division": "rhea"
  },
+ "1df1326c-ef4d-4477-b6dd-a1f7ab038275": {
+  "airline_code": "EV",
+  "airline_name": "Fenova",
+  "carrier_code": "EV",
+  "division": "rhea"
+ },
  "1e24f802-29a8-4bdb-bf9d-5ec14ccfcb46": {
   "airline_code": "WV",
   "airline_name": "Aether air",
@@ -1942,6 +1948,12 @@
   "airline_name": "FB Asia",
   "carrier_code": "BAEO",
   "division": "eos"
+ },
+ "48dd2e77-9d36-4a17-92c5-46b98e036246": {
+  "airline_code": "AU",
+  "airline_name": "Aeroutah",
+  "carrier_code": "AUKY",
+  "division": "kyra"
  },
  "48ff3049-67df-4184-905b-c5b83185b666": {
   "airline_code": "AE",
@@ -3329,6 +3341,12 @@
   "carrier_code": "RAAU1",
   "division": "aura"
  },
+ "7a292ced-f5ea-4b9b-8aa3-d8432153c0b9": {
+  "airline_code": "XN",
+  "airline_name": "Mexicana Vuela",
+  "carrier_code": "XN",
+  "division": "aegis"
+ },
  "7a8300ab-5de8-449a-ac55-2bd6d64abec7": {
   "airline_code": "AS",
   "airline_name": "Air Siam",
@@ -3476,8 +3494,8 @@
  "7f99c158-0686-487d-92f4-ee7fbecfc7f3": {
   "airline_code": "SG",
   "airline_name": "Northern Airlines",
-  "carrier_code": "SGVH",
-  "division": "rhea"
+  "carrier_code": "SGAG",
+  "division": "aegis"
  },
  "7fd0f876-0b69-48c7-be86-bc055bf290bd": {
   "airline_code": "UA",
@@ -6574,6 +6592,12 @@
   "airline_name": "Alaskan Airlines",
   "carrier_code": "ASVS1",
   "division": "vilis"
+ },
+ "ef484092-2411-4f8e-b4b3-2094641f5303": {
+  "airline_code": "IA",
+  "airline_name": "IberoAtlántico",
+  "carrier_code": "IAAU",
+  "division": "aura"
  },
  "ef4a94dc-dd5d-4698-b483-ea5d92a08e9e": {
   "airline_code": "BU",

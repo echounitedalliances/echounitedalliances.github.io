@@ -12149,6 +12149,16 @@
   "tz": "Africa/Tripoli",
   "tz_source": "dataset"
  },
+ "MJM": {
+  "city": "Mbuji Mayi",
+  "country": "CD",
+  "iata": "MJM",
+  "lat": -6.121240139010001,
+  "lon": 23.569000244099996,
+  "name": "Mbuji Mayi Airport",
+  "tz": "Africa/Lubumbashi",
+  "tz_source": "dataset"
+ },
  "MJT": {
   "city": "Mytilene",
   "country": "GR",

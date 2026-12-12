@@ -77,6 +77,7 @@
   <url><loc>https://echoalliances.com/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -84,6 +85,7 @@
   <url><loc>https://echoalliances.com/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -107,9 +109,7 @@
   <url><loc>https://echoalliances.com/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -127,25 +127,20 @@
   <url><loc>https://echoalliances.com/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -276,7 +271,6 @@
   <url><loc>https://echoalliances.com/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -311,7 +305,6 @@
   <url><loc>https://echoalliances.com/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -376,6 +369,7 @@
   <url><loc>https://echoalliances.com/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -548,6 +542,7 @@
   <url><loc>https://echoalliances.com/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -572,7 +567,6 @@
   <url><loc>https://echoalliances.com/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -651,7 +645,6 @@
   <url><loc>https://echoalliances.com/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -662,7 +655,6 @@
   <url><loc>https://echoalliances.com/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -697,7 +689,6 @@
   <url><loc>https://echoalliances.com/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -842,6 +833,7 @@
   <url><loc>https://echoalliances.com/id/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/id/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -849,6 +841,7 @@
   <url><loc>https://echoalliances.com/id/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/id/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -872,9 +865,7 @@
   <url><loc>https://echoalliances.com/id/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -892,25 +883,20 @@
   <url><loc>https://echoalliances.com/id/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/id/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1041,7 +1027,6 @@
   <url><loc>https://echoalliances.com/id/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1076,7 +1061,6 @@
   <url><loc>https://echoalliances.com/id/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1141,6 +1125,7 @@
   <url><loc>https://echoalliances.com/id/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/id/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1313,6 +1298,7 @@
   <url><loc>https://echoalliances.com/id/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/id/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1337,7 +1323,6 @@
   <url><loc>https://echoalliances.com/id/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1416,7 +1401,6 @@
   <url><loc>https://echoalliances.com/id/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1427,7 +1411,6 @@
   <url><loc>https://echoalliances.com/id/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1462,7 +1445,6 @@
   <url><loc>https://echoalliances.com/id/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/id/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/id/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1607,6 +1589,7 @@
   <url><loc>https://echoalliances.com/vi/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/vi/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1614,6 +1597,7 @@
   <url><loc>https://echoalliances.com/vi/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/vi/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1637,9 +1621,7 @@
   <url><loc>https://echoalliances.com/vi/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1657,25 +1639,20 @@
   <url><loc>https://echoalliances.com/vi/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/vi/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1806,7 +1783,6 @@
   <url><loc>https://echoalliances.com/vi/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1841,7 +1817,6 @@
   <url><loc>https://echoalliances.com/vi/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1906,6 +1881,7 @@
   <url><loc>https://echoalliances.com/vi/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/vi/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2078,6 +2054,7 @@
   <url><loc>https://echoalliances.com/vi/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/vi/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2102,7 +2079,6 @@
   <url><loc>https://echoalliances.com/vi/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2181,7 +2157,6 @@
   <url><loc>https://echoalliances.com/vi/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2192,7 +2167,6 @@
   <url><loc>https://echoalliances.com/vi/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2227,7 +2201,6 @@
   <url><loc>https://echoalliances.com/vi/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/vi/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/vi/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2372,6 +2345,7 @@
   <url><loc>https://echoalliances.com/fil/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/fil/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2379,6 +2353,7 @@
   <url><loc>https://echoalliances.com/fil/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/fil/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2402,9 +2377,7 @@
   <url><loc>https://echoalliances.com/fil/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2422,25 +2395,20 @@
   <url><loc>https://echoalliances.com/fil/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/fil/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2571,7 +2539,6 @@
   <url><loc>https://echoalliances.com/fil/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2606,7 +2573,6 @@
   <url><loc>https://echoalliances.com/fil/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2671,6 +2637,7 @@
   <url><loc>https://echoalliances.com/fil/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/fil/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2843,6 +2810,7 @@
   <url><loc>https://echoalliances.com/fil/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/fil/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2867,7 +2835,6 @@
   <url><loc>https://echoalliances.com/fil/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2946,7 +2913,6 @@
   <url><loc>https://echoalliances.com/fil/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2957,7 +2923,6 @@
   <url><loc>https://echoalliances.com/fil/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2992,7 +2957,6 @@
   <url><loc>https://echoalliances.com/fil/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/fil/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/fil/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3137,6 +3101,7 @@
   <url><loc>https://echoalliances.com/zh/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/zh/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3144,6 +3109,7 @@
   <url><loc>https://echoalliances.com/zh/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/zh/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3167,9 +3133,7 @@
   <url><loc>https://echoalliances.com/zh/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3187,25 +3151,20 @@
   <url><loc>https://echoalliances.com/zh/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/zh/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3336,7 +3295,6 @@
   <url><loc>https://echoalliances.com/zh/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3371,7 +3329,6 @@
   <url><loc>https://echoalliances.com/zh/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3436,6 +3393,7 @@
   <url><loc>https://echoalliances.com/zh/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/zh/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3608,6 +3566,7 @@
   <url><loc>https://echoalliances.com/zh/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/zh/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3632,7 +3591,6 @@
   <url><loc>https://echoalliances.com/zh/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3711,7 +3669,6 @@
   <url><loc>https://echoalliances.com/zh/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3722,7 +3679,6 @@
   <url><loc>https://echoalliances.com/zh/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3757,7 +3713,6 @@
   <url><loc>https://echoalliances.com/zh/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/zh/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/zh/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3902,6 +3857,7 @@
   <url><loc>https://echoalliances.com/ko/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/ko/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3909,6 +3865,7 @@
   <url><loc>https://echoalliances.com/ko/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/ko/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3932,9 +3889,7 @@
   <url><loc>https://echoalliances.com/ko/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -3952,25 +3907,20 @@
   <url><loc>https://echoalliances.com/ko/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/ko/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4101,7 +4051,6 @@
   <url><loc>https://echoalliances.com/ko/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4136,7 +4085,6 @@
   <url><loc>https://echoalliances.com/ko/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4201,6 +4149,7 @@
   <url><loc>https://echoalliances.com/ko/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/ko/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4373,6 +4322,7 @@
   <url><loc>https://echoalliances.com/ko/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/ko/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4397,7 +4347,6 @@
   <url><loc>https://echoalliances.com/ko/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4476,7 +4425,6 @@
   <url><loc>https://echoalliances.com/ko/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4487,7 +4435,6 @@
   <url><loc>https://echoalliances.com/ko/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4522,7 +4469,6 @@
   <url><loc>https://echoalliances.com/ko/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/ko/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/ko/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4667,6 +4613,7 @@
   <url><loc>https://echoalliances.com/bn/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/bn/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4674,6 +4621,7 @@
   <url><loc>https://echoalliances.com/bn/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/bn/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4697,9 +4645,7 @@
   <url><loc>https://echoalliances.com/bn/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4717,25 +4663,20 @@
   <url><loc>https://echoalliances.com/bn/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/bn/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4866,7 +4807,6 @@
   <url><loc>https://echoalliances.com/bn/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4901,7 +4841,6 @@
   <url><loc>https://echoalliances.com/bn/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -4966,6 +4905,7 @@
   <url><loc>https://echoalliances.com/bn/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/bn/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5138,6 +5078,7 @@
   <url><loc>https://echoalliances.com/bn/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/bn/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5162,7 +5103,6 @@
   <url><loc>https://echoalliances.com/bn/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5241,7 +5181,6 @@
   <url><loc>https://echoalliances.com/bn/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5252,7 +5191,6 @@
   <url><loc>https://echoalliances.com/bn/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5287,7 +5225,6 @@
   <url><loc>https://echoalliances.com/bn/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/bn/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/bn/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5432,6 +5369,7 @@
   <url><loc>https://echoalliances.com/hi/d/aegis/mal%C3%A9v/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/mayair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/mediterrair/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/hi/d/aegis/mexicana_vuela/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/mikeria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/mjj_eclipse/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/mjj_horizons/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5439,6 +5377,7 @@
   <url><loc>https://echoalliances.com/hi/d/aegis/nippon_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/nippon_haneda/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/nirlang_air/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/hi/d/aegis/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/nouvelleair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/novara/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aegis/novatech_jp/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5462,9 +5401,7 @@
   <url><loc>https://echoalliances.com/hi/d/aura/aeroamerican/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/aerobritish/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/aerocanadian/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/aerolahore_caribe/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/air_astana/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/air_india_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/air_munich/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/airfluff_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/airfluff_asia/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5482,25 +5419,20 @@
   <url><loc>https://echoalliances.com/hi/d/aura/error_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/flyhi_malta/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/flyjapan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/flynarita_express/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/frontier/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/gampritmur/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/ghaf_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/h_air_baltic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/hanse_air/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/hawaiian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/heliora/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/hi/d/aura/iberoatl%C3%A1ntico/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/indigo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/italiano_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/karakoram_oriental/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/kiuguyat_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/liberty_airlines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/linkstar_au/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/lleyair_%E8%80%80%E5%B9%B8/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/lotus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/lucht_benelux/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/minibus/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/aura/mongolian_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/nordanvind/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/nova_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/aura/one_europe/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5631,7 +5563,6 @@
   <url><loc>https://echoalliances.com/hi/d/elysium/emirates_ae74ac92/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/elysium/essequibo_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/elysium/fly_nihon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/elysium/flyecho_express/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/elysium/generair/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/elysium/globally_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/elysium/hearts2hearts_air/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5666,7 +5597,6 @@
   <url><loc>https://echoalliances.com/hi/d/eos/airasia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/eos/alterra_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/eos/amair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/eos/amihan_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/eos/blauflug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/eos/blizzaird/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/eos/cantik_japan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5731,6 +5661,7 @@
   <url><loc>https://echoalliances.com/hi/d/eos/yem_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/kyra/aer_lingus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/kyra/aerolys/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/hi/d/kyra/aeroutah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/kyra/air_borneo/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/kyra/airbangla/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/kyra/alto_group/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5903,6 +5834,7 @@
   <url><loc>https://echoalliances.com/hi/d/rhea/continental_eu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/corridorlink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/ejet/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/hi/d/rhea/fenova/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/fly_chirp/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/fly_east_java/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/flyer/</loc><lastmod>2026-12-12</lastmod></url>
@@ -5927,7 +5859,6 @@
   <url><loc>https://echoalliances.com/hi/d/rhea/missisippi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/mjj_worldliner/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/norr%C3%A6na/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/rhea/northern_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/northsky/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/novatech_de/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/rhea/pacifico_airways/</loc><lastmod>2026-12-12</lastmod></url>
@@ -6006,7 +5937,6 @@
   <url><loc>https://echoalliances.com/hi/d/uzuri/indonesia_air_asia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/istmo_americas/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/jair/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/uzuri/jet2holiday/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/joyous_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/kabul_airways/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/linkstar_vn/</loc><lastmod>2026-12-12</lastmod></url>
@@ -6017,7 +5947,6 @@
   <url><loc>https://echoalliances.com/hi/d/uzuri/mint_air/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/national_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/nordx/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/uzuri/north_atlantic/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/northeastern/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/pan_deutsch_arw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/uzuri/pinoyjet/</loc><lastmod>2026-12-12</lastmod></url>
@@ -6052,7 +5981,6 @@
   <url><loc>https://echoalliances.com/hi/d/vilis/air_preumea/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/vilis/air_salis/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/vilis/air_vietnam/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://echoalliances.com/hi/d/vilis/alaskan_airlines/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/vilis/alitalia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/vilis/america_east/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/hi/d/vilis/americaone/</loc><lastmod>2026-12-12</lastmod></url>
@@ -6503,6 +6431,7 @@
   <url><loc>https://echoalliances.com/airports/COS/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/COU/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/COV/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/airports/CPE/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/CPH/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/CPO/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/CPR/</loc><lastmod>2026-12-12</lastmod></url>
@@ -7326,6 +7255,7 @@
   <url><loc>https://echoalliances.com/airports/MIR/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MJF/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MJI/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/airports/MJM/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MJT/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MJZ/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MKE/</loc><lastmod>2026-12-12</lastmod></url>
@@ -7383,6 +7313,7 @@
   <url><loc>https://echoalliances.com/airports/MSY/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MTJ/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MTR/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://echoalliances.com/airports/MTT/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MTY/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MUB/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://echoalliances.com/airports/MUC/</loc><lastmod>2026-12-12</lastmod></url>
