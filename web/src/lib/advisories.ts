@@ -25,9 +25,39 @@ export type Advisory = {
   body: string[]
   /** Shown under the text, quieter than the body. */
   footnote?: string
+  /** The banner's label. Defaults to "Advisory", which is for travel news. */
+  label?: string
+  /**
+   * The banner stays: no close button, and it shows from the first page a
+   * visitor opens. For a notice people must not be able to miss -- not for a
+   * disruption, which a reader should be allowed to put down.
+   */
+  permanent?: boolean
+  /**
+   * The pop-up opens on whichever page a visitor lands on first, not only the
+   * home page. Somebody following a link straight to a carrier never sees the
+   * home page, and for a warning that is exactly the visitor it is for.
+   */
+  everyPage?: boolean
 }
 
-export const ADVISORIES: Advisory[] = []
+export const ADVISORIES: Advisory[] = [
+  {
+    // 12 December 2026. Remove the entry when it is no longer needed.
+    id: 'echo-wizman-not-affiliated',
+    label: 'Notice',
+    title: '“Echo Wizman” is not part of Echo',
+    headline: '“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.',
+    body: [
+      'An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.',
+      'Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.',
+      'If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.',
+    ],
+    footnote: 'Unsure about an alliance? Ask an Echo admin in our Discord.',
+    permanent: true,
+    everyPage: true,
+  },
+]
 
 /** The advisory currently running, if any. */
 export function currentAdvisory(): Advisory | undefined {

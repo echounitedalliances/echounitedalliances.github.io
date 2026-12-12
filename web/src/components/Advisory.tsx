@@ -23,8 +23,16 @@ import { useT } from '../lib/i18n'
  *
  * If nothing is running, this renders nothing.
  */
-export default function Advisory() {
-  const advisory = currentAdvisory()
+export default function Advisory({ placement = 'home' }: {
+  /**
+   * Where this copy is mounted. Home mounts one for ordinary advisories; the
+   * app shell mounts one for advisories marked everyPage. Each renders only
+   * its own kind, so the home page never shows the same pop-up twice.
+   */
+  placement?: 'home' | 'shell'
+}) {
+  const found = currentAdvisory()
+  const advisory = found && (placement === 'shell') === !!found.everyPage ? found : undefined
   const t = useT()
   const [show, setShow] = useState(false)
 

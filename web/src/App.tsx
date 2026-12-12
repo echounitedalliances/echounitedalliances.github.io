@@ -25,6 +25,7 @@ import { LivePreview, MarketPreview } from './pages/AppPreview'
 import { AudienceSwitch } from './components/Audience'
 import { AuthProvider, useAuth } from './lib/auth'
 import AdvisoryBar from './components/AdvisoryBar'
+import Advisory from './components/Advisory'
 import IncidentNotice from './components/IncidentNotice'
 import NavGroup from './components/NavGroup'
 import { NAV } from './lib/nav'
@@ -251,6 +252,9 @@ function Shell({ children }: { children: React.ReactNode }) {
           strip with the Travellers / Members tabs. */}
       <div ref={strip} className="sticky top-0 z-40">
         <AdvisoryBar onHome={pathname === '/'} />
+        {/* The pop-up for a notice marked everyPage, on whichever page a
+            visitor lands; ordinary advisories keep theirs on Home. */}
+        <Advisory placement="shell" />
         {/* An accident a member airline reported in the last day, folded. */}
         <IncidentNotice />
         <AudienceSwitch />

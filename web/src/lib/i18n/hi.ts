@@ -950,6 +950,13 @@ const dict: Record<string, string> = {
   "For the admin (optional)": "एडमिन के लिए (वैकल्पिक)",
   "What visitors will find there, and how up to date its schedule is.": "विज़िटर वहाँ क्या पाएँगे, और उसका शेड्यूल कितना ताज़ा है।",
   "+{n} not flying": "+{n} उड़ान नहीं",
+  "Notice": "सूचना",
+  "“Echo Wizman” is not part of Echo": "“Echo Wizman” Echo का हिस्सा नहीं है",
+  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "Ilulissat Air के नेतृत्व वाले “Echo Wizman” का Echo United Alliances से कोई संबंध नहीं है।",
+  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "The Airline Simulator में “Echo Wizman” नाम का एक अलायंस सामने आया है, जो खुद को Echo का एक डिवीज़न बताता है। यह हमारा नहीं है। इसका नेतृत्व Ilulissat Air करता है और इसका Echo United Alliances से कोई संबंध नहीं है।",
+  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "Echo के दस डिवीज़न हैं: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri और Vilis। ये सभी हमारे डिवीज़न पेज पर हैं, और आप इनसे हमारे Discord के ज़रिए जुड़ते हैं।",
+  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "अगर आपको “Echo Wizman” में, या Echo नाम इस्तेमाल करने वाली किसी भी ऐसी चीज़ में शामिल होने का न्योता मिले जो उस सूची में नहीं है, तो वह हम नहीं हैं।",
+  "Unsure about an alliance? Ask an Echo admin in our Discord.": "किसी अलायंस को लेकर संदेह है? हमारे Discord में किसी Echo एडमिन से पूछें।",
 }
 
 export default dict

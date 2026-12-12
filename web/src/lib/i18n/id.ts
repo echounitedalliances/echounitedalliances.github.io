@@ -943,6 +943,13 @@ const dict: Record<string, string> = {
   "For the admin (optional)": "Untuk admin (opsional)",
   "What visitors will find there, and how up to date its schedule is.": "Apa yang akan ditemukan pengunjung di sana, dan seberapa baru jadwalnya.",
   "+{n} not flying": "+{n} tidak terbang",
+  "Notice": "Pemberitahuan",
+  "“Echo Wizman” is not part of Echo": "“Echo Wizman” bukan bagian dari Echo",
+  "“Echo Wizman”, led by Ilulissat Air, is not affiliated with Echo United Alliances.": "“Echo Wizman”, yang dipimpin Ilulissat Air, tidak berafiliasi dengan Echo United Alliances.",
+  "An alliance called “Echo Wizman” has appeared in The Airline Simulator, presenting itself as an Echo division. It is not one of ours. It is led by Ilulissat Air and has no connection to Echo United Alliances.": "Sebuah aliansi bernama “Echo Wizman” muncul di The Airline Simulator dan menampilkan diri sebagai divisi Echo. Aliansi itu bukan milik kami. Aliansi itu dipimpin Ilulissat Air dan tidak memiliki hubungan apa pun dengan Echo United Alliances.",
+  "Echo has ten divisions: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri and Vilis. Every one of them is on our Divisions page, and you join them through our Discord.": "Echo memiliki sepuluh divisi: Aegis, Aura, Elion, Elysium, Eos, Kyra, Lior, Rhea, Uzuri, dan Vilis. Semuanya ada di halaman Divisi kami, dan Anda bergabung melalui Discord kami.",
+  "If you are invited to join “Echo Wizman”, or anything else using the Echo name that is not on that list, it is not us.": "Jika Anda diundang bergabung dengan “Echo Wizman”, atau apa pun yang memakai nama Echo dan tidak ada di daftar itu, itu bukan kami.",
+  "Unsure about an alliance? Ask an Echo admin in our Discord.": "Ragu tentang sebuah aliansi? Tanyakan kepada admin Echo di Discord kami.",
 }
 
 export default dict

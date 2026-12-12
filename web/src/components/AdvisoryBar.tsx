@@ -54,10 +54,16 @@ export default function AdvisoryBar({ onHome }: { onHome: boolean }) {
     }
   }, [advisory])
 
-  if (!advisory || closed) return null
-  // On the home page the pop-up is still to come; two of the same message at
-  // once is noise.
-  if (onHome && !read) return null
+  if (!advisory) return null
+  // A permanent notice shows always and cannot be closed. Deliberately not
+  // tied to the pop-up having been read: where storage is blocked (a private
+  // window) "read" is never remembered, and the banner would never appear.
+  if (!advisory.permanent) {
+    if (closed) return null
+    // On the home page the pop-up is still to come; two of the same message at
+    // once is noise.
+    if (onHome && !read) return null
+  }
 
   return (
     <div className="advisory-bar">
@@ -73,7 +79,7 @@ export default function AdvisoryBar({ onHome }: { onHome: boolean }) {
             aria-hidden="true"
             className="h-1.5 w-1.5 shrink-0 rounded-full bg-warn"
           />
-          <span className="eyebrow shrink-0 text-warn">{t('Advisory')}</span>
+          <span className="eyebrow shrink-0 text-warn">{t(advisory.label ?? 'Advisory')}</span>
           <span className="min-w-0 flex-1 truncate text-[12px] text-ink-dim sm:text-[13px]">
             {t(advisory.headline)}
           </span>
@@ -82,17 +88,19 @@ export default function AdvisoryBar({ onHome }: { onHome: boolean }) {
           </span>
         </button>
 
-        <button
-          type="button"
-          onClick={() => {
-            setClosed(true)
-            dismissBanner(advisory.id)
-          }}
-          aria-label={t('Dismiss this advisory')}
-          className="absolute right-3 top-1.5 px-1.5 py-0.5 text-[13px] leading-none text-ink-faint transition-colors hover:text-ink"
-        >
-          ×
-        </button>
+        {!advisory.permanent && (
+          <button
+            type="button"
+            onClick={() => {
+              setClosed(true)
+              dismissBanner(advisory.id)
+            }}
+            aria-label={t('Dismiss this advisory')}
+            className="absolute right-3 top-1.5 px-1.5 py-0.5 text-[13px] leading-none text-ink-faint transition-colors hover:text-ink"
+          >
+            ×
+          </button>
+        )}
 
         <div id="advisory-detail" hidden={!open} className="pb-4 pl-4">
           <div className="border-l-2 border-warn pl-4">
