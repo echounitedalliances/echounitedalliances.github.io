@@ -948,6 +948,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "Khách sẽ thấy gì ở đó, và lịch bay trên đó cập nhật tới đâu.",
   "+{n} not flying": "+{n} chưa bay",
   "Notice": "Thông báo",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Từ tám trung tâm, trong đó có Phoenix, Las Vegas và Portland, Western America (HP) của Echo Rhea khai thác đội bay chủ lực là Airbus A320, cùng với những chiếc Boeing 787 Dreamliner.",
 }
 
 export default dict

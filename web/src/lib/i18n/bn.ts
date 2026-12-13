@@ -951,6 +951,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "দর্শকরা সেখানে কী পাবেন, এবং সেখানকার সময়সূচি কতটা হালনাগাদ।",
   "+{n} not flying": "+{n}টি চলছে না",
   "Notice": "বিজ্ঞপ্তি",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "ফিনিক্স, লাস ভেগাস ও পোর্টল্যান্ড-সহ আটটি হাব থেকে Echo Rhea-র Western America (HP) এয়ারবাস A320-নির্ভর একটি বহর চালায়, যাতে বোয়িং 787 ড্রিমলাইনারও আছে।",
 }
 
 export default dict

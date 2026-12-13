@@ -944,6 +944,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "Apa yang akan ditemukan pengunjung di sana, dan seberapa baru jadwalnya.",
   "+{n} not flying": "+{n} tidak terbang",
   "Notice": "Pemberitahuan",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Dari delapan hub, di antaranya Phoenix, Las Vegas, dan Portland, Western America (HP) dari Echo Rhea menerbangkan armada yang dipimpin Airbus A320, dengan Boeing 787 Dreamliner di dalamnya.",
 }
 
 export default dict

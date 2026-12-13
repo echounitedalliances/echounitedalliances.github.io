@@ -951,6 +951,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "访客在那里能看到什么，以及上面的航班时刻有多新。",
   "+{n} not flying": "另有 {n} 条未执飞",
   "Notice": "声明",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Echo Rhea 旗下的 Western America（HP）以凤凰城、拉斯维加斯和波特兰等八个枢纽为基地，机队以空客 A320 为主力，另有波音 787 梦想客机。",
 }
 
 export default dict

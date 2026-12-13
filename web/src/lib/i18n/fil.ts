@@ -900,6 +900,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "Ano ang makikita ng mga bisita roon, at gaano kabago ang iskedyul nito.",
   "+{n} not flying": "+{n} hindi lumilipad",
   "Notice": "Paunawa",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Mula sa walong hub, kabilang ang Phoenix, Las Vegas at Portland, pinalilipad ng Western America (HP) ng Echo Rhea ang isang fleet na pinangungunahan ng Airbus A320, kasama ang mga Boeing 787 Dreamliner.",
 }
 
 export default dict

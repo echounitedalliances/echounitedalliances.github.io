@@ -123,7 +123,7 @@ export type Livery = { src: string; aircraft: string; registration?: string }
  * also means the pick below ships in the bundle the whole time it is locked;
  * there is no way to keep it out and still reveal it without a rebuild.
  */
-export const AIRLINE_OF_THE_WEEK_LOCK_UNTIL: string | null = '2026-12-05T23:00:00+07:00'
+export const AIRLINE_OF_THE_WEEK_LOCK_UNTIL: string | null = null
 
 export const AIRLINE_OF_THE_WEEK: {
   division_code: string
@@ -132,15 +132,15 @@ export const AIRLINE_OF_THE_WEEK: {
   blurb: string
   liveries: Livery[]
 } = {
-  division_code: 'uzuri',
-  airline_slug: 'astara',
+  division_code: 'rhea',
+  airline_slug: 'western_america',
   blurb:
-    'From its hub at Balikpapan, ASTARA (AT) of Echo Uzuri flies a fleet led by the Airbus A321XLR, alongside A319s and ATR 42-600 turboprops.',
+    'From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.',
   liveries: [
     {
-      src: 'brand/liveries/astara-a319.webp',
-      aircraft: 'Airbus A319-100',
-      registration: 'PK-AEM',
+      src: 'brand/liveries/western-america-787.webp',
+      aircraft: 'Boeing 787 Dreamliner',
+      registration: 'N621HP',
     },
   ],
 }

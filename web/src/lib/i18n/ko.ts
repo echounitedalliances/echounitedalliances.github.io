@@ -951,6 +951,7 @@ const dict: Record<string, string> = {
   "What visitors will find there, and how up to date its schedule is.": "방문자가 그곳에서 무엇을 볼 수 있는지, 그리고 스케줄이 얼마나 최신인지.",
   "+{n} not flying": "+{n} 운항 안 함",
   "Notice": "공지",
+  "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Echo Rhea의 Western America(HP)는 피닉스, 라스베이거스, 포틀랜드를 비롯한 여덟 개 허브에서 에어버스 A320을 주력으로 보잉 787 드림라이너까지 갖춘 기단을 운항합니다.",
 }
 
 export default dict
