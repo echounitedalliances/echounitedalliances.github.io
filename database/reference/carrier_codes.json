@@ -707,6 +707,12 @@
   "carrier_code": "MAPX1",
   "division": "proxima"
  },
+ "1ca69357-cd1b-4dde-9dad-b6def6f36e1d": {
+  "airline_code": "AN",
+  "airline_name": "AfriNova",
+  "carrier_code": "ANAG",
+  "division": "aegis"
+ },
  "1d0a81b5-2733-40d4-92a8-677b55730cba": {
   "airline_code": "MJ",
   "airline_name": "MJJ Worldliner",
@@ -1013,6 +1019,12 @@
   "carrier_code": "VAKY",
   "division": "kyra"
  },
+ "27667b93-e6f9-445a-b131-c28c28ba3ecf": {
+  "airline_code": "SA",
+  "airline_name": "Sakura connect",
+  "carrier_code": "SAVH",
+  "division": "rhea"
+ },
  "27c25167-2284-470d-8d67-1874bf764243": {
   "airline_code": "FP",
   "airline_name": "Polonia Volans",
@@ -1306,6 +1318,12 @@
   "airline_name": "EamesAir America",
   "carrier_code": "AEEN",
   "division": "elion"
+ },
+ "343dcd48-46e2-4a98-92e0-98d99c9d69c1": {
+  "airline_code": "IA",
+  "airline_name": "glory to jbc",
+  "carrier_code": "IAAU1",
+  "division": "aura"
  },
  "343fce94-f800-481b-9c89-11299fa74096": {
   "airline_code": "MH",
@@ -3992,8 +4010,8 @@
  "9167ab6f-4008-4287-b124-81e5c64c8dbe": {
   "airline_code": "LB",
   "airline_name": "Liberty Airlines",
-  "carrier_code": "LBAU",
-  "division": "aura"
+  "carrier_code": "LBEO1",
+  "division": "eos"
  },
  "91814d64-9de2-4b9d-9053-6388f62b227d": {
   "airline_code": "H2",
@@ -4018,6 +4036,12 @@
   "airline_name": "VEGA Starliner",
   "carrier_code": "VD",
   "division": "uzuri"
+ },
+ "926abad3-608d-49f5-8b51-02920bb139e9": {
+  "airline_code": "AV",
+  "airline_name": "Avanti CN",
+  "carrier_code": "AVAG1",
+  "division": "aegis"
  },
  "93169018-0e79-4cd7-a393-af713b02a5d8": {
   "airline_code": "PM",
@@ -4452,9 +4476,9 @@
   "division": "aura"
  },
  "9fff4f36-41a3-4c23-8e82-f4386033844a": {
-  "airline_code": "RC",
-  "airline_name": "R.S.S.C airlines",
-  "carrier_code": "RCEN",
+  "airline_code": "76",
+  "airline_name": "76 airlines",
+  "carrier_code": "76",
   "division": "elion"
  },
  "a00028b6-b584-4078-89db-11a37238dd6d": {
@@ -4624,6 +4648,12 @@
   "airline_name": "Istmo Americas",
   "carrier_code": "IAUZ",
   "division": "uzuri"
+ },
+ "a6c55799-9536-4f6c-b6fd-dfb06efc7453": {
+  "airline_code": "BE",
+  "airline_name": "BOEING",
+  "carrier_code": "BEPX",
+  "division": "proxima"
  },
  "a706487c-b85f-4cd2-ace5-1803e4a16e24": {
   "airline_code": "SX",
@@ -5212,6 +5242,12 @@
   "airline_name": "Viti blue",
   "carrier_code": "VBKY",
   "division": "kyra"
+ },
+ "be49fa5e-c6cf-4a07-93be-e40e5fc3cae9": {
+  "airline_code": "FE",
+  "airline_name": "Mascareignes",
+  "carrier_code": "FEEY",
+  "division": "elysium"
  },
  "bea95c21-a9e3-434b-a422-8264dc580443": {
   "airline_code": "AA",
@@ -6091,7 +6127,7 @@
  },
  "de18a4cf-f87a-4d75-92d0-0cdf34cb6ca4": {
   "airline_code": "Y4",
-  "airline_name": "Kamikaze",
+  "airline_name": "Adelante Air",
   "carrier_code": "Y4",
   "division": "elion"
  },
@@ -7024,6 +7060,12 @@
   "airline_name": "AIRASIA",
   "carrier_code": "AKAG1",
   "division": "aegis"
+ },
+ "ff924f84-a4a5-4905-96f7-fd7a8787463a": {
+  "airline_code": "TA",
+  "airline_name": "Taiwan Airways",
+  "carrier_code": "TAPX",
+  "division": "proxima"
  },
  "ff98c210-5327-4be7-b0e7-8e0f92e101c2": {
   "airline_code": "OJ",

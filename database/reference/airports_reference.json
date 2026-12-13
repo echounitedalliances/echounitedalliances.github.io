@@ -20299,16 +20299,6 @@
   "tz": "Asia/Shanghai",
   "tz_source": "dataset"
  },
- "WEI": {
-  "city": "Weipa",
-  "country": "AU",
-  "iata": "WEI",
-  "lat": -12.677493,
-  "lon": 141.922618,
-  "name": "Weipa Airport",
-  "tz": "Australia/Brisbane",
-  "tz_source": "dataset"
- },
  "WGA": {
   "city": "Forest Hill",
   "country": "AU",
