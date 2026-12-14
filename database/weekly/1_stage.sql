@@ -16,6 +16,14 @@
 -- =====================================================================
 \set ON_ERROR_STOP on
 
+-- Make sure it IS empty. A run that failed between the merge and the end of
+-- 3_refresh.sql leaves it full, and the merge's own delete (kept inside its
+-- transaction) then only marks those rows dead: the table doubles, and on 14
+-- Dec 2026 that, plus the write-ahead log, ran the disk out mid-refresh.
+-- Truncating here, outside the merge, hands the space back at once. Empty is
+-- its normal state between runs; nothing the site reads depends on it.
+truncate public.flight_assignments;
+
 drop schema if exists echo_stage cascade;
 create schema echo_stage;
 revoke all on schema echo_stage from public, anon, authenticated;
