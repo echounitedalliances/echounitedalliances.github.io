@@ -75,6 +75,12 @@ begin
 end
 $$;
 
+-- Empty first. Normally 4_finish.sql already did, the day before -- but on
+-- 14 Dec 2026 a run failed after this refresh, before 4_finish, and left the
+-- legs populated; the re-run then rebuilt them beside the old copy, needed
+-- room for both, filled the disk and took the database down mid-refresh.
+-- Emptying first costs nothing when it is already empty.
+refresh materialized view              public.mv_legs with no data;
 -- The legs' rows: mv_leg_departures is a view over them (37_slim_storage.sql).
 refresh materialized view              public.mv_legs;
 -- What the site reads from the legs between weekly builds, while they are
