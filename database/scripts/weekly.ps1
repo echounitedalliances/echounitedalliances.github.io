@@ -174,18 +174,21 @@ function Invoke-Sql([string]$Label, [string]$File) {
 # That cannot survive a daily unattended run, so the wait lives here now:
 # before each heavy step, measure WAL and, while it is too high, provoke
 # checkpoints and keep checking until there is room to write.
+# Database PLUS WAL, in MB: the two together are what fills the disk. On 14
+# Dec 2026 the guard looked at WAL alone (under 800 MB, so "room"), with the
+# database at 478 MB after a merge; the refresh then ran the disk out twice.
 function Get-WalMb {
     $previous = $ErrorActionPreference
     $ErrorActionPreference = 'Continue'
     $raw = (& $psql $ConnectionString -X -t -A -q -c `
-        "select coalesce(sum(size),0)/1048576 from pg_ls_waldir()" 2>$null | Select-Object -Last 1)
+        "select (coalesce((select sum(size) from pg_ls_waldir()),0) + pg_database_size(current_database()))/1048576" 2>$null | Select-Object -Last 1)
     $ErrorActionPreference = $previous
     if ("$raw".Trim() -match '^[0-9]+') { return [int][double]("$raw".Trim()) }
     return -1
 }
 
 function Wait-ForWal {
-    param([int]$LimitMb = 800, [int]$MaxMinutes = 25)
+    param([int]$LimitMb = 1000, [int]$MaxMinutes = 45)
 
     $wal = Get-WalMb
     if ($wal -lt 0) {
@@ -195,7 +198,7 @@ function Wait-ForWal {
     if ($wal -le $LimitMb) { return }
 
     Write-Host ""
-    Write-Host "==> waiting for WAL to fall below $LimitMb MB (now $wal MB)" -ForegroundColor Cyan
+    Write-Host "==> waiting for database + WAL to fall below $LimitMb MB (now $wal MB)" -ForegroundColor Cyan
     $deadline = (Get-Date).AddMinutes($MaxMinutes)
     while ((Get-Date) -lt $deadline) {
         $previous = $ErrorActionPreference
@@ -210,13 +213,13 @@ function Wait-ForWal {
         $ErrorActionPreference = $previous
         Start-Sleep -Seconds 20
         $wal = Get-WalMb
-        Write-Host "    WAL $wal MB" -ForegroundColor DarkGray
+        Write-Host "    database + WAL $wal MB" -ForegroundColor DarkGray
         if ($wal -ge 0 -and $wal -le $LimitMb) {
             Write-Host "    ok, there is room: going on" -ForegroundColor Green
             return
         }
     }
-    throw ("WAL is still $wal MB after $MaxMinutes min, over the $LimitMb MB limit. Loading now " +
+    throw ("Database + WAL is still $wal MB after $MaxMinutes min, over the $LimitMb MB limit. Loading now " +
            "risks running the disk out mid-refresh, which empties every departure board. Nothing " +
            "has been loaded, so the site is untouched: run again later, or move off the free plan.")
 }
