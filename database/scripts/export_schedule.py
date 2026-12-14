@@ -32,6 +32,8 @@ import sys
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+
+UPLOAD_WORKERS = 8
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -267,7 +269,11 @@ def main() -> None:
 
     s3 = echo_storage.client()
     started = time.time()
-    with ThreadPoolExecutor(max_workers=24) as pool:
+    # Eight at a time, not more: every Storage upload holds one of the
+    # project's few database connections while it lands, and on 14 Dec 2026
+    # 24 at once ran the free plan out ("SlowDown: Too many connections
+    # issued to the database") and failed the daily run.
+    with ThreadPoolExecutor(max_workers=UPLOAD_WORKERS) as pool:
         # The manifest last, so it only ever names a finished upload.
         list(pool.map(lambda kv: echo_storage.put_json(s3, kv[0], kv[1]),
                       [kv for kv in files.items() if kv[0] != 'manifest.json']))
@@ -282,7 +288,7 @@ def main() -> None:
                 stale.append(obj['Key'])
     # One at a time: Supabase's S3 refuses the batch DeleteObjects that
     # current boto3 sends. A week leaves only a handful.
-    with ThreadPoolExecutor(max_workers=16) as pool:
+    with ThreadPoolExecutor(max_workers=UPLOAD_WORKERS) as pool:
         list(pool.map(lambda k: s3.delete_object(Bucket=echo_storage.BUCKET, Key=k), stale))
     print(f'==> removed {len(stale)} stale files', flush=True)
 

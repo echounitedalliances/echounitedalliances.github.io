@@ -59,15 +59,31 @@ def client():
         region_name=env['SUPABASE_S3_REGION'],
         aws_access_key_id=env['SUPABASE_S3_ACCESS_KEY_ID'],
         aws_secret_access_key=env['SUPABASE_S3_SECRET_ACCESS_KEY'],
-        config=Config(s3={'addressing_style': 'path'}, retries={'max_attempts': 5, 'mode': 'standard'},
-                      max_pool_connections=32),
+        config=Config(s3={'addressing_style': 'path'}, retries={'max_attempts': 10, 'mode': 'adaptive'},
+                      max_pool_connections=16),
     )
 
 
-def put_json(s3, key: str, body: bytes, *, compress: bool = True, max_age: int = 1800) -> None:
+def _put_json_once(s3, key: str, body: bytes, *, compress: bool = True, max_age: int = 1800) -> None:
     """One file, gzip-compressed, cacheable for half an hour by default."""
     extra = {'ContentType': 'application/json', 'CacheControl': f'public, max-age={max_age}'}
     if compress:
         body = gzip.compress(body, compresslevel=9, mtime=0)
         extra['ContentEncoding'] = 'gzip'
     s3.put_object(Bucket=BUCKET, Key=key, Body=body, **extra)
+
+
+def put_json(s3, key: str, body: bytes, *, compress: bool = True, max_age: int = 1800) -> None:
+    """put_json with patience for Supabase's "SlowDown": botocore's own
+    retries (adaptive, 10 tries) wait seconds; a pool that is out of
+    database connections needs tens of seconds to free up."""
+    import time
+    from botocore.exceptions import ClientError
+    for wait in (15, 30, 60, 120, None):
+        try:
+            return _put_json_once(s3, key, body, compress=compress, max_age=max_age)
+        except ClientError as e:
+            if wait is None or e.response.get('Error', {}).get('Code') not in ('SlowDown', '503', 'ServiceUnavailable'):
+                raise
+            print(f'    storage busy on {key}; waiting {wait}s', flush=True)
+            time.sleep(wait)
