@@ -344,6 +344,17 @@ on conflict (aircraft_id) do update
  -- somebody is booking while this transaction runs.
  where (aircraft.*) is distinct from (excluded.*);
 
+-- A stopover whose second leg is gone from the game. On 15 December 2026 a
+-- HAN-BUS flight still named a BUS-PEK leg the game no longer returned, the
+-- merge deleted that leg as departed, and the deferred foreign key failed the
+-- whole merge at commit. The first leg is real and still flies, so it is kept
+-- as an ordinary flight: only the link to the missing leg is cleared.
+update echo_stage.flights s
+   set child_stopover_flight_id = null
+ where s.child_stopover_flight_id is not null
+   and not exists (select 1 from echo_stage.flights c
+                    where c.flight_id = s.child_stopover_flight_id);
+
 insert into public.flights
        (flight_id, airline_uid, outbound_flight_number, inbound_flight_number,
         origin_iata, destination_iata, departure_daily_seconds, departure_day_offset,

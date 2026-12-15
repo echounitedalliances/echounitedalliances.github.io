@@ -299,12 +299,22 @@ if (-not $PublishOnly) {
     }
 
     # -------------------------------------------------------------------- load
-    Invoke-Sql 'staging the scrape (nothing live changes)' 'database/weekly/1_stage.sql'
-    Wait-ForWal
-    Invoke-Sql 'merging into the live tables'              'database/weekly/2_merge.sql'
-    # 3_refresh builds mv_legs, the step that ran the disk out on 8 December 2026.
-    Wait-ForWal
-    Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refresh.sql'
+    # A failure in any of these three now cleans up after itself (15 Dec 2026):
+    # left behind, their working copies held the database at its 500 MB cap
+    # until somebody emptied them by hand.
+    try {
+        Invoke-Sql 'staging the scrape (nothing live changes)' 'database/weekly/1_stage.sql'
+        Wait-ForWal
+        Invoke-Sql 'merging into the live tables'              'database/weekly/2_merge.sql'
+        # 3_refresh builds mv_legs, the step that ran the disk out on 8 December 2026.
+        Wait-ForWal
+        Invoke-Sql 'rebuilding what the site reads'            'database/weekly/3_refresh.sql'
+    } catch {
+        $failure = $_
+        Write-Host "The load failed; emptying its working copies so the database is not left full." -ForegroundColor Yellow
+        $null = Invoke-Native 'cleaning up after the failed load' { & $psql $ConnectionString -X -q -v ON_ERROR_STOP=1 -f 'database/weekly/cleanup_after_failure.sql' }
+        throw $failure
+    }
 
     # The departure boards, timetables and airport carrier lists go to Storage
     # as files, and only once they are there is mv_legs emptied: until then it
