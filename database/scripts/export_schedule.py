@@ -24,6 +24,8 @@ shows a schedule from a week that no longer exists.
 from __future__ import annotations
 
 import csv
+import gzip
+import hashlib
 import json
 import os
 import re
@@ -135,6 +137,10 @@ select t.uid, t.designator, t.origin, t.destination, t.dep, t.arr, t.arr_days,
           t.minutes, t.model, t.economy
  order by t.uid, t.origin, t.dep, t.designator
 """
+
+
+# Hashes of the files last uploaded; see the upload below.
+HASH_INDEX = '_hashes.json'
 
 
 def connection_string() -> str:
@@ -269,23 +275,46 @@ def main() -> None:
 
     s3 = echo_storage.client()
     started = time.time()
+
+    # Only what changed is uploaded (16 Dec 2026). Re-sending all ~5,100 files
+    # every day, changed or not, was most of the project's log ingestion:
+    # every upload is logged by Storage, the API gateway and the database
+    # behind it, about 35 MB a day on a free plan allowing 1 GB a month.
+    # Storage's ETag is not an MD5 of the bytes, so the hashes of what was
+    # last uploaded are kept in the bucket itself, in HASH_INDEX. It is
+    # written only after every upload succeeded; a run that fails before
+    # that simply sends everything again next time.
+    present = set()
+    for page in s3.get_paginator('list_objects_v2').paginate(Bucket=echo_storage.BUCKET):
+        for obj in page.get('Contents', []):
+            present.add(obj['Key'])
+    previous: dict[str, str] = {}
+    if HASH_INDEX in present:
+        try:
+            raw = s3.get_object(Bucket=echo_storage.BUCKET, Key=HASH_INDEX)['Body'].read()
+            if raw[:2] == b'\x1f\x8b':
+                raw = gzip.decompress(raw)
+            previous = json.loads(raw)
+        except Exception as e:  # an unreadable index only costs a full upload
+            print(f'    hash index unreadable ({e}); uploading everything', flush=True)
+    hashes = {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}
+    todo = [k for k in files
+            if k != 'manifest.json' and (k not in present or previous.get(k) != hashes[k])]
+    print(f'==> {len(todo):,} of {len(files):,} files changed; uploading those', flush=True)
+
     # Eight at a time, not more: every Storage upload holds one of the
     # project's few database connections while it lands, and on 14 Dec 2026
     # 24 at once ran the free plan out ("SlowDown: Too many connections
     # issued to the database") and failed the daily run.
     with ThreadPoolExecutor(max_workers=UPLOAD_WORKERS) as pool:
-        # The manifest last, so it only ever names a finished upload.
-        list(pool.map(lambda kv: echo_storage.put_json(s3, kv[0], kv[1]),
-                      [kv for kv in files.items() if kv[0] != 'manifest.json']))
+        list(pool.map(lambda k: echo_storage.put_json(s3, k, files[k]), todo))
+    # The manifest last, so it only ever names a finished upload.
     echo_storage.put_json(s3, 'manifest.json', files['manifest.json'], max_age=300)
+    echo_storage.put_json(s3, HASH_INDEX, compact(hashes), max_age=60)
     print(f'==> uploaded in {time.time() - started:.0f}s', flush=True)
 
     # What last week had and this week does not.
-    stale = []
-    for page in s3.get_paginator('list_objects_v2').paginate(Bucket=echo_storage.BUCKET):
-        for obj in page.get('Contents', []):
-            if obj['Key'] not in files:
-                stale.append(obj['Key'])
+    stale = sorted(present - set(files) - {HASH_INDEX})
     # One at a time: Supabase's S3 refuses the batch DeleteObjects that
     # current boto3 sends. A week leaves only a handful.
     with ThreadPoolExecutor(max_workers=UPLOAD_WORKERS) as pool:
