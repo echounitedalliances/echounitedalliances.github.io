@@ -952,6 +952,7 @@ const dict: Record<string, string> = {
   "+{n} not flying": "+{n} 운항 안 함",
   "Notice": "공지",
   "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Echo Rhea의 Western America(HP)는 피닉스, 라스베이거스, 포틀랜드를 비롯한 여덟 개 허브에서 에어버스 A320을 주력으로 보잉 787 드림라이너까지 갖춘 기단을 운항합니다.",
+  "From hubs at Denver, Honolulu and New York’s JFK and LaGuardia, AVIATA Airlines (AV) of Echo Uzuri flies a fleet that includes the Airbus A350-1000.": "Echo Uzuri 소속 AVIATA Airlines(AV)는 덴버, 호놀룰루, 뉴욕 JFK와 라과디아를 허브로 에어버스 A350-1000을 포함한 기단을 운항합니다.",
 }
 
 export default dict

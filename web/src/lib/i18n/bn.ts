@@ -952,6 +952,7 @@ const dict: Record<string, string> = {
   "+{n} not flying": "+{n}টি চলছে না",
   "Notice": "বিজ্ঞপ্তি",
   "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "ফিনিক্স, লাস ভেগাস ও পোর্টল্যান্ড-সহ আটটি হাব থেকে Echo Rhea-র Western America (HP) এয়ারবাস A320-নির্ভর একটি বহর চালায়, যাতে বোয়িং 787 ড্রিমলাইনারও আছে।",
+  "From hubs at Denver, Honolulu and New York’s JFK and LaGuardia, AVIATA Airlines (AV) of Echo Uzuri flies a fleet that includes the Airbus A350-1000.": "ডেনভার, হনোলুলু এবং নিউ ইয়র্কের JFK ও লাগার্ডিয়ার হাব থেকে Echo Uzuri-এর AVIATA Airlines (AV) এমন একটি বহর চালায় যাতে এয়ারবাস A350-1000 রয়েছে।",
 }
 
 export default dict

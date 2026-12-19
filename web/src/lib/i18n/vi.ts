@@ -949,6 +949,7 @@ const dict: Record<string, string> = {
   "+{n} not flying": "+{n} chưa bay",
   "Notice": "Thông báo",
   "From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.": "Từ tám trung tâm, trong đó có Phoenix, Las Vegas và Portland, Western America (HP) của Echo Rhea khai thác đội bay chủ lực là Airbus A320, cùng với những chiếc Boeing 787 Dreamliner.",
+  "From hubs at Denver, Honolulu and New York’s JFK and LaGuardia, AVIATA Airlines (AV) of Echo Uzuri flies a fleet that includes the Airbus A350-1000.": "Từ các trung tâm Denver, Honolulu cùng JFK và LaGuardia ở New York, AVIATA Airlines (AV) của Echo Uzuri khai thác đội bay có cả Airbus A350-1000.",
 }
 
 export default dict

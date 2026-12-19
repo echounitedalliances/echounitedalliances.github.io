@@ -132,15 +132,15 @@ export const AIRLINE_OF_THE_WEEK: {
   blurb: string
   liveries: Livery[]
 } = {
-  division_code: 'rhea',
-  airline_slug: 'western_america',
+  division_code: 'uzuri',
+  airline_slug: 'aviata_airlines',
   blurb:
-    'From eight hubs, among them Phoenix, Las Vegas and Portland, Western America (HP) of Echo Rhea flies a fleet led by the Airbus A320, with Boeing 787 Dreamliners in the mix.',
+    'From hubs at Denver, Honolulu and New York’s JFK and LaGuardia, AVIATA Airlines (AV) of Echo Uzuri flies a fleet that includes the Airbus A350-1000.',
   liveries: [
     {
-      src: 'brand/liveries/western-america-787.webp',
-      aircraft: 'Boeing 787 Dreamliner',
-      registration: 'N621HP',
+      src: 'brand/liveries/aviata-airlines-a350-1000.webp',
+      aircraft: 'Airbus A350-1000',
+      registration: 'N122AV',
     },
   ],
 }
