@@ -36,6 +36,14 @@ export const MAINTENANCE_LOCK_UNTIL: string | null = '2026-09-19T23:00:00+07:00'
  */
 export const MAINTENANCE_DOWN: boolean = false
 
+/**
+ * The Christmas look: snow, a string of lights along the top, and festive
+ * heading colours (components/Christmas.tsx). 'preview' shows it only in a
+ * browser that has visited once with the preview code (lib/preview.ts),
+ * the sneak peek; 'on' shows it to everyone; 'off' to nobody.
+ */
+export const CHRISTMAS_THEME: 'off' | 'preview' | 'on' = 'preview'
+
 export const SITE = {
   /**
    * The Discord invite. This is the whole point of the join panel: the

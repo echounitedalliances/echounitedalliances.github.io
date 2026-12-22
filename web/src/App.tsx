@@ -37,6 +37,7 @@ import SocialLinks from './components/SocialLinks'
 import Announcement from './components/Announcement'
 import { useFixedPageTitle } from './lib/pageMeta'
 import MaintenanceLock from './components/MaintenanceLock'
+import { ChristmasLights, Snowfall, useChristmas } from './components/Christmas'
 import EchoAssistant from './components/EchoAssistant'
 import LangMenu from './components/LangMenu'
 import { I18nProvider, rich, useI18n, useT } from './lib/i18n'
@@ -147,6 +148,8 @@ function Shell({ children }: { children: React.ReactNode }) {
   const divisionCount = useDivisionCount()
   const { pathname } = useLocation()
   useFixedPageTitle(pathname)
+  // The seasonal look (CHRISTMAS_THEME in lib/site.ts), sneak peek or public.
+  const christmas = useChristmas()
   // Following a link should close the menu, or the next page opens behind it.
   useEffect(() => setOpen(false), [pathname])
 
@@ -258,7 +261,10 @@ function Shell({ children }: { children: React.ReactNode }) {
         {/* An accident a member airline reported in the last day, folded. */}
         <IncidentNotice />
         <AudienceSwitch />
+        {/* Hung from the strip's lower edge, over the floating bar. */}
+        {christmas && <ChristmasLights />}
       </div>
+      {christmas && <Snowfall />}
       {/* The bar itself has no background: it floats over the page and is
           drawn in difference mode, so it reads white over black and black
           over white, changing smoothly as the page scrolls beneath it. */}

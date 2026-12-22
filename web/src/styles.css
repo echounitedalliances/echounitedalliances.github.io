@@ -1033,3 +1033,62 @@ html[lang="vi"] .home-offer-big, html[lang="vi"] .aotw-name { line-height: 1.15 
 .social-links a { display: inline-flex; align-items: center; gap: 7px; color: var(--color-ink-faint); transition: color .2s ease; }
 .social-links a:hover,
 .social-links a:focus-visible { color: var(--brand); }
+
+/* Christmas (components/Christmas.tsx; CHRISTMAS_THEME in lib/site.ts) ---
+   Everything hangs off html.xmas, so switching the theme off leaves no trace.
+   Headings go frost white with a holly-red serif in place of the lilac. */
+html.xmas {
+  --color-heading:       #F3FBF6;
+  --color-heading-serif: #FF5C6C;
+}
+html.xmas h1.display .serif, html.xmas h2.display .serif {
+  text-shadow: 0 0 18px rgba(255, 92, 108, .35);
+}
+/* Over the page, under the strip and the bar; never takes a click. */
+.xmas-snow {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 37;
+  pointer-events: none;
+}
+/* The wire runs along the strip's lower edge; the bulbs hang off it. */
+.xmas-lights {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 16px;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(#1E3A2A, #1E3A2A) top / 100% 1px no-repeat;
+}
+.xmas-bulb {
+  position: absolute;
+  top: 2px;
+  width: 5px;
+  height: 8px;
+  margin-left: -2.5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: currentColor;
+  box-shadow: 0 0 6px 1px currentColor;
+  animation: xmas-twinkle 2.6s ease-in-out infinite;
+}
+.xmas-bulb:nth-child(even) { top: 4px; }
+.xmas-bulb::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 1px;
+  width: 3px;
+  height: 2px;
+  background: #3B4A40;
+}
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .35; box-shadow: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb { animation: none; }
+}
