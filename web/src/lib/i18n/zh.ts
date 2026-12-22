@@ -1017,6 +1017,14 @@ const dict: Record<string, string> = {
   "News from the EUA Discord comes to the site.": "EUA Discord 的新闻来到网站。",
   "Echo 2026 Wrapped": "Echo 2026 年度回顾",
   "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Echo United Alliances 的年度回顾：联盟在 2026 年的成长、每一期 Airline of the Week，以及谁以榜首收官。",
+  "Track Santa": "追踪圣诞老人",
+  "Track {santa}": "追踪{santa}",
+  "Santa": "圣诞老人",
+  "Christmas Eve": "平安夜",
+  "NORAD Tracks Santa follows Santa's flight around the world every Christmas Eve. The countdown runs until he takes off, and the map follows him live from 24 December.": "每年平安夜，NORAD Tracks Santa 都会追踪圣诞老人环游世界的飞行。倒计时一直到他起飞，地图从 12 月 24 日起实时跟随他。",
+  "Until Santa takes off": "距离圣诞老人起飞",
+  "Live tracker": "实时追踪",
+  "The countdown and the tracker are from {link}, embedded as they offer them.": "倒计时和追踪地图来自 {link}，按其提供的方式嵌入。",
 }
 
 export default dict

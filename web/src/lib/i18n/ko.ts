@@ -1017,6 +1017,14 @@ const dict: Record<string, string> = {
   "News from the EUA Discord comes to the site.": "EUA Discord의 뉴스가 사이트에 올라옵니다.",
   "Echo 2026 Wrapped": "Echo 2026 Wrapped",
   "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Echo United Alliances의 한 해 돌아보기: 2026년 연합의 성장, 모든 Airline of the Week, 그리고 올해의 정상.",
+  "Track Santa": "산타 추적",
+  "Track {santa}": "{santa} 추적",
+  "Santa": "산타",
+  "Christmas Eve": "크리스마스 이브",
+  "NORAD Tracks Santa follows Santa's flight around the world every Christmas Eve. The countdown runs until he takes off, and the map follows him live from 24 December.": "NORAD Tracks Santa는 매년 크리스마스 이브에 전 세계를 도는 산타의 비행을 추적합니다. 카운트다운은 산타가 출발할 때까지 이어지고, 지도는 12월 24일부터 실시간으로 산타를 따라갑니다.",
+  "Until Santa takes off": "산타 출발까지",
+  "Live tracker": "실시간 추적",
+  "The countdown and the tracker are from {link}, embedded as they offer them.": "카운트다운과 추적 지도는 {link}에서 제공하는 그대로 삽입한 것입니다.",
 }
 
 export default dict

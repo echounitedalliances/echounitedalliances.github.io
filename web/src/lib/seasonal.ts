@@ -3,6 +3,7 @@ import {
   CHRISTMAS_COUNTDOWN,
   CHRISTMAS_THEME,
   CHRISTMAS_TOUCHES,
+  SANTA_TRACKER,
   WRAPPED_2026,
   type Seasonal,
 } from './site'
@@ -28,3 +29,4 @@ export const TOUCHES_ON = shown(CHRISTMAS_TOUCHES)
 export const COUNTDOWN_ON = shown(CHRISTMAS_COUNTDOWN)
 export const WRAPPED_ON = shown(WRAPPED_2026)
 export const AIRLINE_WRAPPED_ON = shown(AIRLINE_WRAPPED_2026)
+export const SANTA_ON = shown(SANTA_TRACKER)

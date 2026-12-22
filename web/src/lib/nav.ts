@@ -1,3 +1,5 @@
+import { SANTA_ON } from './seasonal'
+
 /**
  * The top bar, in one place.
  *
@@ -30,4 +32,6 @@ export const NAV: NavItem[] = [
   { to: '/airlines', label: 'Airlines' },
   { to: '/network', label: 'Network' },
   { to: '/news', label: 'News' },
+  // Only while SANTA_TRACKER (lib/site.ts) is on for this visitor.
+  ...(SANTA_ON ? [{ to: '/santa', label: 'Track Santa' }] : []),
 ]

@@ -63,6 +63,10 @@ export const WRAPPED_2026: Seasonal = 'on'
 /** Each airline's own 2026 Wrapped card, on its page (components/AirlineWrapped.tsx). */
 export const AIRLINE_WRAPPED_2026: Seasonal = 'on'
 
+/** The Santa tracker tab: NORAD Tracks Santa's own countdown and live map,
+ *  embedded at /santa (pages/Santa.tsx), with a "Track Santa" tab in the bar. */
+export const SANTA_TRACKER: Seasonal = 'preview'
+
 export const SITE = {
   /**
    * The Discord invite. This is the whole point of the join panel: the

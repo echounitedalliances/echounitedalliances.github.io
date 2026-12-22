@@ -39,6 +39,7 @@ import { useFixedPageTitle } from './lib/pageMeta'
 import MaintenanceLock from './components/MaintenanceLock'
 import { BlizzardKeys, ChristmasLights, FooterDrift, SantaHat, Sleigh, Snowfall, useChristmas } from './components/Christmas'
 import Wrapped from './pages/Wrapped'
+import Santa from './pages/Santa'
 import EchoAssistant from './components/EchoAssistant'
 import LangMenu from './components/LangMenu'
 import { I18nProvider, rich, useI18n, useT } from './lib/i18n'
@@ -494,6 +495,7 @@ export default function App() {
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/news" element={<News />} />
           <Route path="/wrapped" element={<Wrapped />} />
+          <Route path="/santa" element={<Santa />} />
           <Route path="/members" element={<Members />} />
           <Route path="/live" element={<LivePreview />} />
           <Route path="/market" element={<MarketPreview />} />

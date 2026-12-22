@@ -1198,3 +1198,8 @@ html.xmas h1.display .serif, html.xmas h2.display .serif {
 /* On a phone the weekly dates collide; keep the first, the peak and now. */
 .wrapped-bar-date { white-space: nowrap; }
 @media (max-width: 640px) { .wrapped-bar-date-minor { visibility: hidden; } }
+
+/* Track Santa (pages/Santa.tsx): NORAD's embeds at their own proportions,
+   shrinking to fit a phone. */
+.santa-frame { position: relative; width: 100%; border: 1px solid var(--color-edge-soft); background: var(--color-surface); }
+.santa-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }

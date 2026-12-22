@@ -966,6 +966,14 @@ const dict: Record<string, string> = {
   "News from the EUA Discord comes to the site.": "Dumating sa site ang balita mula sa EUA Discord.",
   "Echo 2026 Wrapped": "Echo 2026 Wrapped",
   "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Pagbabalik-tanaw sa taon ng Echo United Alliances: paano lumago ang alyansa noong 2026, bawat Airline of the Week, at sino ang nangunguna sa pagtatapos ng taon.",
+  "Track Santa": "Subaybayan si Santa",
+  "Track {santa}": "Subaybayan si {santa}",
+  "Santa": "Santa",
+  "Christmas Eve": "Bisperas ng Pasko",
+  "NORAD Tracks Santa follows Santa's flight around the world every Christmas Eve. The countdown runs until he takes off, and the map follows him live from 24 December.": "Sinusundan ng NORAD Tracks Santa ang paglipad ni Santa sa buong mundo tuwing Bisperas ng Pasko. Tumatakbo ang countdown hanggang sa lumipad siya, at sinusundan siya ng mapa nang live mula Disyembre 24.",
+  "Until Santa takes off": "Hanggang lumipad si Santa",
+  "Live tracker": "Live na tracker",
+  "The countdown and the tracker are from {link}, embedded as they offer them.": "Ang countdown at ang tracker ay mula sa {link}, naka-embed ayon sa alok nila.",
 }
 
 export default dict

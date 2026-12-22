@@ -1010,6 +1010,14 @@ const dict: Record<string, string> = {
   "News from the EUA Discord comes to the site.": "Berita dari Discord EUA hadir di situs.",
   "Echo 2026 Wrapped": "Echo 2026 Wrapped",
   "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Kilas balik tahun Echo United Alliances: bagaimana aliansi tumbuh di 2026, setiap Airline of the Week, dan siapa yang menutup tahun di puncak.",
+  "Track Santa": "Lacak Sinterklas",
+  "Track {santa}": "Lacak {santa}",
+  "Santa": "Sinterklas",
+  "Christmas Eve": "Malam Natal",
+  "NORAD Tracks Santa follows Santa's flight around the world every Christmas Eve. The countdown runs until he takes off, and the map follows him live from 24 December.": "NORAD Tracks Santa mengikuti penerbangan Sinterklas keliling dunia setiap Malam Natal. Hitung mundur berjalan sampai ia lepas landas, dan peta mengikutinya secara langsung mulai 24 Desember.",
+  "Until Santa takes off": "Sampai Sinterklas lepas landas",
+  "Live tracker": "Pelacak langsung",
+  "The countdown and the tracker are from {link}, embedded as they offer them.": "Hitung mundur dan pelacak berasal dari {link}, disematkan sebagaimana mereka menyediakannya.",
 }
 
 export default dict
