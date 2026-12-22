@@ -34,7 +34,7 @@ export const MAINTENANCE_LOCK_UNTIL: string | null = '2026-09-19T23:00:00+07:00'
  * does not lift itself: set it back to false, rebuild and publish. While it
  * is true it wins over MAINTENANCE_LOCK_UNTIL.
  */
-export const MAINTENANCE_DOWN: boolean = true
+export const MAINTENANCE_DOWN: boolean = false
 
 export const SITE = {
   /**
