@@ -10,7 +10,7 @@ import AirlinePage from './pages/Airline'
 import Directory from './pages/Directory'
 import AirportPage from './pages/Airport'
 import NetworkPage from './pages/Network'
-import { MAINTENANCE_LOCK_UNTIL, SITE, discordConfigured } from './lib/site'
+import { MAINTENANCE_DOWN, MAINTENANCE_LOCK_UNTIL, SITE, discordConfigured } from './lib/site'
 import { useOnlineCount } from './lib/discordWidget'
 import { useSiteVisitorCount } from './lib/presence'
 import { num } from './lib/format'
@@ -450,6 +450,9 @@ export default function App() {
   // Nothing past this point runs while the lock is up: no auth, no router,
   // no data fetch. See lib/site.ts for how to end it early or move it.
   const [locked, setLocked] = useState(() => !!lockUntil && lockUntil.getTime() > Date.now())
+  if (MAINTENANCE_DOWN) {
+    return <MaintenanceLock until={null} onPass={() => {}} />
+  }
   if (locked && lockUntil) {
     return <MaintenanceLock until={lockUntil} onPass={() => setLocked(false)} />
   }

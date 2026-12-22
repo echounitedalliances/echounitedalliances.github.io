@@ -25,6 +25,17 @@
  */
 export const MAINTENANCE_LOCK_UNTIL: string | null = '2026-09-19T23:00:00+07:00'
 
+/**
+ * Down for maintenance, with no end time to count down to.
+ *
+ * True, App.tsx renders MaintenanceLock with no countdown, saying Echo is
+ * fixing an issue -- the same front-end-only gate as MAINTENANCE_LOCK_UNTIL,
+ * for when something broke and nobody knows yet how long the fix takes. It
+ * does not lift itself: set it back to false, rebuild and publish. While it
+ * is true it wins over MAINTENANCE_LOCK_UNTIL.
+ */
+export const MAINTENANCE_DOWN: boolean = true
+
 export const SITE = {
   /**
    * The Discord invite. This is the whole point of the join panel: the
