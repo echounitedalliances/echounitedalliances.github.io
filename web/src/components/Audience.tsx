@@ -4,6 +4,8 @@ import { MEMBER_ROUTES } from '../lib/apps'
 import { setAudience, useAudience, type Audience } from '../lib/audience'
 import { tapLight } from '../lib/haptics'
 import { useT } from '../lib/i18n'
+import { COUNTDOWN_ON } from '../lib/seasonal'
+import { SeasonCountdown, seasonLine } from './Christmas'
 
 /**
  * The two front doors: travelling with Echo, or flying with it.
@@ -53,9 +55,14 @@ export function AudienceSwitch() {
       >
         {tab('/', t('Travellers'), 'visitor', !member)}
         {tab('/members', t('Members'), 'member', member)}
-        <span className="mono ml-auto hidden px-3 text-[10px] uppercase tracking-[0.14em] text-ink-faint sm:inline">
-          Echo United Alliances
-        </span>
+        {/* The season's countdown takes the wordmark's place while it runs. */}
+        {COUNTDOWN_ON && seasonLine(new Date(), t) ? (
+          <SeasonCountdown />
+        ) : (
+          <span className="mono ml-auto hidden px-3 text-[10px] uppercase tracking-[0.14em] text-ink-faint sm:inline">
+            Echo United Alliances
+          </span>
+        )}
       </nav>
     </div>
   )

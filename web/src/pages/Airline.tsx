@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import AdminAirlineEdit from '../components/AdminAirlineEdit'
 import AdminMemberSiteEdit from '../components/AdminMemberSiteEdit'
+import AirlineWrapped from '../components/AirlineWrapped'
 import MemberSite from '../components/MemberSite'
 import RouteMap from '../components/RouteMap'
 import { Loading, Mark, NotConfigured } from '../components/ui'
@@ -573,6 +574,9 @@ export default function AirlinePage() {
           </div>
         </div>
       </section>
+
+      {/* Renders nothing unless AIRLINE_WRAPPED_2026 is on for this visitor. */}
+      <AirlineWrapped a={a} weeklyDepartures={routes.reduce((n, r) => n + r.departures_per_week, 0)} />
 
       <section className="mx-auto grid max-w-[1180px] gap-10 px-4 py-8 sm:px-5 sm:py-14 lg:grid-cols-2">
         <div>

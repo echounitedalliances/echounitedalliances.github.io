@@ -37,7 +37,8 @@ import SocialLinks from './components/SocialLinks'
 import Announcement from './components/Announcement'
 import { useFixedPageTitle } from './lib/pageMeta'
 import MaintenanceLock from './components/MaintenanceLock'
-import { ChristmasLights, Snowfall, useChristmas } from './components/Christmas'
+import { BlizzardKeys, ChristmasLights, FooterDrift, SantaHat, Sleigh, Snowfall, useChristmas } from './components/Christmas'
+import Wrapped from './pages/Wrapped'
 import EchoAssistant from './components/EchoAssistant'
 import LangMenu from './components/LangMenu'
 import { I18nProvider, rich, useI18n, useT } from './lib/i18n'
@@ -265,6 +266,8 @@ function Shell({ children }: { children: React.ReactNode }) {
         {christmas && <ChristmasLights />}
       </div>
       {christmas && <Snowfall />}
+      <Sleigh />
+      <BlizzardKeys />
       {/* The bar itself has no background: it floats over the page and is
           drawn in difference mode, so it reads white over black and black
           over white, changing smoothly as the page scrolls beneath it. */}
@@ -276,7 +279,10 @@ function Shell({ children }: { children: React.ReactNode }) {
         <div ref={row} className="mx-auto flex max-w-[1440px] items-center gap-x-3 px-4 py-2.5 sm:px-5 sm:py-3">
           <Link to="/" className="flex shrink-0 items-baseline gap-2.5">
             {/* The wing, not a coloured square standing in for it. */}
-            <EchoMark height={17} color="var(--color-ink)" />
+            <span className="relative inline-flex">
+              <EchoMark height={17} color="var(--color-ink)" />
+              <SantaHat />
+            </span>
             <span className="wordmark text-[21px]">Echo</span>
             <span className="wordmark-sub hidden whitespace-nowrap text-[9.5px] text-ink-faint xl:inline">
               United Alliances
@@ -363,7 +369,8 @@ function Shell({ children }: { children: React.ReactNode }) {
 
       <main className="site-main">{children}</main>
 
-      <footer className="mt-24 border-t border-edge-soft">
+      <footer className="relative mt-24 border-t border-edge-soft">
+        <FooterDrift />
         <div className="mx-auto flex max-w-[1180px] flex-col gap-2 px-5 py-8 text-[12px] text-ink-faint sm:flex-row sm:justify-between">
           <span>
             {rich(t('Echo United Alliances · a virtual airline group in {game}'), {
@@ -486,6 +493,7 @@ export default function App() {
           <Route path="/support" element={<Support />} />
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/news" element={<News />} />
+          <Route path="/wrapped" element={<Wrapped />} />
           <Route path="/members" element={<Members />} />
           <Route path="/live" element={<LivePreview />} />
           <Route path="/market" element={<MarketPreview />} />

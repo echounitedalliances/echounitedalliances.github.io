@@ -1092,3 +1092,109 @@ html.xmas h1.display .serif, html.xmas h2.display .serif {
 @media (prefers-reduced-motion: reduce) {
   .xmas-bulb { animation: none; }
 }
+
+/* Christmas: the small touches (CHRISTMAS_TOUCHES) ----------------------- */
+/* The hat sits on the wing's upper tip. The bar is drawn in difference
+   mode, so over the black page it shows in its own red and white. */
+.xmas-hat {
+  position: absolute;
+  top: -9px;
+  left: -5px;
+  transform: rotate(-16deg);
+  pointer-events: none;
+}
+.xmas-drift {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -9px;
+  height: 10px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12px 12px, rgba(244, 242, 238, .92) 10px, transparent 10.5px) 0 0 / 24px 10px repeat-x,
+    radial-gradient(circle at 20px 16px, rgba(244, 242, 238, .7) 12px, transparent 12.5px) 7px 0 / 38px 10px repeat-x;
+}
+.xmas-sleigh {
+  position: fixed;
+  top: calc(var(--chrome-top, 0px) + var(--bar-h, 64px) + 24px);
+  left: 0;
+  z-index: 37;
+  color: rgba(244, 242, 238, .85);
+  pointer-events: none;
+  animation: xmas-sleigh 11s linear forwards;
+}
+@keyframes xmas-sleigh {
+  0%   { transform: translate(calc(100vw + 20px), 40px) rotate(-4deg); }
+  50%  { transform: translate(calc(50vw - 75px), 0) rotate(-2deg); }
+  100% { transform: translate(-180px, 30px) rotate(3deg); }
+}
+.xmas-countdown-star { color: #FFD166; }
+
+/* Echo 2026 Wrapped (pages/Wrapped.tsx) ----------------------------------- */
+.wrapped-bars {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 2px;
+  height: 250px;
+}
+.wrapped-bar-col { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.wrapped-bar-col > span:first-child { margin-bottom: 6px; }
+.wrapped-bar-track {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 1px solid var(--color-edge);
+}
+.wrapped-bar {
+  width: min(70%, 44px);
+  border-radius: 4px 4px 0 0;
+  background: var(--color-ink-dim);
+  transition: background .2s ease;
+}
+.wrapped-bar-now { background: var(--color-heading-serif); }
+.wrapped-bar-col:hover .wrapped-bar { background: var(--color-ink); }
+.wrapped-bar-hover { opacity: 0; transition: opacity .2s ease; }
+.wrapped-bar-col:hover .wrapped-bar-hover { opacity: 1; }
+.wrapped-timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--color-edge); }
+.wrapped-timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 4px 16px;
+  padding: 10px 0 10px 22px;
+}
+.wrapped-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 17px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-heading-serif);
+}
+@media (max-width: 520px) { .wrapped-timeline li { grid-template-columns: 1fr; } }
+
+/* An airline's own Wrapped (components/AirlineWrapped.tsx). */
+.airline-wrapped {
+  background:
+    radial-gradient(600px 240px at 100% 0%, color-mix(in srgb, var(--wrapped-accent) 16%, transparent), transparent 70%),
+    var(--color-surface);
+  border-top: 2px solid var(--wrapped-accent);
+}
+.airline-wrapped-tile { background: var(--color-surface); padding: 16px 18px; }
+.airline-wrapped-badge {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border: 1px solid color-mix(in srgb, var(--wrapped-accent) 55%, transparent);
+  color: var(--color-ink);
+}
+/* On a phone the weekly dates collide; keep the first, the peak and now. */
+.wrapped-bar-date { white-space: nowrap; }
+@media (max-width: 640px) { .wrapped-bar-date-minor { visibility: hidden; } }
