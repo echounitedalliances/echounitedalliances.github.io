@@ -43,7 +43,7 @@ export const MAINTENANCE_DOWN: boolean = false
  * the sneak peek; 'on' shows it to everyone; 'off' to nobody.
  * The countdown, the small touches and both Wrappeds below have a switch each.
  */
-export const CHRISTMAS_THEME: Seasonal = 'preview'
+export const CHRISTMAS_THEME: Seasonal = 'on'
 
 /** Each of these takes the same three values as CHRISTMAS_THEME. */
 export type Seasonal = 'off' | 'preview' | 'on'
@@ -51,17 +51,17 @@ export type Seasonal = 'off' | 'preview' | 'on'
 /** The small touches: a Santa hat on the wing, a sleigh crossing the top of
  *  the page once a visit, a snowdrift on the footer, and a blizzard for
  *  anyone who types "snow" or "hohoho" (components/Christmas.tsx). */
-export const CHRISTMAS_TOUCHES: Seasonal = 'preview'
+export const CHRISTMAS_TOUCHES: Seasonal = 'on'
 
 /** The countdown to Christmas, then to New Year, in the Travellers / Members
  *  strip. It switches itself off after 1 January. */
-export const CHRISTMAS_COUNTDOWN: Seasonal = 'preview'
+export const CHRISTMAS_COUNTDOWN: Seasonal = 'on'
 
 /** Echo 2026 Wrapped, the year in review at /wrapped (pages/Wrapped.tsx). */
-export const WRAPPED_2026: Seasonal = 'preview'
+export const WRAPPED_2026: Seasonal = 'on'
 
 /** Each airline's own 2026 Wrapped card, on its page (components/AirlineWrapped.tsx). */
-export const AIRLINE_WRAPPED_2026: Seasonal = 'preview'
+export const AIRLINE_WRAPPED_2026: Seasonal = 'on'
 
 export const SITE = {
   /**

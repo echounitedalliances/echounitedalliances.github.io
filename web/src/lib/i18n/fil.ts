@@ -964,6 +964,8 @@ const dict: Record<string, string> = {
   "Support and contact open on the site.": "Nagbukas ang suporta at contact sa site.",
   "Members can claim their airline, and verified Resonants get a badge.": "Maaari nang i-claim ng mga miyembro ang kanilang airline, at may badge ang mga verified na Resonant.",
   "News from the EUA Discord comes to the site.": "Dumating sa site ang balita mula sa EUA Discord.",
+  "Echo 2026 Wrapped": "Echo 2026 Wrapped",
+  "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Pagbabalik-tanaw sa taon ng Echo United Alliances: paano lumago ang alyansa noong 2026, bawat Airline of the Week, at sino ang nangunguna sa pagtatapos ng taon.",
 }
 
 export default dict

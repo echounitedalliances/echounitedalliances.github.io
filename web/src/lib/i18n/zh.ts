@@ -1015,6 +1015,8 @@ const dict: Record<string, string> = {
   "Support and contact open on the site.": "网站开通支持与联系渠道。",
   "Members can claim their airline, and verified Resonants get a badge.": "成员可以认领自己的航空公司，经验证的 Resonant 获得徽章。",
   "News from the EUA Discord comes to the site.": "EUA Discord 的新闻来到网站。",
+  "Echo 2026 Wrapped": "Echo 2026 年度回顾",
+  "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Echo United Alliances 的年度回顾：联盟在 2026 年的成长、每一期 Airline of the Week，以及谁以榜首收官。",
 }
 
 export default dict

@@ -1015,6 +1015,8 @@ const dict: Record<string, string> = {
   "Support and contact open on the site.": "사이트에 지원 및 문의 창구가 열립니다.",
   "Members can claim their airline, and verified Resonants get a badge.": "멤버가 자기 항공사를 클레임할 수 있게 되고, 인증된 Resonant에게 배지가 생깁니다.",
   "News from the EUA Discord comes to the site.": "EUA Discord의 뉴스가 사이트에 올라옵니다.",
+  "Echo 2026 Wrapped": "Echo 2026 Wrapped",
+  "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Echo United Alliances의 한 해 돌아보기: 2026년 연합의 성장, 모든 Airline of the Week, 그리고 올해의 정상.",
 }
 
 export default dict

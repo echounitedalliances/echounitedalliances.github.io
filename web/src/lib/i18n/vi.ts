@@ -1012,6 +1012,8 @@ const dict: Record<string, string> = {
   "Support and contact open on the site.": "Hỗ trợ và liên hệ có mặt trên trang web.",
   "Members can claim their airline, and verified Resonants get a badge.": "Thành viên có thể nhận hãng bay của mình, và Resonant đã xác minh được gắn huy hiệu.",
   "News from the EUA Discord comes to the site.": "Tin tức từ Discord EUA xuất hiện trên trang web.",
+  "Echo 2026 Wrapped": "Echo 2026 Wrapped",
+  "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top.": "Nhìn lại một năm của Echo United Alliances: liên minh đã tăng trưởng thế nào trong 2026, mọi Airline of the Week, và ai khép lại năm ở vị trí dẫn đầu.",
 }
 
 export default dict
