@@ -30,6 +30,10 @@
       "title": "Network",
       "description": "The Echo United Alliances route network on one map: every airport and city pair the alliance's {airlines} airlines fly in The Airline Simulator."
     },
+    "/santa": {
+      "title": "Track Santa",
+      "description": "Follow Santa's flight around the world on Christmas Eve, with NORAD Tracks Santa's countdown and live map."
+    },
     "/wrapped": {
       "title": "Echo 2026 Wrapped",
       "description": "The year in review for Echo United Alliances: how the alliance grew in 2026, every Airline of the Week, and who ends the year on top."

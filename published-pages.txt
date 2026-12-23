@@ -7,6 +7,7 @@ airlines/index.html
 network/index.html
 news/index.html
 wrapped/index.html
+santa/index.html
 members/index.html
 live/index.html
 market/index.html

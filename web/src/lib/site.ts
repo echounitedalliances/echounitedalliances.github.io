@@ -65,7 +65,7 @@ export const AIRLINE_WRAPPED_2026: Seasonal = 'on'
 
 /** The Santa tracker tab: NORAD Tracks Santa's own countdown and live map,
  *  embedded at /santa (pages/Santa.tsx), with a "Track Santa" tab in the bar. */
-export const SANTA_TRACKER: Seasonal = 'preview'
+export const SANTA_TRACKER: Seasonal = 'on'
 
 export const SITE = {
   /**

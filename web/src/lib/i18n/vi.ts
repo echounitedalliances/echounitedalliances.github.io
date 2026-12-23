@@ -1022,6 +1022,7 @@ const dict: Record<string, string> = {
   "Until Santa takes off": "Đến lúc ông già Noel cất cánh",
   "Live tracker": "Bản đồ trực tiếp",
   "The countdown and the tracker are from {link}, embedded as they offer them.": "Đồng hồ đếm ngược và bản đồ theo dõi đến từ {link}, được nhúng đúng như họ cung cấp.",
+  "Follow Santa's flight around the world on Christmas Eve, with NORAD Tracks Santa's countdown and live map.": "Theo dõi chuyến bay vòng quanh thế giới của ông già Noel trong đêm Giáng sinh, với đồng hồ đếm ngược và bản đồ trực tiếp của NORAD Tracks Santa.",
 }
 
 export default dict
