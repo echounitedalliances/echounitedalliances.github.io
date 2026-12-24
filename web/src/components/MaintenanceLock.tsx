@@ -97,7 +97,7 @@ export default function MaintenanceLock({
         <a
           href={SITE.discordInvite}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener"
           className="btn btn-primary mt-8"
         >
           Follow along on Discord ↗

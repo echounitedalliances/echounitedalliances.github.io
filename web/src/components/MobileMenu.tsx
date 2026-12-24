@@ -172,7 +172,7 @@ export default function MobileMenu({
             <a
               href={SITE.discordInvite}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="btn btn-primary w-full text-center"
             >
               {t('Join Discord')}

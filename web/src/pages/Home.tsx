@@ -161,7 +161,7 @@ export default function Home() {
               <a
                 href={discordConfigured ? SITE.discordInvite : undefined}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="btn btn-primary btn-lg"
               >
                 {t('Join EUA')} ↗
@@ -386,7 +386,7 @@ export default function Home() {
           </ol>
           <div className="home-join-cta">
             {discordConfigured && (
-              <a href={SITE.discordInvite} target="_blank" rel="noopener noreferrer" className="btn btn-lg btn-dark">
+              <a href={SITE.discordInvite} target="_blank" rel="noopener" className="btn btn-lg btn-dark">
                 {t('Join on Discord')} ↗
               </a>
             )}

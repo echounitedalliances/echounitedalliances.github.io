@@ -215,7 +215,7 @@ function DivisionNews({ onClose }: { onClose: () => void }) {
             {t('Meet Uzuri')} →
           </Link>
           {discordConfigured && (
-            <a href={SITE.discordInvite} target="_blank" rel="noopener noreferrer" onClick={onClose} className="btn btn-ghost">
+            <a href={SITE.discordInvite} target="_blank" rel="noopener" onClick={onClose} className="btn btn-ghost">
               {t('Apply on Discord')} ↗
             </a>
           )}

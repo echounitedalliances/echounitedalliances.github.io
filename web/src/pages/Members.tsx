@@ -151,7 +151,7 @@ export default function Members() {
             <a
               href={SITE.discordInvite}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="btn btn-primary shrink-0"
             >
               {t('Apply on Discord')}

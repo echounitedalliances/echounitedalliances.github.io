@@ -71,7 +71,7 @@ export default function Join() {
       </p>
       <div className="mt-7 flex flex-wrap gap-3">
         {discordConfigured && (
-          <a href={SITE.discordInvite} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <a href={SITE.discordInvite} target="_blank" rel="noopener" className="btn btn-primary">
             {t('Join on Discord')} ↗
           </a>
         )}

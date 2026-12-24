@@ -75,7 +75,7 @@ export default function Activities() {
           <a
             href={SITE.discordInvite}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="btn btn-primary mt-5"
           >
             {t('Join on Discord')} ↗

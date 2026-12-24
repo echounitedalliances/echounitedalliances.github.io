@@ -323,7 +323,7 @@ export default function Wrapped() {
           <a
             href={SITE.discordInvite}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="mono border border-edge px-5 py-2.5 text-[11px] uppercase tracking-[0.14em] text-ink hover:border-ink-faint"
           >
             {t('Join Discord')} ↗

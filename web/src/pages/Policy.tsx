@@ -75,7 +75,7 @@ function PolicyPage({ policy }: { policy: Policy }) {
             <a
               href={SITE.discordInvite}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="mono bg-accent px-5 py-2.5 text-[11px] uppercase tracking-[0.14em] text-[#050505] transition-opacity hover:opacity-90"
             >
               {t('Join on Discord')} ↗

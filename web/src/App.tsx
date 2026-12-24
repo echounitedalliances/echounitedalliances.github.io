@@ -318,7 +318,7 @@ function Shell({ children }: { children: React.ReactNode }) {
               <a
                 href={SITE.discordInvite}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="btn btn-primary ml-2 !px-4 !py-2"
               >
                 {t('Join Discord')}
@@ -335,7 +335,7 @@ function Shell({ children }: { children: React.ReactNode }) {
               <a
                 href={SITE.discordInvite}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="btn btn-primary !px-3 !py-1.5 !text-[10px]"
               >
                 Discord
@@ -409,7 +409,7 @@ function Shell({ children }: { children: React.ReactNode }) {
               <a
                 href={SITE.discordInvite}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="mono text-cyan"
               >
                 {t('Join on Discord')} ↗

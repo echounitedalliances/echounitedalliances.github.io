@@ -17,7 +17,7 @@ export default function Join({ compact = false }: { compact?: boolean }) {
       <a
         href={discordConfigured ? SITE.discordInvite : undefined}
         target="_blank"
-        rel="noopener noreferrer"
+        rel="noopener"
         className="btn btn-ghost"
       >
         {t('Join on Discord')} ↗
@@ -71,7 +71,7 @@ export default function Join({ compact = false }: { compact?: boolean }) {
               <a
                 href={SITE.discordInvite}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="btn btn-primary mt-5 w-full"
               >
                 {t('Open the Discord')} ↗
