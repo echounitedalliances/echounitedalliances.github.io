@@ -1026,6 +1026,7 @@ const dict: Record<string, string> = {
   "Live tracker": "लाइव ट्रैकर",
   "The countdown and the tracker are from {link}, embedded as they offer them.": "काउंटडाउन और ट्रैकर {link} से हैं, जैसे वे देते हैं वैसे ही लगाए गए हैं।",
   "Follow Santa's flight around the world on Christmas Eve, with NORAD Tracks Santa's countdown and live map.": "क्रिसमस की पूर्व संध्या पर NORAD Tracks Santa के काउंटडाउन और लाइव नक्शे के साथ दुनिया भर में सांता की उड़ान को फ़ॉलो करें।",
+  "Show more news": "और ख़बरें दिखाएँ",
 }
 
 export default dict

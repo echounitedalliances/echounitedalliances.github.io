@@ -975,6 +975,7 @@ const dict: Record<string, string> = {
   "Live tracker": "Live na tracker",
   "The countdown and the tracker are from {link}, embedded as they offer them.": "Ang countdown at ang tracker ay mula sa {link}, naka-embed ayon sa alok nila.",
   "Follow Santa's flight around the world on Christmas Eve, with NORAD Tracks Santa's countdown and live map.": "Sundan ang paglipad ni Santa sa buong mundo sa Bisperas ng Pasko, kasama ang countdown at live na mapa ng NORAD Tracks Santa.",
+  "Show more news": "Ipakita ang higit pang balita",
 }
 
 export default dict

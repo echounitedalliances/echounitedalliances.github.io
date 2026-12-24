@@ -8,6 +8,9 @@ import { INCIDENTS_CHANGED, incidentsOff, loadDiscordStories, setIncidentsOff, s
 import { useAuth } from '../lib/auth'
 import { rich, useI18n } from '../lib/i18n'
 
+// Stories in the grid before "Show more news"; four rows of three on a wide screen.
+const NEWS_PAGE = 12
+
 /**
  * The alliance news page.
  *
@@ -89,6 +92,13 @@ export default function News() {
   // The list is already newest first (lib/news.ts).
   const featured = shown[0]
   const rest = shown.filter((a) => a !== featured)
+
+  // The grid shows a page of stories at a time, so the page does not grow
+  // without end as the newsroom and Discord keep filing (24 Dec 2026).
+  // Changing the heading starts again from the first page.
+  const [visible, setVisible] = useState(NEWS_PAGE)
+  useEffect(() => setVisible(NEWS_PAGE), [category])
+  const restShown = rest.slice(0, visible)
 
   return (
     <div className="mx-auto max-w-[1180px] px-4 py-8 sm:px-5 sm:py-14">
@@ -222,7 +232,7 @@ export default function News() {
               )}
 
               <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {rest.map((a, i) => (
+                {restShown.map((a, i) => (
                   <button
                     key={a.id}
                     type="button"
@@ -250,6 +260,18 @@ export default function News() {
                   </button>
                 ))}
               </div>
+
+              {rest.length > visible && (
+                <div className="mt-6 flex justify-center">
+                  <button
+                    type="button"
+                    onClick={() => setVisible((v) => v + NEWS_PAGE)}
+                    className="mono border border-[color:var(--color-cyan)] px-4 py-2 text-[11px] uppercase tracking-[0.12em] text-cyan transition-colors hover:bg-[color:var(--color-cyan)] hover:text-[#050505]"
+                  >
+                    {t('Show more news')} ({rest.length - visible})
+                  </button>
+                </div>
+              )}
             </>
           )}
         </>

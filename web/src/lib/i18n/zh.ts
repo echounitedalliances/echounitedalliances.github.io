@@ -1026,6 +1026,7 @@ const dict: Record<string, string> = {
   "Live tracker": "实时追踪",
   "The countdown and the tracker are from {link}, embedded as they offer them.": "倒计时和追踪地图来自 {link}，按其提供的方式嵌入。",
   "Follow Santa's flight around the world on Christmas Eve, with NORAD Tracks Santa's countdown and live map.": "在平安夜追踪圣诞老人环游世界的飞行，使用 NORAD Tracks Santa 的倒计时和实时地图。",
+  "Show more news": "显示更多新闻",
 }
 
 export default dict
